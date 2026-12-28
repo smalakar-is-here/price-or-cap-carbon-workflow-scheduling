@@ -1,0 +1,37 @@
+cases seen 1088 complete 1088 no valid schedule for any rival 0 of these infeasible by our check 0 error rows 0 run twice 0
+K2, equal time                     n=1088  geomean 0.193 [0.158, 0.236]  better 67.0% equal 31.7% worse 1.3% (worst 507.000)  sum 0.895  rival > 0: n=749 median 0.844
+    time ours 7.69 h, rivals 622.25 h, over the limit 0.0%; proven optimal 56.5%, with a bound 69.7%
+K1, 120 s                          n=1088  geomean 0.173 [0.140, 0.214]  better 67.6% equal 31.9% worse 0.5% (worst 3.000)  sum 0.888  rival > 0: n=749 median 0.83
+    time ours 16.53 h, rivals 622.25 h, over the limit 0.0%; proven optimal 58.5%, with a bound 76.0%
+time of pressWR-LS alone           n=1088  geomean 0.039 [0.032, 0.048]  better 79.0% equal 20.2% worse 0.7% (worst 1.383)  sum 0.780  rival > 0: n=872 median 0.646
+    time ours 6.76 h, rivals 78.18 h, over the limit 0.0%; proven optimal 54.8%, with a bound 62.1%
+annealing alone, equal time        n=1088  geomean 0.280 [0.232, 0.336]  better 63.9% equal 30.9% worse 5.2% (worst 10373.000)  sum 0.900  rival > 0: n=749 median 0.859
+    time ours 8.44 h, rivals 622.25 h, over the limit 0.0%; proven optimal 40.9%, with a bound 40.9%
+K2, size 50                        n=96    geomean 0.313 [0.101, 0.870]  better 50.0% equal 50.0% worse 0.0% (worst 1.000)  sum 0.795  rival > 0: n=56 median 0.575
+K2, size 200                       n=96    geomean 0.184 [0.111, 0.331]  better 63.5% equal 36.5% worse 0.0% (worst 1.000)  sum 0.806  rival > 0: n=62 median 0.452
+K2, size 1000                      n=96    geomean 0.155 [0.102, 0.210]  better 65.6% equal 34.4% worse 0.0% (worst 1.000)  sum 0.845  rival > 0: n=63 median 0.721
+K2, size 2000                      n=96    geomean 0.165 [0.064, 0.334]  better 65.6% equal 34.4% worse 0.0% (worst 1.000)  sum 0.885  rival > 0: n=63 median 0.801
+K2, size 4000                      n=96    geomean 0.237 [0.130, 0.347]  better 64.6% equal 35.4% worse 0.0% (worst 1.000)  sum 0.885  rival > 0: n=62 median 0.819
+K2, size 8000                      n=96    geomean 0.243 [0.188, 0.317]  better 66.7% equal 33.3% worse 0.0% (worst 1.000)  sum 0.904  rival > 0: n=64 median 0.89
+K2, size 10000                     n=96    geomean 0.355 [0.243, 0.445]  better 65.6% equal 33.3% worse 1.0% (worst 1.045)  sum 0.929  rival > 0: n=64 median 0.933
+K2, size 15000                     n=96    geomean 0.131 [0.055, 0.215]  better 74.0% equal 22.9% worse 3.1% (worst 106.000)  sum 0.919  rival > 0: n=73 median 0.952
+K2, size 18000                     n=96    geomean 0.096 [0.083, 0.111]  better 75.0% equal 21.9% worse 3.1% (worst 1.243)  sum 0.884  rival > 0: n=75 median 0.964
+K2, size 20000                     n=96    geomean 0.179 [0.161, 0.189]  better 74.0% equal 25.0% worse 1.0% (worst 1.000)  sum 0.888  rival > 0: n=72 median 0.923
+K2, size 25000                     n=64    geomean 0.214 [0.189, 0.242]  better 68.8% equal 26.6% worse 4.7% (worst 3.000)  sum 0.893  rival > 0: n=46 median 0.968
+K2, size 30000                     n=64    geomean 0.190 [0.086, 0.416]  better 73.4% equal 21.9% worse 4.7% (worst 507.000)  sum 0.878  rival > 0: n=49 median 0.967
+K2, deadline 1                     n=272   geomean 0.907 [0.839, 0.964]  better 79.8% equal 20.2% worse 0.0% (worst 1.000)  sum 0.983  rival > 0: n=224 median 0.987
+K2, deadline 2                     n=272   geomean 0.134 [0.101, 0.178]  better 78.3% equal 21.7% worse 0.0% (worst 1.000)  sum 0.842  rival > 0: n=213 median 0.666
+K2, deadline 3                     n=272   geomean 0.079 [0.054, 0.118]  better 67.3% equal 30.9% worse 1.8% (worst 1.243)  sum 0.813  rival > 0: n=190 median 0.326
+K2, deadline 4                     n=272   geomean 0.145 [0.088, 0.233]  better 42.6% equal 54.0% worse 3.3% (worst 507.000)  sum 0.861  rival > 0: n=122 median 0.522
+K2, profile 1                      n=272   geomean 0.651 [0.508, 0.805]  better 12.1% equal 87.9% worse 0.0% (worst 1.000)  sum 0.980  rival > 0: n=33 median 0.972
+K2, profile 2                      n=272   geomean 0.020 [0.011, 0.034]  better 78.7% equal 20.2% worse 1.1% (worst 507.000)  sum 0.619  rival > 0: n=216 median 0.01
+K2, profile 3                      n=272   geomean 0.852 [0.755, 0.930]  better 93.4% equal 2.9% worse 3.7% (worst 1.245)  sum 0.986  rival > 0: n=269 median 0.974
+K2, profile 4                      n=272   geomean 0.126 [0.082, 0.186]  better 83.8% equal 15.8% worse 0.4% (worst 1.243)  sum 0.796  rival > 0: n=231 median 0.679
+K2, cluster large                  n=544   geomean 0.203 [0.156, 0.261]  better 61.6% equal 36.8% worse 1.7% (worst 1.245)  sum 0.908  rival > 0: n=349 median 0.83
+K2, cluster small                  n=544   geomean 0.184 [0.144, 0.233]  better 72.4% equal 26.7% worse 0.9% (worst 507.000)  sum 0.883  rival > 0: n=400 median 0.845
+K2, family atacseq                 n=384   geomean 0.266 [0.194, 0.369]  better 65.9% equal 33.3% worse 0.8% (worst 507.000)  sum 0.883  rival > 0: n=259 median 0.872
+K2, family bacass                  n=32    geomean 0.349 [0.349, 0.349]  better 43.8% equal 56.2% worse 0.0% (worst 1.000)  sum 0.719  rival > 0: n=18 median 0.4
+K2, family eager                   n=320   geomean 0.188 [0.145, 0.247]  better 65.6% equal 31.9% worse 2.5% (worst 106.000)  sum 0.903  rival > 0: n=218 median 0.818
+K2, family methylseq               n=352   geomean 0.133 [0.095, 0.184]  better 71.6% equal 27.6% worse 0.9% (worst 3.000)  sum 0.900  rival > 0: n=254 median 0.808
+ablation: with cuts / without      n=1088  geomean 0.691 [0.624, 0.759]  better 48.7% equal 46.2% worse 5.1% (worst 6499.000)  sum 0.994  rival > 0: n=643 median 0.999
+rules {'K1': True, 'K2': True, 'K3': True} | K4 gap (cost + 1) / (bound + 1): {'cases': 827, 'median': 1.0, 'p90': 1.0002180997179917, 'max': 4794.0} | rivals on cases with a proven optimum: {'cases': 637, 'optimal': 0.5447409733124019, 'geomean': 10.97700092549418}

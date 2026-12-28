@@ -1,0 +1,48 @@
+
+##### de: 40 of 40 files, 162864 rows, duplicates 0, starts 48, jobs 1392
+price line (mean finish h, mean g)
+ v       0.0      1.0      2.0      3.0      4.0      5.0      6.0      7.0      8.0      9.0      10.0     11.0     12.0     13.0     14.0     15.0     16.0     17.0     18.0     19.0     20.0     21.0     22.0     23.0     24.0     25.0     26.0     27.0     28.0
+mk     0.910    0.910    0.911    0.911    0.913    0.926    1.036    1.313    1.644    1.895    2.361    2.844    3.379    3.835    4.290    4.711    5.176    5.555    5.865    6.190    6.498    6.756    7.053    7.263    7.515    7.703    7.815    7.912    7.996
+co2  377.538  367.934  367.732  367.553  366.964  363.737  338.677  294.762  254.895  235.637  211.413  195.034  183.135  175.962  170.675  167.254  164.876  163.640  162.727  162.054  161.625  161.334  161.094  160.873  160.801  160.750  160.757  160.749  160.744
+cap_T 0.05: finish 7.817 h, 173.85 g, cap met 63.7% | best single price at the same emissions 4.016 h, saves 48.6%
+cap_T 0.1: finish 7.102 h, 179.94 g, cap met 76.9% | best single price at the same emissions 3.582 h, saves 49.6%
+cap_T 0.1499999999999999: finish 6.258 h, 186.56 g, cap met 84.4% | best single price at the same emissions 3.225 h, saves 48.5%
+cap_T 0.2999999999999999: finish 4.029 h, 212.99 g, cap met 95.7% | best single price at the same emissions 2.330 h, saves 42.2%
+cap_T 0.5999999999999999: finish 1.825 h, 265.98 g, cap met 96.7% | best single price at the same emissions 1.552 h, saves 14.9%
+cap_T0 0.05: finish 6.586 h, 178.47 g, cap met 51.8% | best single price at the same emissions 3.676 h, saves 44.2%
+cap_T0 0.1: finish 5.707 h, 186.09 g, cap met 59.6% | best single price at the same emissions 3.246 h, saves 43.1%
+cap_T0 0.1499999999999999: finish 4.810 h, 194.35 g, cap met 67.2% | best single price at the same emissions 2.874 h, saves 40.2%
+cap_T0 0.2999999999999999: finish 2.986 h, 220.74 g, cap met 80.7% | best single price at the same emissions 2.181 h, saves 26.9%
+cap_T0 0.5999999999999999: finish 1.669 h, 274.53 g, cap met 90.5% | best single price at the same emissions 1.481 h, saves 11.2%
+full 0.05: rows 4071, finish 8.269 h, 162.21 g | single price 5.515 h, saves 33.3%
+full 0.1: rows 4071, finish 7.812 h, 163.88 g | single price 5.065 h, saves 35.2%
+full 0.1499999999999999: rows 4071, finish 7.194 h, 166.13 g | single price 4.653 h, saves 35.3%
+delay 0 h, cap_T 0.1: 3.442 h, price 2.942 h
+delay 6 h, cap_T 0.1: 5.861 h, price 3.495 h
+delay 24 h, cap_T 0.1: 12.004 h, price 4.519 h
+share of emissions from the five largest workflows: 60%
+
+##### us: 40 of 40 files, 149292 rows, duplicates 0, starts 44, jobs 1276
+price line (mean finish h, mean g)
+ v       0.0      1.0      2.0      3.0      4.0      5.0      6.0      7.0      8.0      9.0      10.0     11.0     12.0     13.0     14.0     15.0     16.0     17.0     18.0     19.0     20.0     21.0     22.0     23.0     24.0     25.0     26.0     27.0     28.0
+mk     0.910    0.910    0.910    0.910    0.911    0.912    0.919    0.945    1.120    1.616    1.888    2.304    3.139    3.878    4.460    4.964    5.384    5.761    6.157    6.524    6.982    7.316    7.608    7.896    8.210    8.520    8.724    8.902    9.035
+co2  271.792  265.758  265.679  265.572  265.451  265.078  263.958  260.618  240.842  201.765  186.799  173.867  156.350  146.058  140.543  137.311  135.402  134.252  133.508  133.031  132.604  132.338  132.194  132.117  132.063  132.005  131.970  131.953  131.949
+cap_T 0.05: finish 7.922 h, 140.49 g, cap met 82.3% | best single price at the same emissions 4.468 h, saves 43.6%
+cap_T 0.1: finish 6.776 h, 145.86 g, cap met 91.0% | best single price at the same emissions 3.899 h, saves 42.5%
+cap_T 0.1499999999999999: finish 5.889 h, 151.64 g, cap met 95.8% | best single price at the same emissions 3.477 h, saves 41.0%
+cap_T 0.2999999999999999: finish 3.922 h, 169.72 g, cap met 98.3% | best single price at the same emissions 2.502 h, saves 36.2%
+cap_T 0.5999999999999999: finish 1.666 h, 204.54 g, cap met 99.0% | best single price at the same emissions 1.581 h, saves 5.1%
+cap_T0 0.05: finish 6.861 h, 142.60 g, cap met 67.4% | best single price at the same emissions 4.243 h, saves 38.2%
+cap_T0 0.1: finish 5.956 h, 148.40 g, cap met 76.9% | best single price at the same emissions 3.710 h, saves 37.7%
+cap_T0 0.1499999999999999: finish 5.163 h, 154.51 g, cap met 81.9% | best single price at the same emissions 3.272 h, saves 36.6%
+cap_T0 0.2999999999999999: finish 3.541 h, 172.28 g, cap met 86.4% | best single price at the same emissions 2.380 h, saves 32.8%
+cap_T0 0.5999999999999999: finish 1.611 h, 207.78 g, cap met 94.6% | best single price at the same emissions 1.540 h, saves 4.4%
+full 0.05: rows 3828, finish 8.507 h, 133.74 g | single price 6.034 h, saves 29.1%
+full 0.1: rows 3828, finish 7.770 h, 134.89 g | single price 5.552 h, saves 28.5%
+full 0.1499999999999999: rows 3828, finish 7.220 h, 136.56 g | single price 5.129 h, saves 29.0%
+delay 0 h, cap_T 0.1: 3.438 h, price 3.165 h
+delay 6 h, cap_T 0.1: 5.596 h, price 3.797 h
+delay 24 h, cap_T 0.1: 11.295 h, price 5.057 h
+share of emissions from the five largest workflows: 60%
+
+mean saving against cap_T at 5, 10, 15%, both regions: 45.6% | continue: True

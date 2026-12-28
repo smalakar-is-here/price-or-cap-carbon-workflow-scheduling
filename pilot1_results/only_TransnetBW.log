@@ -1,0 +1,24 @@
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 50 usable 50 weeks 25
+residual paths per start 181 182 starts 24
+compiled 7
+only_TransnetBW 93960 s 347
+                       fix   strict    feas      mk       co2
+arm                                                          
+plan_truth          0.1624   0.1624  1.0000  7.3301  163.2020
+best_of_candidates  0.2321   0.4625  0.9829  7.5267  163.1388
+old_truth           0.2519   0.3998  0.9903  7.3830  164.4875
+scen                0.3378  14.3020  0.8745  7.6578  165.8916
+plan_cut1.0         0.3795  15.4351  0.8258  7.1515  168.1548
+old_raw             0.4676  22.1772  0.7981  7.1726  170.2152
+plan_cut0.9         0.5083  21.0919  0.8281  7.6040  166.0784
+plan_cut0.8         0.5412  21.2996  0.8322  7.8010  165.1325
+plan_cut0.7         0.5542  21.3444  0.8372  7.9201  164.7833
+plan_cut0.6         0.5560  21.3672  0.8357  8.0878  164.7485
+plan_cut0.2         0.5569  21.3631  0.8375  8.1486  164.7193
+plan_margin         0.5574  21.3880  0.8380  8.1999  164.9285
+plan_cut0.4         0.5581  21.3692  0.8348  8.1456  164.7380
+old_cut0.2          0.5694  21.3902  0.8348  8.1387  165.3180
+old_margin          0.5718  21.4976  0.8317  8.2002  165.6926

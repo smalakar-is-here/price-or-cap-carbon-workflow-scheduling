@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the related article."
+title: "Code, plans and results for: Price or Cap? What Forecast Errors Cost in Carbon-Limited Workflow Scheduling"
+type: dataset
+repository-code: "https://github.com/smalakar-is-here/price-or-cap-carbon-workflow-scheduling"
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - {family-names: Malakar, given-names: Swagotam, affiliation: "United International University", orcid: "https://orcid.org/0009-0000-3335-3433"}
+  - {family-names: Malakar, given-names: Goutom, affiliation: "Jahangirnagar University", orcid: "https://orcid.org/0009-0003-6336-1831"}
+  - {family-names: Dey, given-names: Toma, affiliation: "Noakhali Science and Technology University", orcid: "https://orcid.org/0009-0005-4882-1996"}
+  - {family-names: Ahamed, given-names: Toukir, affiliation: "BRAC University", orcid: "https://orcid.org/0009-0005-4811-9646"}
+  - {family-names: Omi, given-names: "Md. Mushfiqul Haque", affiliation: "United International University", orcid: "https://orcid.org/0009-0006-3017-6463"}
+keywords: [carbon-aware scheduling, scientific workflows, forecast uncertainty, carbon budget, minimum cut]

@@ -1,0 +1,2 @@
+compiled 36 starts 24 jobs 696
+replay 37 40 3060 rows, s 926 of 962

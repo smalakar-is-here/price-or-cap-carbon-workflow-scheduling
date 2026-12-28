@@ -1,0 +1,11 @@
+de log quote loop_cap - open_min: -0.0055, replay starts resampled [-0.0784, +0.1478]
+de log quote loop_cap - open_cap: -0.0267, replay starts resampled [-0.2141, +0.0000]
+de log quote loop_cap - loop_min: +0.0327, replay starts resampled [-0.0291, +0.2361]
+de log quote loop_min - open_min: -0.0382, replay starts resampled [-0.2223, +0.0093]
+de weeks with loop_cap below 0.87: 2 of 25 
+ arm   loop_cap  loop_min  open_cap  open_min
+week                                        
+13       0.678     0.747     0.598     0.511
+24       0.787     0.655     0.816     0.782
+0        0.879     0.833     0.839     0.724
+16       0.931     0.937     0.713     0.672

@@ -1,0 +1,243 @@
+[{"stream_name":"stderr","time":2.367013954,"data":"/kaggle/src/script.py:5: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":2.367082211,"data":"  t0 = time.time(); W = \"/tmp/w\"; os.makedirs(W, exist_ok=True); os.chdir(W); tarfile.open(fileobj=io.BytesIO(base64.b85decode(CODE)), mode=\"r:xz\").extractall(W)\n"}
+,{"stream_name":"stdout","time":6.544469664,"data":"\t: Intel(R) Xeon(R) CPU @ 2.20GHz 4\n"}
+,{"stream_name":"stdout","time":6.580157778,"data":"g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\n"}
+,{"stream_name":"stdout","time":6.580725485,"data":"/tmp/w/CaWoSched/experiments\n"}
+,{"stream_name":"stderr","time":27.590602518,"data":"In file included from pricecut.cpp:24:\n"}
+,{"stream_name":"stderr","time":27.590651168,"data":"pricecut.hpp: In lambda function:\n"}
+,{"stream_name":"stderr","time":27.590657608,"data":"pricecut.hpp:100:153: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 4 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":27.590663707,"data":"  100 |     stopat = min(lim, b0 + guard); ll v = c.K.solve(st); if (c.K.aborted) { used[all] += el() - b0; if (lg) fprintf(stderr, \"%.2f cut stopped, nodes %lld step %d block %.3f reach %d globals %lld relabels %lld\\n\", el(), c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, c.K.globals, c.K.relabels); return false; }\n"}
+,{"stream_name":"stderr","time":27.590670519,"data":"      |                                                                                                                                                      ~~~^                                                                  ~~~~~\n"}
+,{"stream_name":"stderr","time":27.590675534,"data":"      |                                                                                                                                                         |                                                                      |\n"}
+,{"stream_name":"stderr","time":27.590680209,"data":"      |                                                                                                                                                         long long int                                                          StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":27.59068533,"data":"      |                                                                                                                                                      %ld\n"}
+,{"stream_name":"stderr","time":27.590689933,"data":"pricecut.hpp:100:194: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 8 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":27.590695232,"data":"  100 |     stopat = min(lim, b0 + guard); ll v = c.K.solve(st); if (c.K.aborted) { used[all] += el() - b0; if (lg) fprintf(stderr, \"%.2f cut stopped, nodes %lld step %d block %.3f reach %d globals %lld relabels %lld\\n\", el(), c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, c.K.globals, c.K.relabels); return false; }\n"}
+,{"stream_name":"stderr","time":27.590702494,"data":"      |                                                                                                                                                                                               ~~~^                                                                      ~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":27.590707196,"data":"      |                                                                                                                                                                                                  |                                                                          |\n"}
+,{"stream_name":"stderr","time":27.590742697,"data":"      |                                                                                                                                                                                                  long long int                                                              StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":27.590748092,"data":"      |                                                                                                                                                                                               %ld\n"}
+,{"stream_name":"stderr","time":27.590752792,"data":"pricecut.hpp:100:208: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 9 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":27.590757592,"data":"  100 |     stopat = min(lim, b0 + guard); ll v = c.K.solve(st); if (c.K.aborted) { used[all] += el() - b0; if (lg) fprintf(stderr, \"%.2f cut stopped, nodes %lld step %d block %.3f reach %d globals %lld relabels %lld\\n\", el(), c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, c.K.globals, c.K.relabels); return false; }\n"}
+,{"stream_name":"stderr","time":27.590762871,"data":"      |                                                                                                                                                                                                             ~~~^                                                                     ~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":27.590768248,"data":"      |                                                                                                                                                                                                                |                                                                         |\n"}
+,{"stream_name":"stderr","time":27.59077382,"data":"      |                                                                                                                                                                                                                long long int                                                             StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":27.590778943,"data":"      |                                                                                                                                                                                                             %ld\n"}
+,{"stream_name":"stderr","time":27.592365223,"data":"pricecut.hpp:105:58: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 5 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":27.592740469,"data":"  105 |     if (lg) fprintf(stderr, \"%.2f cut took %.3f nodes %lld step %d block %.3f reach %d value %.1f bound %lld schedule %lld polished %lld best %lld globals %lld relabels %lld\\n\", el(), last[all], c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, val, lb, cs, S.cost, bc, c.K.globals, c.K.relabels);\n"}
+,{"stream_name":"stderr","time":27.592754771,"data":"      |                                                       ~~~^                                                                                                                                         ~~~~~\n"}
+,{"stream_name":"stderr","time":27.5927604,"data":"      |                                                          |                                                                                                                                             |\n"}
+,{"stream_name":"stderr","time":27.592765272,"data":"      |                                                          long long int                                                                                                                                 StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":27.592781783,"data":"      |                                                       %ld\n"}
+,{"stream_name":"stderr","time":27.592788058,"data":"pricecut.hpp:105:159: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 14 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":27.592793188999998,"data":"  105 |     if (lg) fprintf(stderr, \"%.2f cut took %.3f nodes %lld step %d block %.3f reach %d value %.1f bound %lld schedule %lld polished %lld best %lld globals %lld relabels %lld\\n\", el(), last[all], c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, val, lb, cs, S.cost, bc, c.K.globals, c.K.relabels);\n"}
+,{"stream_name":"stderr","time":27.592800692,"data":"      |                                                                                                                                                            ~~~^                                                                                                          ~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":27.592807998,"data":"      |                                                                                                                                                               |                                                                                                              |\n"}
+,{"stream_name":"stderr","time":27.592813356,"data":"      |                                                                                                                                                               long long int                                                                                                  StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":27.592819262,"data":"      |                                                                                                                                                            %ld\n"}
+,{"stream_name":"stderr","time":27.592824503,"data":"pricecut.hpp:105:173: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 15 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":27.592829559,"data":"  105 |     if (lg) fprintf(stderr, \"%.2f cut took %.3f nodes %lld step %d block %.3f reach %d value %.1f bound %lld schedule %lld polished %lld best %lld globals %lld relabels %lld\\n\", el(), last[all], c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, val, lb, cs, S.cost, bc, c.K.globals, c.K.relabels);\n"}
+,{"stream_name":"stderr","time":27.592834818,"data":"      |                                                                                                                                                                          ~~~^                                                                                                         ~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":27.59284022,"data":"      |                                                                                                                                                                             |                                                                                                             |\n"}
+,{"stream_name":"stderr","time":27.592851425,"data":"      |                                                                                                                                                                             long long int                                                                                                 StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":27.592860376,"data":"      |                                                                                                                                                                          %ld\n"}
+,{"stream_name":"stdout","time":71.964253603,"data":"70 chipseq1000_large/setting2_chipseq1000_144_110_11_1_2 pricecut 1s\n"}
+,{"stream_name":"stdout","time":71.972096401,"data":"70 chipseq1000_large/setting2_chipseq1000_144_73_8_1_1 pricecut:s1=.0001 1s\n"}
+,{"stream_name":"stdout","time":71.997988241,"data":"70 chipseq1000_large/setting2_chipseq1000_144_110_11_1_2 pricecut:cut=0 1s\n"}
+,{"stream_name":"stdout","time":72.005664284,"data":"70 chipseq1000_large/setting2_chipseq1000_144_73_8_1_1 pricecut:all=0 1s\n"}
+,{"stream_name":"stdout","time":74.765620492,"data":"72 chipseq1000_large/setting3_chipseq1000_144_146_15_1_3 pricecut 3s\n"}
+,{"stream_name":"stdout","time":74.798074025,"data":"72 chipseq1000_large/setting3_chipseq1000_144_146_15_1_3 pricecut:win=0 3s\n"}
+,{"stream_name":"stdout","time":74.803952655,"data":"72 chipseq1000_large/setting3_chipseq1000_144_146_15_1_3 pricecut:blk=0 3s\n"}
+,{"stream_name":"stdout","time":75.52129476,"data":"73 chipseq1000_large/setting4_chipseq1000_144_219_22_1_4 pricecut:win=0 1s\n"}
+,{"stream_name":"stdout","time":75.54751167,"data":"73 chipseq1000_large/setting4_chipseq1000_144_219_22_1_4 pricecut:blk=0 1s\n"}
+,{"stream_name":"stdout","time":75.552511651,"data":"73 chipseq1000_large/setting4_chipseq1000_144_219_22_1_4 pricecut:all=0 1s\n"}
+,{"stream_name":"stdout","time":76.269492507,"data":"74 chipseq1000_small/setting1_chipseq1000_72_297_30_1_1 pricecut:all=0 1s\n"}
+,{"stream_name":"stdout","time":76.294001962,"data":"74 chipseq1000_large/setting4_chipseq1000_144_219_22_1_4 pricecut:s1=.0001 1s\n"}
+,{"stream_name":"stdout","time":76.316473222,"data":"74 chipseq1000_small/setting1_chipseq1000_72_297_30_1_1 pricecut:s1=.0001 1s\n"}
+,{"stream_name":"stdout","time":77.438315209,"data":"75 chipseq1000_small/setting2_chipseq1000_72_396_40_1_2 pricecut:cut=0 1s\n"}
+,{"stream_name":"stdout","time":77.512031595,"data":"75 chipseq1000_small/setting2_chipseq1000_72_396_40_1_2 pricecut 1s\n"}
+,{"stream_name":"stdout","time":132.694958053,"data":"130 chipseq1000_large/setting3_chipseq1000_144_146_15_1_3 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":136.611591464,"data":"134 chipseq1000_small/setting3_chipseq1000_72_594_60_1_3 pricecut 60s\n"}
+,{"stream_name":"stdout","time":137.745487557,"data":"135 chipseq1000_small/setting3_chipseq1000_72_594_60_1_3 pricecut:win=0 60s\n"}
+,{"stream_name":"stdout","time":137.795171263,"data":"135 chipseq1000_small/setting3_chipseq1000_72_594_60_1_3 pricecut:cut=0 60s\n"}
+,{"stream_name":"stdout","time":139.36976515,"data":"137 chipseq2000_large/setting4_chipseq2000_144_132_14_1_4 pricecut:win=0 3s\n"}
+,{"stream_name":"stdout","time":140.259682053,"data":"138 chipseq2000_large/setting4_chipseq2000_144_132_14_1_4 pricecut:s1=.0001 1s\n"}
+,{"stream_name":"stdout","time":140.519917021,"data":"138 chipseq2000_large/setting4_chipseq2000_144_132_14_1_4 pricecut:blk=0 3s\n"}
+,{"stream_name":"stdout","time":141.113035875,"data":"139 chipseq2000_large/setting2_chipseq2000_144_264_27_1_1 pricecut:all=0 1s\n"}
+,{"stream_name":"stdout","time":141.370992961,"data":"139 chipseq2000_large/setting2_chipseq2000_144_264_27_1_1 pricecut:s1=.0001 1s\n"}
+,{"stream_name":"stdout","time":142.914944294,"data":"141 chipseq2000_large/setting2_chipseq2000_144_396_40_1_2 pricecut 2s\n"}
+,{"stream_name":"stdout","time":143.003698055,"data":"141 chipseq2000_large/setting2_chipseq2000_144_396_40_1_2 pricecut:cut=0 2s\n"}
+,{"stream_name":"stdout","time":193.227711123,"data":"191 chipseq1000_small/setting3_chipseq1000_72_594_60_1_3 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":198.124637146,"data":"196 chipseq2000_large/setting4_chipseq2000_144_132_14_1_4 pricecut:all=0 60s\n"}
+,{"stream_name":"stdout","time":203.054131822,"data":"201 chipseq2000_small/setting3_chipseq2000_72_252_26_1_3 pricecut 60s\n"}
+,{"stream_name":"stdout","time":203.081210959,"data":"201 chipseq2000_small/setting3_chipseq2000_72_252_26_1_3 pricecut:cut=0 60s\n"}
+,{"stream_name":"stdout","time":253.360417959,"data":"251 chipseq2000_small/setting3_chipseq2000_72_252_26_1_3 pricecut:win=0 60s\n"}
+,{"stream_name":"stdout","time":258.262959579,"data":"256 chipseq2000_small/setting3_chipseq2000_72_252_26_1_3 pricecut:blk=0 60s\n"}
+,{"stream_name":"stdout","time":263.098044267,"data":"261 chipseq2000_small/setting4_chipseq2000_72_378_38_1_4 pricecut:blk=0 60s\n"}
+,{"stream_name":"stdout","time":263.181976631,"data":"261 chipseq2000_small/setting4_chipseq2000_72_378_38_1_4 pricecut:win=0 60s\n"}
+,{"stream_name":"stdout","time":263.897581791,"data":"262 chipseq2000_small/setting1_chipseq2000_72_756_76_1_1 pricecut:all=0 1s\n"}
+,{"stream_name":"stdout","time":263.994102933,"data":"262 chipseq2000_small/setting1_chipseq2000_72_756_76_1_1 pricecut:s1=.0001 1s\n"}
+,{"stream_name":"stdout","time":313.582940596,"data":"311 chipseq2000_small/setting4_chipseq2000_72_378_38_1_4 pricecut:all=0 60s\n"}
+,{"stream_name":"stdout","time":318.475135349,"data":"316 chipseq2000_small/setting4_chipseq2000_72_378_38_1_4 pricecut:s1=.0001 60s\n"}
+,{"stream_name":"stdout","time":324.108496248,"data":"322 chipseq4000_large/setting2_chipseq4000_144_248_25_1_2 pricecut 60s\n"}
+,{"stream_name":"stdout","time":324.13705189,"data":"322 chipseq4000_large/setting2_chipseq4000_144_248_25_1_2 pricecut:cut=0 60s\n"}
+,{"stream_name":"stdout","time":325.266970983,"data":"323 chipseq4000_large/setting3_chipseq4000_144_372_38_1_3 pricecut 12s\n"}
+,{"stream_name":"stdout","time":329.503245934,"data":"327 chipseq4000_large/setting3_chipseq4000_144_372_38_1_3 pricecut:win=0 5s\n"}
+,{"stream_name":"stdout","time":337.001404319,"data":"335 chipseq4000_large/setting3_chipseq4000_144_372_38_1_3 pricecut:blk=0 13s\n"}
+,{"stream_name":"stdout","time":353.570512259,"data":"351 chipseq4000_large/setting4_chipseq4000_144_496_50_1_4 pricecut:win=0 28s\n"}
+,{"stream_name":"stdout","time":378.869405275,"data":"377 chipseq4000_large/setting3_chipseq4000_144_372_38_1_3 pricecut:cut=0 60s\n"}
+,{"stream_name":"stdout","time":380.111489274,"data":"378 chipseq4000_small/setting1_chipseq4000_72_2121_213_1_1 pricecut:all=0 1s\n"}
+,{"stream_name":"stdout","time":381.387007911,"data":"379 chipseq4000_small/setting1_chipseq4000_72_2121_213_1_1 pricecut:s1=.0001 1s\n"}
+,{"stream_name":"stdout","time":389.80359565,"data":"387 chipseq4000_large/setting4_chipseq4000_144_496_50_1_4 pricecut:blk=0 60s\n"}
+,{"stream_name":"stdout","time":391.09355102,"data":"389 chipseq4000_small/setting2_chipseq4000_72_3182_319_1_2 pricecut 10s\n"}
+,{"stream_name":"stdout","time":397.428855393,"data":"395 chipseq4000_large/setting4_chipseq4000_144_496_50_1_4 pricecut:all=0 60s\n"}
+,{"stream_name":"stdout","time":413.823995672,"data":"411 chipseq4000_large/setting4_chipseq4000_144_496_50_1_4 pricecut:s1=.0001 60s\n"}
+,{"stream_name":"stdout","time":449.989823209,"data":"448 chipseq4000_small/setting2_chipseq4000_72_3182_319_1_2 pricecut:cut=0 60s\n"}
+,{"stream_name":"stdout","time":451.234018819,"data":"449 chipseq4000_small/setting3_chipseq4000_72_4242_425_1_3 pricecut 60s\n"}
+,{"stream_name":"stdout","time":454.090135199,"data":"452 chipseq4000_small/setting4_chipseq4000_72_6363_637_1_4 pricecut:win=0 3s\n"}
+,{"stream_name":"stdout","time":456.812091517,"data":"454 chipseq4000_small/setting4_chipseq4000_72_6363_637_1_4 pricecut:blk=0 3s\n"}
+,{"stream_name":"stdout","time":457.631448489,"data":"455 chipseq4000_small/setting3_chipseq4000_72_4242_425_1_3 pricecut:cut=0 60s\n"}
+,{"stream_name":"stdout","time":459.567166175,"data":"457 chipseq4000_small/setting4_chipseq4000_72_6363_637_1_4 pricecut:all=0 3s\n"}
+,{"stream_name":"stdout","time":460.10433124,"data":"458 chipseq4000_small/setting4_chipseq4000_72_6363_637_1_4 pricecut:s1=.0001 2s\n"}
+,{"stream_name":"stdout","time":461.604672207,"data":"459 chipseq8000_large/setting2_chipseq8000_144_747_75_1_1 pricecut:all=0 2s\n"}
+,{"stream_name":"stdout","time":462.292326217,"data":"460 chipseq8000_large/setting2_chipseq8000_144_747_75_1_1 pricecut:s1=.0001 2s\n"}
+,{"stream_name":"stdout","time":466.168186025,"data":"464 chipseq8000_large/setting2_chipseq8000_144_996_100_1_2 pricecut 5s\n"}
+,{"stream_name":"stdout","time":474.153980847,"data":"472 chipseq8000_large/setting2_chipseq8000_144_996_100_1_2 pricecut:cut=0 12s\n"}
+,{"stream_name":"stdout","time":474.456563012,"data":"472 chipseq4000_small/setting3_chipseq4000_72_4242_425_1_3 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":510.612486937,"data":"508 chipseq4000_small/setting3_chipseq4000_72_4242_425_1_3 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":526.454118921,"data":"524 chipseq8000_large/setting3_chipseq8000_144_1494_150_1_3 pricecut 60s\n"}
+,{"stream_name":"stdout","time":534.44071614,"data":"532 chipseq8000_large/setting3_chipseq8000_144_1494_150_1_3 pricecut:cut=0 60s\n"}
+,{"stream_name":"stdout","time":534.655501466,"data":"532 chipseq8000_large/setting3_chipseq8000_144_1494_150_1_3 pricecut:win=0 60s\n"}
+,{"stream_name":"stdout","time":571.121642062,"data":"569 chipseq8000_large/setting3_chipseq8000_144_1494_150_1_3 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":586.777944897,"data":"584 chipseq8000_small/setting4_chipseq8000_72_961_97_1_4 pricecut:win=0 60s\n"}
+,{"stream_name":"stdout","time":589.348634618,"data":"587 chipseq8000_small/setting1_chipseq8000_72_1922_193_1_1 pricecut:all=0 3s\n"}
+,{"stream_name":"stdout","time":591.518618776,"data":"589 chipseq8000_small/setting1_chipseq8000_72_1922_193_1_1 pricecut:s1=.0001 2s\n"}
+,{"stream_name":"stdout","time":594.964276987,"data":"593 chipseq8000_small/setting4_chipseq8000_72_961_97_1_4 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":595.000689132,"data":"593 chipseq8000_small/setting4_chipseq8000_72_961_97_1_4 pricecut:all=0 60s\n"}
+,{"stream_name":"stdout","time":597.034898063,"data":"595 chipseq8000_small/setting2_chipseq8000_72_2883_289_1_2 pricecut 6s\n"}
+,{"stream_name":"stdout","time":606.547648081,"data":"604 chipseq8000_small/setting2_chipseq8000_72_2883_289_1_2 pricecut:cut=0 12s\n"}
+,{"stream_name":"stdout","time":631.600378066,"data":"629 chipseq8000_small/setting4_chipseq8000_72_961_97_1_4 pricecut:s1=.0001 60s\n"}
+,{"stream_name":"stdout","time":655.382668005,"data":"653 chipseq10000_large/setting3_chipseq10000_144_607_61_1_3 pricecut 60s\n"}
+,{"stream_name":"stdout","time":657.461620312,"data":"655 chipseq10000_large/setting3_chipseq10000_144_607_61_1_3 pricecut:cut=0 60s\n"}
+,{"stream_name":"stdout","time":667.409506013,"data":"665 chipseq10000_large/setting3_chipseq10000_144_607_61_1_3 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":692.079503443,"data":"690 chipseq10000_large/setting3_chipseq10000_144_607_61_1_3 pricecut:blk=0 60s\n"}
+,{"stream_name":"stdout","time":715.881780292,"data":"714 chipseq10000_large/setting4_chipseq10000_144_911_92_1_4 pricecut:win=0 60s\n"}
+,{"stream_name":"stdout","time":717.90420068,"data":"716 chipseq10000_large/setting2_chipseq10000_144_1821_183_1_1 pricecut:all=0 2s\n"}
+,{"stream_name":"stdout","time":719.875670146,"data":"718 chipseq10000_large/setting4_chipseq10000_144_911_92_1_4 pricecut:blk=0 62s\n"}
+,{"stream_name":"stdout","time":720.115960565,"data":"718 chipseq10000_large/setting2_chipseq10000_144_1821_183_1_1 pricecut:s1=.0001 2s\n"}
+,{"stream_name":"stdout","time":727.82657447,"data":"725 chipseq10000_large/setting4_chipseq10000_144_911_92_1_4 pricecut:all=0 60s\n"}
+,{"stream_name":"stdout","time":753.508649209,"data":"751 chipseq10000_large/setting4_chipseq10000_144_911_92_1_4 pricecut:s1=.0001 61s\n"}
+,{"stream_name":"stdout","time":780.351279221,"data":"778 chipseq10000_small/setting2_chipseq10000_72_1194_120_1_2 pricecut 60s\n"}
+,{"stream_name":"stdout","time":780.545711861,"data":"778 chipseq10000_small/setting2_chipseq10000_72_1194_120_1_2 pricecut:cut=0 60s\n"}
+,{"stream_name":"stdout","time":788.27932589,"data":"786 chipseq10000_small/setting3_chipseq10000_72_1791_180_1_3 pricecut 60s\n"}
+,{"stream_name":"stdout","time":813.760474957,"data":"811 chipseq10000_small/setting3_chipseq10000_72_1791_180_1_3 pricecut:cut=0 60s\n"}
+,{"stream_name":"stdout","time":840.60392621,"data":"838 chipseq10000_small/setting3_chipseq10000_72_1791_180_1_3 pricecut:win=0 60s\n"}
+,{"stream_name":"stdout","time":840.959335624,"data":"839 chipseq10000_small/setting3_chipseq10000_72_1791_180_1_3 pricecut:blk=0 60s\n"}
+,{"stream_name":"stdout","time":848.52964684,"data":"846 chipseq10000_small/setting4_chipseq10000_72_2388_239_1_4 pricecut:win=0 60s\n"}
+,{"stream_name":"stdout","time":851.950423343,"data":"850 chipseq15000_large/setting2_chipseq15000_144_897_90_1_1 pricecut:all=0 3s\n"}
+,{"stream_name":"stdout","time":855.347915398,"data":"853 chipseq15000_large/setting2_chipseq15000_144_897_90_1_1 pricecut:s1=.0001 3s\n"}
+,{"stream_name":"stdout","time":874.238468113,"data":"872 chipseq10000_small/setting4_chipseq10000_72_2388_239_1_4 pricecut:blk=0 60s\n"}
+,{"stream_name":"stdout","time":879.492846869,"data":"877 chipseq15000_large/setting2_chipseq15000_144_1346_135_1_2 pricecut 24s\n"}
+,{"stream_name":"stdout","time":901.269481791,"data":"899 chipseq10000_small/setting4_chipseq10000_72_2388_239_1_4 pricecut:all=0 61s\n"}
+,{"stream_name":"stdout","time":901.531882257,"data":"899 chipseq10000_small/setting4_chipseq10000_72_2388_239_1_4 pricecut:s1=.0001 61s\n"}
+,{"stream_name":"stdout","time":934.877799276,"data":"933 chipseq15000_large/setting2_chipseq15000_144_1346_135_1_2 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":940.079672446,"data":"938 chipseq15000_large/setting3_chipseq15000_144_1794_180_1_3 pricecut 61s\n"}
+,{"stream_name":"stdout","time":943.70401092,"data":"941 chipseq15000_large/setting4_chipseq15000_144_2691_270_1_4 pricecut:win=0 4s\n"}
+,{"stream_name":"stdout","time":947.158337823,"data":"945 chipseq15000_large/setting4_chipseq15000_144_2691_270_1_4 pricecut:blk=0 3s\n"}
+,{"stream_name":"stdout","time":950.571933992,"data":"948 chipseq15000_large/setting4_chipseq15000_144_2691_270_1_4 pricecut:all=0 3s\n"}
+,{"stream_name":"stdout","time":954.049680378,"data":"952 chipseq15000_large/setting4_chipseq15000_144_2691_270_1_4 pricecut:s1=.0001 3s\n"}
+,{"stream_name":"stdout","time":960.132914772,"data":"958 chipseq15000_small/setting1_chipseq15000_72_2691_270_1_1 pricecut:all=0 6s\n"}
+,{"stream_name":"stdout","time":962.416568781,"data":"960 chipseq15000_large/setting3_chipseq15000_144_1794_180_1_3 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":962.525073872,"data":"960 chipseq15000_large/setting3_chipseq15000_144_1794_180_1_3 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":969.883258502,"data":"968 chipseq15000_small/setting1_chipseq15000_72_2691_270_1_1 pricecut:s1=.0001 10s\n"}
+,{"stream_name":"stdout","time":995.740799597,"data":"993 chipseq15000_large/setting3_chipseq15000_144_1794_180_1_3 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1015.596996024,"data":"1013 chipseq15000_small/setting2_chipseq15000_72_3588_359_1_2 pricecut 53s\n"}
+,{"stream_name":"stdout","time":1023.081049036,"data":"1021 chipseq15000_small/setting2_chipseq15000_72_3588_359_1_2 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1030.418982648,"data":"1028 chipseq15000_small/setting3_chipseq15000_72_5382_539_1_3 pricecut 61s\n"}
+,{"stream_name":"stdout","time":1056.132162166,"data":"1054 chipseq15000_small/setting3_chipseq15000_72_5382_539_1_3 pricecut:cut=0 60s\n"}
+,{"stream_name":"stdout","time":1076.136471209,"data":"1074 chipseq15000_small/setting3_chipseq15000_72_5382_539_1_3 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1083.631000379,"data":"1081 chipseq15000_small/setting3_chipseq15000_72_5382_539_1_3 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1091.125159819,"data":"1089 chipseq18000_large/setting4_chipseq18000_144_1083_109_1_4 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1094.969037275,"data":"1093 chipseq18000_large/setting2_chipseq18000_144_2166_217_1_1 pricecut:all=0 4s\n"}
+,{"stream_name":"stdout","time":1098.761535993,"data":"1096 chipseq18000_large/setting2_chipseq18000_144_2166_217_1_1 pricecut:s1=.0001 4s\n"}
+,{"stream_name":"stdout","time":1112.597480689,"data":"1110 chipseq18000_large/setting2_chipseq18000_144_3249_325_1_2 pricecut 14s\n"}
+,{"stream_name":"stdout","time":1116.98448073,"data":"1115 chipseq18000_large/setting4_chipseq18000_144_1083_109_1_4 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1129.421308962,"data":"1127 chipseq18000_large/setting2_chipseq18000_144_3249_325_1_2 pricecut:cut=0 17s\n"}
+,{"stream_name":"stdout","time":1136.893338586,"data":"1135 chipseq18000_large/setting4_chipseq18000_144_1083_109_1_4 pricecut:all=0 61s\n"}
+,{"stream_name":"stdout","time":1144.58417289,"data":"1142 chipseq18000_large/setting4_chipseq18000_144_1083_109_1_4 pricecut:s1=.0001 61s\n"}
+,{"stream_name":"stdout","time":1177.582868953,"data":"1175 chipseq18000_small/setting3_chipseq18000_72_2167_217_1_3 pricecut 61s\n"}
+,{"stream_name":"stdout","time":1189.984158147,"data":"1188 chipseq18000_small/setting3_chipseq18000_72_2167_217_1_3 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1198.107915578,"data":"1196 chipseq18000_small/setting3_chipseq18000_72_2167_217_1_3 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1205.281382233,"data":"1203 chipseq18000_small/setting3_chipseq18000_72_2167_217_1_3 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1238.118124306,"data":"1236 chipseq18000_small/setting4_chipseq18000_72_3251_326_1_4 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1244.38312381,"data":"1242 chipseq18000_small/setting1_chipseq18000_72_6501_651_1_1 pricecut:all=0 6s\n"}
+,{"stream_name":"stdout","time":1250.663254313,"data":"1248 chipseq18000_small/setting4_chipseq18000_72_3251_326_1_4 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1255.74206366,"data":"1253 chipseq18000_small/setting1_chipseq18000_72_6501_651_1_1 pricecut:s1=.0001 11s\n"}
+,{"stream_name":"stdout","time":1258.928099788,"data":"1257 chipseq18000_small/setting4_chipseq18000_72_3251_326_1_4 pricecut:all=0 61s\n"}
+,{"stream_name":"stdout","time":1265.921383304,"data":"1264 chipseq18000_small/setting4_chipseq18000_72_3251_326_1_4 pricecut:s1=.0001 61s\n"}
+,{"stream_name":"stdout","time":1311.322127086,"data":"1309 chipseq20000_large/setting2_chipseq20000_144_1222_123_1_2 pricecut 61s\n"}
+,{"stream_name":"stdout","time":1316.378670077,"data":"1314 chipseq20000_large/setting2_chipseq20000_144_1222_123_1_2 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1319.476422853,"data":"1317 chipseq20000_large/setting3_chipseq20000_144_1833_184_1_3 pricecut 61s\n"}
+,{"stream_name":"stdout","time":1326.54745524,"data":"1324 chipseq20000_large/setting3_chipseq20000_144_1833_184_1_3 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1372.068856379,"data":"1370 chipseq20000_large/setting3_chipseq20000_144_1833_184_1_3 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1377.014873236,"data":"1375 chipseq20000_large/setting3_chipseq20000_144_1833_184_1_3 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1380.07801799,"data":"1378 chipseq20000_large/setting4_chipseq20000_144_2444_245_1_4 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1387.374395598,"data":"1385 chipseq20000_large/setting4_chipseq20000_144_2444_245_1_4 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1432.734070537,"data":"1430 chipseq20000_large/setting4_chipseq20000_144_2444_245_1_4 pricecut:all=0 61s\n"}
+,{"stream_name":"stdout","time":1437.602278152,"data":"1435 chipseq20000_large/setting4_chipseq20000_144_2444_245_1_4 pricecut:s1=.0001 61s\n"}
+,{"stream_name":"stdout","time":1440.729946087,"data":"1438 chipseq20000_small/setting1_chipseq20000_72_2400_240_1_1 pricecut:all=0 61s\n"}
+,{"stream_name":"stdout","time":1448.134026435,"data":"1446 chipseq20000_small/setting1_chipseq20000_72_2400_240_1_1 pricecut:s1=.0001 61s\n"}
+,{"stream_name":"stdout","time":1493.471933213,"data":"1491 chipseq20000_small/setting2_chipseq20000_72_3600_360_1_2 pricecut 61s\n"}
+,{"stream_name":"stdout","time":1498.20224724,"data":"1496 chipseq20000_small/setting2_chipseq20000_72_3600_360_1_2 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1501.310750935,"data":"1499 chipseq20000_small/setting3_chipseq20000_72_4800_480_1_3 pricecut 61s\n"}
+,{"stream_name":"stdout","time":1508.70866261,"data":"1506 chipseq20000_small/setting3_chipseq20000_72_4800_480_1_3 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1553.988370939,"data":"1552 chipseq20000_small/setting3_chipseq20000_72_4800_480_1_3 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1558.813232907,"data":"1556 chipseq20000_small/setting3_chipseq20000_72_4800_480_1_3 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1562.032363451,"data":"1560 chipseq20000_small/setting4_chipseq20000_72_7200_720_1_4 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1567.086491192,"data":"1565 chipseq25000_large/setting2_chipseq25000_144_2250_225_1_1 pricecut:all=0 5s\n"}
+,{"stream_name":"stdout","time":1569.429687499,"data":"1567 chipseq20000_small/setting4_chipseq20000_72_7200_720_1_4 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1571.902110652,"data":"1570 chipseq25000_large/setting2_chipseq25000_144_2250_225_1_1 pricecut:s1=.0001 5s\n"}
+,{"stream_name":"stdout","time":1581.455213794,"data":"1579 chipseq25000_large/setting2_chipseq25000_144_3000_300_1_2 pricecut 12s\n"}
+,{"stream_name":"stdout","time":1615.014880715,"data":"1613 chipseq20000_small/setting4_chipseq20000_72_7200_720_1_4 pricecut:all=0 61s\n"}
+,{"stream_name":"stdout","time":1619.622679706,"data":"1617 chipseq20000_small/setting4_chipseq20000_72_7200_720_1_4 pricecut:s1=.0001 61s\n"}
+,{"stream_name":"stdout","time":1632.806396894,"data":"1630 chipseq25000_large/setting2_chipseq25000_144_3000_300_1_2 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1642.362630241,"data":"1640 chipseq25000_large/setting3_chipseq25000_144_4500_450_1_3 pricecut 61s\n"}
+,{"stream_name":"stdout","time":1675.779307094,"data":"1673 chipseq25000_large/setting3_chipseq25000_144_4500_450_1_3 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1680.544095163,"data":"1678 chipseq25000_large/setting3_chipseq25000_144_4500_450_1_3 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1693.499781623,"data":"1691 chipseq25000_large/setting3_chipseq25000_144_4500_450_1_3 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1703.230951936,"data":"1701 chipseq25000_small/setting4_chipseq25000_72_3003_301_1_4 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1712.425355625,"data":"1710 chipseq25000_small/setting1_chipseq25000_72_6006_601_1_1 pricecut:all=0 9s\n"}
+,{"stream_name":"stdout","time":1736.852010638,"data":"1735 chipseq25000_small/setting4_chipseq25000_72_3003_301_1_4 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1739.554700456,"data":"1737 chipseq25000_small/setting1_chipseq25000_72_6006_601_1_1 pricecut:s1=.0001 27s\n"}
+,{"stream_name":"stdout","time":1741.487610629,"data":"1739 chipseq25000_small/setting4_chipseq25000_72_3003_301_1_4 pricecut:all=0 61s\n"}
+,{"stream_name":"stdout","time":1754.423923031,"data":"1752 chipseq25000_small/setting4_chipseq25000_72_3003_301_1_4 pricecut:s1=.0001 61s\n"}
+,{"stream_name":"stdout","time":1797.620000723,"data":"1795 chipseq25000_small/setting2_chipseq25000_72_9009_901_1_2 pricecut 61s\n"}
+,{"stream_name":"stdout","time":1800.270286151,"data":"1798 chipseq25000_small/setting2_chipseq25000_72_9009_901_1_2 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1802.557960144,"data":"1800 chipseq30000_large/setting3_chipseq30000_144_1806_181_1_3 pricecut 61s\n"}
+,{"stream_name":"stdout","time":1815.336133324,"data":"1813 chipseq30000_large/setting3_chipseq30000_144_1806_181_1_3 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1858.593139797,"data":"1856 chipseq30000_large/setting3_chipseq30000_144_1806_181_1_3 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1861.235403496,"data":"1859 chipseq30000_large/setting3_chipseq30000_144_1806_181_1_3 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1863.493244098,"data":"1861 chipseq30000_large/setting4_chipseq30000_144_2709_271_1_4 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1869.311371289,"data":"1867 chipseq30000_large/setting2_chipseq30000_144_5418_542_1_1 pricecut:all=0 6s\n"}
+,{"stream_name":"stdout","time":1875.177115944,"data":"1873 chipseq30000_large/setting2_chipseq30000_144_5418_542_1_1 pricecut:s1=.0001 6s\n"}
+,{"stream_name":"stdout","time":1876.51184304,"data":"1874 chipseq30000_large/setting4_chipseq30000_144_2709_271_1_4 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":1919.634286845,"data":"1917 chipseq30000_large/setting4_chipseq30000_144_2709_271_1_4 pricecut:all=0 61s\n"}
+,{"stream_name":"stdout","time":1922.467031743,"data":"1920 chipseq30000_large/setting4_chipseq30000_144_2709_271_1_4 pricecut:s1=.0001 61s\n"}
+,{"stream_name":"stdout","time":1936.331337664,"data":"1934 chipseq30000_small/setting2_chipseq30000_72_3615_362_1_2 pricecut 61s\n"}
+,{"stream_name":"stdout","time":1937.471161922,"data":"1935 chipseq30000_small/setting2_chipseq30000_72_3615_362_1_2 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1980.8430722,"data":"1979 chipseq30000_small/setting3_chipseq30000_72_5423_543_1_3 pricecut 61s\n"}
+,{"stream_name":"stdout","time":1983.392606329,"data":"1981 chipseq30000_small/setting3_chipseq30000_72_5423_543_1_3 pricecut:cut=0 61s\n"}
+,{"stream_name":"stdout","time":1997.294792692,"data":"1995 chipseq30000_small/setting3_chipseq30000_72_5423_543_1_3 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":1998.6558142,"data":"1996 chipseq30000_small/setting3_chipseq30000_72_5423_543_1_3 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":2041.787956174,"data":"2039 chipseq30000_small/setting4_chipseq30000_72_7230_723_1_4 pricecut:win=0 61s\n"}
+,{"stream_name":"stdout","time":2044.265862732,"data":"2042 chipseq30000_small/setting4_chipseq30000_72_7230_723_1_4 pricecut:blk=0 61s\n"}
+,{"stream_name":"stdout","time":2057.607513009,"data":"2055 chipseq30000_small/setting4_chipseq30000_72_7230_723_1_4 pricecut:all=0 60s\n"}
+,{"stream_name":"stdout","time":2058.900876342,"data":"2057 chipseq30000_small/setting4_chipseq30000_72_7230_723_1_4 pricecut:s1=.0001 60s\n"}
+,{"stream_name":"stdout","time":2058.901403058,"data":"left 0 sha b90a91d939b38114d1e31903f88e96b6fefbc78be8d04765941de8540e107934\n"}
+,{"stream_name":"stderr","time":2062.360589055,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2062.360629476,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2062.871664645,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2062.871693552,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2065.918584054,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2067.481167624,"data":"[NbConvertApp] Writing 381122 bytes to __results__.html\n"}
+]

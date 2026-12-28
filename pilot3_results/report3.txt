@@ -1,0 +1,44 @@
+main 0 8 32760 s 1434
+main 1 8 32760 s 1444
+main 2 8 32580 s 1408
+main 3 8 32580 s 1429
+main 4 8 32580 s 1414
+main 5 8 32580 s 1399
+main 6 8 32580 s 1383
+main 7 8 32580 s 1414
+8 shards 261000
+                          fix  strict       met  expected  pred_miss
+arm                                                                 
+plan_truth             0.1490  0.1490  100.0000       NaN        NaN
+best_of_candidates     0.2895  0.4139   88.3602       NaN        NaN
+old_truth              0.3310  0.3963   92.0690       NaN        NaN
+scen_recent90_wide1.3  0.4000  1.0115   77.1418    0.2366     0.0969
+scen_recent90          0.4010  1.0130   77.5709    0.2167     0.0838
+scen_all               0.4037  1.0140   77.1801    0.2284     0.0900
+scen_all_wide1.3       0.4041  1.0175   76.4828    0.2514     0.1081
+scen_wide1.3           0.4093  1.0283   76.0766    0.2535     0.1090
+scen                   0.4109  1.0278   76.2452    0.2283     0.0926
+plan_cut0.9            0.4535  1.4221   75.2337       NaN        NaN
+plan_cut1.0            0.4576  1.0883   70.4444       NaN        NaN
+plan_cut0.8            0.4620  1.1924   76.3448       NaN        NaN
+plan_cut0.7            0.4628  1.1873   76.8659       NaN        NaN
+plan_cut0.2            0.4637  1.1855   77.6245       NaN        NaN
+plan_cut0.6            0.4643  1.1880   76.9808       NaN        NaN
+plan_cut0.4            0.4660  1.1889   77.2720       NaN        NaN
+plan_margin            0.4667  1.2041   76.8506       NaN        NaN
+old_cut0.2             0.4710  1.2070   77.0115       NaN        NaN
+old_margin             0.4722  1.2364   76.3372       NaN        NaN
+old_raw                0.6520  1.7652   49.2031       NaN        NaN
+same as pilot 1 (shared arms): 195750 max diff 0.0
+scen                     - scen         +0.0000 [+0.0000, +0.0000] 0/0
+scen                     - plan_cut0.9  -0.0426 [-0.0634, -0.0224] 20/5
+scen_all                 - scen         -0.0072 [-0.0163, +0.0010] 18/7
+scen_all                 - plan_cut0.9  -0.0498 [-0.0700, -0.0310] 22/3
+scen_all_wide1.3         - scen         -0.0068 [-0.0164, +0.0010] 14/11
+scen_all_wide1.3         - plan_cut0.9  -0.0494 [-0.0722, -0.0269] 20/5
+scen_recent90            - scen         -0.0099 [-0.0253, +0.0049] 15/10
+scen_recent90            - plan_cut0.9  -0.0525 [-0.0767, -0.0297] 23/2
+scen_recent90_wide1.3    - scen         -0.0109 [-0.0277, +0.0039] 15/10
+scen_recent90_wide1.3    - plan_cut0.9  -0.0535 [-0.0802, -0.0282] 22/3
+scen_wide1.3             - scen         -0.0016 [-0.0077, +0.0038] 12/13
+scen_wide1.3             - plan_cut0.9  -0.0442 [-0.0663, -0.0222] 20/5

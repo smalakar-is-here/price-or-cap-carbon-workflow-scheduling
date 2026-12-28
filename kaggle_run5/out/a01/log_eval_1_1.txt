@@ -1,0 +1,3 @@
+starts drawn 50 usable 50 weeks 25
+compiled 16 starts 24 jobs 696
+eval 1 40 3564 rows, s 1197 of 1213

@@ -1,0 +1,4 @@
+chipseq8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=0/do=heft+free,60,1200
+chipseq4000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=0/do=heft+free,60,900
+chipseq2000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,60,200
+chipseq1000_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,60,300

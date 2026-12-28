@@ -1,0 +1,61 @@
+                       fix  strict       met  finish_h       co2
+arm                                                             
+plan_truth          0.1490  0.1490  100.0000    8.0728  175.1944
+best_of_candidates  0.2895  0.4139   88.3602    8.3333  180.7912
+old_truth           0.3310  0.3963   92.0690    7.9436  183.4384
+scen                0.4109  1.0278   76.2452    8.4457  185.4506
+plan_cut0.9         0.4535  1.4221   75.2337    8.9484  185.2698
+plan_cut1.0         0.4576  1.0883   70.4444    8.3120  187.1576
+plan_cut0.8         0.4620  1.1924   76.3448    9.3048  184.2903
+plan_cut0.7         0.4628  1.1873   76.8659    9.4441  183.8475
+plan_cut0.2         0.4637  1.1855   77.6245    9.6200  183.5437
+plan_cut0.6         0.4643  1.1880   76.9808    9.5013  183.7484
+plan_cut0.4         0.4660  1.1889   77.2720    9.6113  183.5992
+plan_margin         0.4667  1.2041   76.8506    9.7609  184.2166
+old_cut0.2          0.4710  1.2070   77.0115    9.6856  184.2197
+old_margin          0.4722  1.2364   76.3372    9.7996  185.3181
+old_raw             0.6520  1.7652   49.2031    8.0356  197.7462
+
+weeks 25 best baseline: plan_cut0.9
+scen - plan_cut0.9  -0.0426 [-0.0634, -0.0224] weeks 20/5 better/worse
+scen - old_cut0.2   -0.0601 [-0.0852, -0.0358] weeks 21/4 better/worse
+scen - plan_margin  -0.0558 [-0.0834, -0.0298] weeks 20/5 better/worse
+scen - old_raw      -0.2412 [-0.2961, -0.1928] weeks 25/0 better/worse
+scen - plan_cut1.0  -0.0467 [-0.0670, -0.0265] weeks 22/3 better/worse
+room left: best_of_candidates - scen -0.1214 [-0.1503, -0.0941] weeks 25/0 better/worse
+room left: plan_truth - scen -0.2619 [-0.3260, -0.2040] weeks 25/0 better/worse
+
+by D
+arm  old_cut0.2  old_raw  plan_cut0.9  plan_truth    scen
+D                                                        
+0        0.4396   0.6683       0.4165      0.2399  0.3674
+6        0.4871   0.6694       0.4632      0.1257  0.4127
+24       0.4862   0.6185       0.4807      0.0814  0.4525
+
+by gamma
+arm    old_cut0.2  old_raw  plan_cut0.9  plan_truth    scen
+gamma                                                      
+0.05       0.5303   0.6989       0.5282      0.1579  0.4842
+0.10       0.4616   0.6392       0.4475      0.1474  0.4045
+0.15       0.4209   0.6180       0.3848      0.1416  0.3439
+
+predicted vs actual miss share (scen)
+                  n  predicted  actual
+bin                                   
+(-0.01, 0.05]  6553      0.013   0.140
+(0.05, 0.2]    4610      0.111   0.286
+(0.2, 0.4]     1550      0.277   0.421
+(0.4, 0.6]      284      0.473   0.690
+(0.6, 0.8]       12      0.636   1.000
+(0.8, 1.0]       41      1.000   0.073
+expected cost 0.2283 actual 0.4109
+
+workflows better/worse 28 1 leave-one-out -0.0442 -0.0419
+
+rows/only_50Hertz_t.pkl.gz 12 weeks {'plan_truth': 0.1524, 'best_of_candidates': 0.2029, 'old_truth': 0.2291, 'scen': 0.3579, 'plan_cut1.0': 0.3836, 'old_raw': 0.4458, 'plan_cut0.9': 0.46, 'plan_cut0.7': 0.4759, 'plan_cut0.8': 0.4786, 'plan_margin': 0.4898, 'plan_cut0.6': 0.49, 'plan_cut0.2': 0.4943, 'plan_cut0.4': 0.4944, 'old_margin': 0.5039, 'old_cut0.2': 0.5048}
+
+rows/only_Amprion_t.pkl.gz 12 weeks {'plan_truth': 0.1554, 'best_of_candidates': 0.2144, 'old_truth': 0.2314, 'scen': 0.3156, 'plan_cut1.0': 0.3538, 'old_raw': 0.3923, 'plan_cut0.9': 0.4127, 'plan_cut0.8': 0.4201, 'plan_cut0.7': 0.4209, 'plan_margin': 0.4215, 'plan_cut0.2': 0.4225, 'plan_cut0.4': 0.4225, 'plan_cut0.6': 0.4225, 'old_cut0.2': 0.4391, 'old_margin': 0.4405}
+
+rows/only_TransnetBW_t.pkl.gz 12 weeks {'plan_truth': 0.1624, 'best_of_candidates': 0.2321, 'old_truth': 0.2519, 'scen': 0.3378, 'plan_cut1.0': 0.3795, 'old_raw': 0.4676, 'plan_cut0.9': 0.5083, 'plan_cut0.8': 0.5412, 'plan_cut0.7': 0.5542, 'plan_cut0.6': 0.556, 'plan_cut0.2': 0.5569, 'plan_margin': 0.5574, 'plan_cut0.4': 0.5581, 'old_cut0.2': 0.5694, 'old_margin': 0.5718}
+
+RULE 1 (<= -0.03): True | RULE 2 (interval below 0): True | RULE 3 (<= +0.02, mean of areas): True [-0.0879 -0.0767 -0.1298]

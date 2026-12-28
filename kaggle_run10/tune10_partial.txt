@@ -1,0 +1,36 @@
+PARTIAL: German shard 19 of 40 missing (planner error, see PILOT10_PLAN.md)
+
+de: 39 of 40 files, 73278 rows, duplicates 0, rows per arm [12213], starts 48
+              score     met  finish_h       co2     sec  sec_max
+arm                                                             
+full_more    0.3784  0.7581    7.7230  164.0641  1.1430  13.9449
+full         0.3801  0.7589    7.7585  164.0703  0.3688   4.8696
+ls_point     0.3849  0.7784    7.9790  158.4079  1.8063  27.4880
+ls_2000      0.3921  0.7754    7.9563  158.2700  1.9558  24.7824
+ls_500       0.3936  0.7752    7.9945  159.4958  0.7563   9.2314
+ls_2000_r05  0.3979  0.7791    8.0726  158.1686  1.9810  22.0355
+full_more - full: -0.0017 [-0.0033, -0.0003] starts 34/14 better/worse
+ls_2000 - full: +0.0117 [+0.0049, +0.0186] starts 19/29 better/worse
+ls_2000_r05 - full: +0.0176 [+0.0104, +0.0252] starts 13/35 better/worse
+ls_500 - full: +0.0133 [+0.0071, +0.0199] starts 15/33 better/worse
+ls_point - full: +0.0047 [-0.0012, +0.0110] starts 24/24 better/worse
+by delay {0: {'full': 0.403, 'full_more': 0.401, 'ls_2000': 0.412, 'ls_2000_r05': 0.421, 'ls_500': 0.415, 'ls_point': 0.398}, 6: {'full': 0.391, 'full_more': 0.389, 'ls_2000': 0.418, 'ls_2000_r05': 0.426, 'ls_500': 0.417, 'ls_point': 0.409}, 24: {'full': 0.346, 'full_more': 0.345, 'ls_2000': 0.347, 'ls_2000_r05': 0.347, 'ls_500': 0.349, 'ls_point': 0.348}}
+
+us: 40 of 40 files, 68904 rows, duplicates 0, rows per arm [11484], starts 44
+              score     met  finish_h       co2     sec  sec_max
+arm                                                             
+ls_point     0.2433  0.9262    7.9396  132.4483  1.8530  19.1559
+ls_2000      0.2458  0.9209    7.8749  132.8297  2.0070  20.0831
+full_more    0.2477  0.9080    7.8097  135.2004  1.1742  13.4290
+ls_500       0.2478  0.9208    7.8943  133.5792  0.7763   8.6503
+ls_2000_r05  0.2485  0.9295    8.0253  132.2533  2.0273  19.5096
+full         0.2501  0.9087    7.8322  135.0639  0.3753   4.7500
+full_more - full: -0.0025 [-0.0041, -0.0010] starts 34/10 better/worse
+ls_2000 - full: -0.0044 [-0.0103, +0.0027] starts 31/13 better/worse
+ls_2000_r05 - full: -0.0016 [-0.0079, +0.0049] starts 25/19 better/worse
+ls_500 - full: -0.0024 [-0.0077, +0.0039] starts 29/15 better/worse
+ls_point - full: -0.0068 [-0.0106, -0.0030] starts 34/10 better/worse
+by delay {0: {'full': 0.313, 'full_more': 0.307, 'ls_2000': 0.311, 'ls_2000_r05': 0.309, 'ls_500': 0.314, 'ls_point': 0.304}, 6: {'full': 0.249, 'full_more': 0.248, 'ls_2000': 0.247, 'ls_2000_r05': 0.254, 'ls_500': 0.249, 'ls_point': 0.247}, 24: {'full': 0.188, 'full_more': 0.189, 'ls_2000': 0.18, 'ls_2000_r05': 0.182, 'ls_500': 0.181, 'ls_point': 0.18}}
+
+mean of both regions {'full': 0.3144, 'full_more': 0.3123, 'ls_2000': 0.3181, 'ls_2000_r05': 0.3224, 'ls_500': 0.3199, 'ls_point': 0.3133} 
+chosen ls_2000 | gain over full -0.0037, continue: False

@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\centering
+\caption{PriceCut against the published programs. Cost ratio: geometric mean of $(C+1)/(C'+1)$ with 95\% interval over workflows; below 1 is better for PriceCut. Median: median ratio over the cases in which the rival has a cost above zero. Sum: total cost of PriceCut over total cost of the rival. Better, equal, worse, and proven optimal: share of cases in percent, rounded.}\label{tab:bench}
+\small
+\begin{tabular}{@{}lrlrrrrrr@{}}
+\toprule
+ & Cases & Cost ratio & Median & Sum & Better & Equal & Worse & Proven \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Machines fixed, against the best of eight CaWoSched variants}}\\
+Equal time (1 to 60 s) & 1{,}088 & 0.19 [0.16, 0.24] & 0.84 & 0.89 & 67 & 32 & 1.3 & 57 \\
+\quad deadline $\times$1 & 272 & 0.91 [0.84, 0.96] & 0.99 & 0.98 & 80 & 20 & 0.0 & 46 \\
+\quad deadline $\times$1.5 & 272 & 0.13 [0.10, 0.18] & 0.67 & 0.84 & 78 & 22 & 0.0 & 52 \\
+\quad deadline $\times$2 & 272 & 0.08 [0.05, 0.12] & 0.33 & 0.81 & 67 & 31 & 1.8 & 62 \\
+\quad deadline $\times$3 & 272 & 0.15 [0.09, 0.23] & 0.52 & 0.86 & 43 & 54 & 3.3 & 74 \\
+120 s & 1{,}088 & 0.17 [0.14, 0.21] & 0.83 & 0.89 & 68 & 32 & 0.5 & 59 \\
+Against \texttt{pressWR-LS} alone, its time & 1{,}088 & 0.04 [0.03, 0.05] & 0.65 & 0.78 & 79 & 20 & 0.7 & 55 \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Machines free, rebuilt instances, equal time}}\\
+Against CWM & 408 & 0.59 [0.47, 0.71] & 0.82 & 0.82 & 92 & 8 & 0.2 &  \\
+\quad deadline $\times$1.2 & 136 & 0.73 [0.53, 0.89] & 0.91 & 0.91 & 94 & 6 & 0.0 &  \\
+\quad deadline $\times$1.5 & 136 & 0.69 [0.59, 0.78] & 0.82 & 0.82 & 92 & 8 & 0.0 &  \\
+\quad deadline $\times$2 & 136 & 0.41 [0.27, 0.58] & 0.68 & 0.71 & 90 & 9 & 0.7 &  \\
+Against the best of CWM and CaWoSched & 408 & 0.66 [0.56, 0.75] & 0.83 & 0.83 & 91 & 8 & 0.2 &  \\
+Against CWM, short tasks ($K=1$) & 408 & 0.33 [0.20, 0.51] & 0.73 & 0.75 & 90 & 10 & 0.0 &  \\
+\bottomrule
+\end{tabular}
+\end{table*}

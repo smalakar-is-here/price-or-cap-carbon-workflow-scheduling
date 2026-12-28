@@ -1,0 +1,7 @@
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 50 usable 50 weeks 25
+{'scen': (181, 182), 'scen_all': (186, 359), 'scen_recent90': (90, 91), 'scen_wide1.3': (181, 182), 'scen_all_wide1.3': (186, 359), 'scen_recent90_wide1.3': (90, 91)} starts 50
+compiled 49
+main 4 8 32580 s 1414

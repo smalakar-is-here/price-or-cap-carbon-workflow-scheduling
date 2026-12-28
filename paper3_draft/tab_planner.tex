@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4.5pt}
+\caption{Better Schedules at a Fixed Carbon Price (July to December 2024)}\label{tab:planner}
+\begin{tabular}{llccccccc}
+\toprule
+ & & \multicolumn{3}{c}{Finish time + price $\times$ emissions (h)} & \multicolumn{3}{c}{Finish time (h) / emissions (g)} & Computing \\
+Region & Candidates & 0.031 & 0.098 & 0.307 & 0.031 & 0.098 & 0.307 & time (s) \\
+\midrule
+Germany & list schedules & 9.31 & 21.94 & 57.97 & 2.41 / 222 & 3.87 / 185 & 5.41 / 171 & 0.05 \\
+ & + cut & 9.21 & 21.16 & 52.07 & 2.49 / 216 & 4.38 / 172 & 7.89 / 144 & 1.70 \\
+ & + annealing & 9.10 & 21.12 & 52.07 & 2.52 / 212 & 4.35 / 172 & 7.75 / 144 & 1.51 \\
+ & + cut + annealing & 9.10 & 21.02 & 51.76 & 2.51 / 212 & 4.45 / 170 & 7.98 / 143 & 3.21 \\
+ & lower bound of the first plan & 6.80 & 17.81 & 46.90 & & & & \\
+\midrule
+United States & list schedules & 7.85 & 18.61 & 48.27 & 1.89 / 192 & 3.90 / 151 & 5.54 / 139 & 0.04 \\
+ & + cut & 7.84 & 18.46 & 46.16 & 1.89 / 191 & 4.27 / 145 & 7.27 / 127 & 1.58 \\
+ & + annealing & 7.77 & 18.38 & 45.30 & 1.83 / 191 & 4.29 / 144 & 8.00 / 121 & 1.41 \\
+ & + cut + annealing & 7.76 & 18.36 & 45.23 & 1.82 / 191 & 4.29 / 144 & 8.15 / 121 & 3.00 \\
+ & lower bound of the first plan & 5.49 & 14.43 & 37.66 & & & & \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{.97\textwidth}{\footnotesize Columns: carbon price in hours per gram. Means over 24 German and 22 United States start times, 29 workflows, and three delay allowances, planned hourly with real forecasts. Computing time: one core, all hourly plans of one workflow together. The bound holds for the forecast at submission, not for the outcome, and leaves out transfer times and the start allowance.}
+\end{table*}

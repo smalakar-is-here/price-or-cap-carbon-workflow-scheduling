@@ -1,0 +1,6 @@
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 50 usable 50 weeks 25
+compiled 55 starts 24 jobs 696
+eval 1 8 15660 rows, s 3005 of 3060

@@ -1,0 +1,41 @@
+###### de
+replay_48 40 of 40 files 125280 rows, duplicates 0 starts 48
+eval_0 40 of 40 files 130500 rows, duplicates 0 starts 50
+conformal level 0.9375, factor by allowed delay
+     open_min  open_cap  loop_min  loop_cap
+D                                         
+0     1.0329      1.06    1.0235      1.06
+6     1.1103      1.06    1.1103      1.06
+24    1.1951      1.30    1.0756      1.20
+rows per policy {'loop_cap': 4350, 'loop_min': 4350, 'open_cap': 4350, 'open_min': 4350}
+
+             kept  quote_vs_run_now  emitted_vs_run_now  finish_h
+arm                                                             
+loop_cap  0.9674            0.6345              0.4509    5.6621
+loop_min  0.9552            0.6141              0.4199    8.8138
+open_cap  0.9464            0.6517              0.4628    5.8252
+open_min  0.9368            0.6380              0.4394    9.2281
+
+kept by delay
+ arm  loop_cap  loop_min  open_cap  open_min
+D                                          
+0       0.974     0.939     0.959     0.916
+6       0.947     0.974     0.911     0.935
+24      0.981     0.952     0.970     0.959 
+quote against running now, by delay
+ arm  loop_cap  loop_min  open_cap  open_min
+D                                          
+0       0.683     0.660     0.683     0.666
+6       0.625     0.655     0.625     0.655
+24      0.598     0.536     0.648     0.596 
+finish h by delay
+ arm  loop_cap  loop_min  open_cap  open_min
+D                                          
+0        3.04      4.07      3.62      4.35
+6        4.66      6.97      5.23      7.21
+24       9.29     15.40      8.63     16.12
+
+Q1 loop_cap kept 0.967 PASS: True; lowest week 0.678
+Q2 log quote loop_cap - open_min: -0.0055 [-0.0055, -0.0055] weeks 25/0 PASS: False
+Q3 finish h loop_cap - loop_min: -3.1517 [-3.8001, -2.5323] weeks 25/0; log quote: +0.0327 [+0.0327, +0.0327] weeks 0/25 PASS: False
+-- log quote loop_min - open_min -0.0382 [-0.0382, -0.0382] weeks 25/0

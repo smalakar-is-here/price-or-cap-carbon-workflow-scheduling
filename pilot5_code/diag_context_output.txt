@@ -1,0 +1,6 @@
+paths 860 418 428 zones 3
+h0_6 sd [51.5 51.3 47.5] corr [-0.01, -0.02, 0.03] held-out R2 vs train mean [-0.075 -0.086 -0.04 ]
+h6_24 sd [107.3  98.4  72.6] corr [0.02, -0.05, -0.05] held-out R2 vs train mean [-0.028 -0.02  -0.092]
+h24_48 sd [143.5 120.8  83.8] corr [-0.02, -0.12, -0.17] held-out R2 vs train mean [ 0.     0.008 -0.188]
+h48_72 sd [155.6 124.7  88.9] corr [0.02, 0.03, -0.11] held-out R2 vs train mean [-0.     0.012 -0.082]
+h0_72 sd [108.6  87.4  63.1] corr [0.01, -0.06, -0.14] held-out R2 vs train mean [-0.016  0.    -0.143]

@@ -1,0 +1,9 @@
+"""Pilot 13 step 1b; rules A1 and A2 in PILOT13_PLAN.md. usage: p3_report13.py RUN [partial]"""
+import sys, glob, numpy as np, pandas as pd
+PRICE = np.concatenate([[0.], np.geomspace(1e-3, 30, 28)]); rng = np.random.default_rng(13); D = {}; part = len(sys.argv) > 2
+for r, n in (("de", 24), ("us", 22)):
+    f = glob.glob(f"{sys.argv[1]}/{r}/out/a*/rows/replay_*of20.csv.gz"); d = pd.concat(map(pd.read_csv, f)); d["J"] = d.mk + PRICE[d.v.values] * d.co2; K = ["wf", "w", "D", "v"]; t = d.pivot_table(index=K, columns="arm", values="J"); assert not d.duplicated(K + ["arm"]).any() and not t.isna().any().any(); print(f"\n== {r}: {len(f)} of 20 files, cases {len(t)} of {n * 29 * 3 * 3}"); assert part or (len(f) == 20 and len(t) == n * 29 * 3 * 3)
+    D[r] = t; T = d.pivot_table(index=K, columns="arm", values="mk"); print(d.groupby(["v", "arm"])[["J", "J0", "lb0", "mk", "co2", "start", "hours", "sec"]].mean().round(4).to_string()); g = t.sub(t.list, axis=0); s = g.groupby("v").mean(); print("measure against list, h\n", s.round(3).to_string()); print("as a share of list's finish time:", (s.mean() / T.list.mean()).round(4).to_dict()); print("starts better/worse than list:", {a: f"{(x < 0).sum()}/{(x > 0).sum()}" for a, x in g.groupby("w").mean().items()}); print("by delay\n", g.groupby("D").mean().round(3).to_string())
+m = pd.DataFrame({r: t.sub(t.list, axis=0).mean() for r, t in D.items()}); m["mean"] = m.mean(axis=1); print("\nmean against list\n", m.round(4).to_string(), "\nlowest:", m["mean"].idxmin())
+for a, b in (("cut8_ann10", "cut0_ann10"), ("cut8_ann10", "cut8_ann0")):
+    W = [(t[a] - t[b]).groupby("w").mean().values for t in D.values()]; B = np.mean([w[rng.integers(0, len(w), (10000, len(w)))].mean(1) for w in W], 0); q = np.quantile(B, [.025, .975]); print(f"{a} - {b}: {np.mean([w.mean() for w in W]):+.4f} h [{q[0]:+.4f}, {q[1]:+.4f}], by region {[round(w.mean(), 4) for w in W]}")

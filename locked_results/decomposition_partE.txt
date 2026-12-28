@@ -1,0 +1,1 @@
+locked_results/partE.txt: caps 4.59 h, price 2.51 h at the real error; gap 2.08 h = 1.57 h with a perfect forecast (75%) + 0.51 h from forecast error (25%) | slope from s = 0.25 to 0.5: caps 1.10, price 1.46

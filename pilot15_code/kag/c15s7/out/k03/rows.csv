@@ -1,0 +1,338 @@
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,1375,1650,24960,144,MB195
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,128512346,603.821,1,MB195
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,126150967,729.696,1,MB195
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,123244380,66.145,1,123244380,-1,0,65,0,69397,MB195
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,112186973,62.902,1,112186973,4,MB195
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,1375,2750,24960,144,MB160
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,125000234,601.648,1,MB160
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,50066051,3382.021,1,MB160
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,86439817,66.098,1,86439817,-1,0,24,0,69397,MB160
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,53477046,62.902,1,53477046,4,MB160
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,1375,2063,24960,144,MB165
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,125000234,601.699,1,MB165
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,82794500,3777.550,1,MB165
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,100100460,66.028,1,100100460,-1,0,23,0,69397,MB165
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,76388255,62.967,1,76388255,4,MB165
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,1375,1650,24960,144,MB153
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,125000234,603.405,1,MB153
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,114481596,4071.835,1,MB153
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,117297435,66.079,1,117297435,-1,0,82,0,69397,MB153
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,106561808,62.989,1,106561808,4,MB153
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,123244380,505.798,1
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,123244380,537.999,1
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,123244380,500.342,1
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,123244380,518.381,1
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,123244380,526.082,1
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,123244380,539.677,1
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,123244380,497.569,1
+atacseq25000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,123244380,509.48,1
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,835,1253,14988,144,MB104
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,68588977,212.294,1,MB104
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,61388560,1990.882,1,MB104
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,61137729,63.836,1,61137729,-1,0,129,0,41001,MB104
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,46435050,60.573,1,46435050,4,MB104
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,94198724,551.761,1
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,91998838,593.132,1
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,100219990,540.211,1
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,99769846,572.742,1
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,105925622,621.225,1
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,105149608,618.218,1
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,104040142,568.559,1
+atacseq25000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,103138175,559.322,1
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,100246559,534.342,1
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,100370960,565.945,1
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,101615396,506.392,1
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,101289724,540.299,1
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,114104075,568.272,1
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,116565267,592.4,1
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,111794012,576.351,1
+atacseq25000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,112119657,614.398,1
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,117297435,488.55,1
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,117297435,502.463,1
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,117297435,498.429,1
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,117433916,515.643,1
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,117595766,592.808,1
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,117594449,565.691,1
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,117381613,514.399,1
+atacseq25000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,117323823,527.598,1
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,61137729,152.093,1
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,61137729,151.996,1
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,61138169,154.872,1
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,61137729,156.674,1
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,61137729,163.43,1
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,61137729,167.288,1
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,61137729,143.369,1
+methylseq15000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,61147277,150.075,1
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,2755,3306,24960,72,MB156
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,151624603,51.474,1,MB156
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,148572226,963.408,1,MB156
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,147251943,61.563,1,147251943,-1,0,84,0,69068,MB156
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,136455004,58.648,1,136455004,4,MB156
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,2755,4133,24960,72,MB176
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,151624603,60.803,1,MB176
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,144442630,950.875,1,MB176
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,138261095,61.618,1,138261095,-1,0,39,0,69068,MB176
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,117586237,58.670,1,117586237,4,MB176
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,440,528,7965,144,MB448
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,42262262,134.374,1,MB448
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,37398860,1388.081,1,MB448
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,37526501,14.985,1,37526501,37526501,1,5,1,35571,MB448
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,33797666,60.912,1,33797666,4,MB448
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,835,1670,14988,144,MB99
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,68588977,223.140,1,MB99
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,41588654,2107.102,1,MB99
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,47885254,63.860,1,47885254,-1,0,99,0,41001,MB99
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,24929399,60.724,1,24929399,4,MB99
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,37526501,98.557,1
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,37526501,102.257,1
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,38247960,102.546,1
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,38168043,104.41,1
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,37526501,107.683,1
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,37526501,106.497,1
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,37526501,96.511,1
+eager8000_large/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,37526501,102.086,1
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,51076322,162.92,1
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,51043612,163.569,1
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,50906903,161.111,1
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,51313771,166.043,1
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,57184445,196.389,1
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,57987366,197.091,1
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,49557212,190.432,1
+methylseq15000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,50067267,189.565,1
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,440,660,7965,144,MB708
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,42262262,114.576,1,MB708
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,31126015,894.983,1,MB708
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,30821684,18.520,1,30821684,30821684,1,6,1,35571,MB708
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,22740063,60.764,1,22740063,4,MB708
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,30833565,102.62,1
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,30821684,103.198,1
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,30850486,104.011,1
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,31058274,101.994,1
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,30847283,112.571,1
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,30821684,111.459,1
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,30821684,100.014,1
+eager8000_large/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,30821684,101.344,1
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,442,663,7992,144,MB445
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,43761458,131.095,1,MB445
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,41236938,1238.243,1,MB445
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,41662481,13.090,1,41662481,41662481,1,6,1,21845,MB445
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,33668776,58.966,1,33668776,4,MB445
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,41662481,32.363,1
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,41662481,29.547,1
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,41662481,34.453,1
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,41662481,36.26,1
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,42003929,45.752,1
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,42072298,47.069,1
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,41662481,35.549,1
+methylseq8000_large/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,41662481,36.057,1
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,147313224,568.448,1
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,147251943,569.68,1
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,147251943,527.404,1
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,147251943,564.532,1
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,147450691,572.786,1
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,147283628,591.568,1
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,147400343,557.656,1
+atacseq25000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,147251943,565.501,1
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,138304708,663.89,1
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,138261095,583.81,1
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,138261095,538.787,1
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,138261095,575.179,1
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,138421365,596.126,1
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,140170512,665.555,1
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,138376764,570.682,1
+atacseq25000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,139339234,616.302,1
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,878,1756,7965,72,MB91
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,48599408,20.771,1,MB91
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,36777289,279.930,1,MB91
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,37809346,61.045,1,37809346,-1,0,122,0,35513,MB91
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,25387553,58.006,1,25387553,4,MB91
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,223,446,3953,144,MB347
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,18751070,80.934,1,MB347
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,8558566,498.202,1,MB347
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,12530440,12.253,1,12530440,12530440,1,6,1,17372,MB347
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,5798576,58.969,1,5798576,4,MB347
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,223,268,3953,144,MB144
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,17966732,69.023,1,MB144
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,16243921,558.776,1,MB144
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,17182918,9.521,1,17182918,17182918,1,4,1,17372,MB144
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,15138390,52.165,1,15138390,4,MB144
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,442,884,7992,144,MB709
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,43761458,120.487,1,MB709
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,31062892,1227.703,1,MB709
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,31661096,17.337,1,31661096,31661096,1,7,1,21845,MB709
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,19200513,58.964,1,19200513,4,MB709
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,17182918,20.91,1
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,17182918,19.241,1
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,17182918,18.012,1
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,17182918,17.434,1
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,17182918,18.687,1
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,17182918,19.02,1
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,17182918,16.96,1
+eager4000_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,17182918,16.92,1
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,12530891,20.713,1
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,12603444,18.907,1
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,12531955,19.193,1
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,12530681,21.113,1
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,12540825,21.943,1
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,12550303,24.053,1
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,12557266,20.069,1
+eager4000_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,12556428,18.866,1
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,32281482,38.314,1
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,32118386,46.779,1
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,31862790,38.927,1
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,31844552,35.546,1
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,33384487,42.849,1
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,33894260,40.236,1
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,31661096,34.157,1
+methylseq8000_large/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,31661096,33.137,1
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,878,1054,7965,72,MB702
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,46431955,17.746,1,MB702
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,46055242,189.662,1,MB702
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,45727409,61.113,1,45727409,45726975,0,108,1,35513,MB702
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,42090517,57.978,1,42090517,4,MB702
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,885,1062,7992,72,MB477
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,50814408,15.356,1,MB477
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,47944389,197.581,1,MB477
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,48829707,60.559,1,48829707,48829274,0,91,1,21746,MB477
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,45004190,57.519,1,45004190,4,MB477
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,885,1328,7992,72,MB792
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,50814408,15.803,1,MB792
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,42812607,207.805,1,MB792
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,45599904,16.964,1,45599904,45599904,1,7,1,21746,MB792
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,37461707,57.512,1,37461707,4,MB792
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,48829707,35.776,1
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,48829707,37.478,1
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,48829707,36.44,1
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,48831318,37.1,1
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,48829707,37.706,1
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,48829707,40.428,1
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,48829707,36.344,1
+methylseq8000_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,48829707,38.104,1
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,441,662,3953,72,MB366
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,25489560,8.496,1,MB366
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,23372365,96.863,1,MB366
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,23582302,10.784,1,23582302,23582302,1,6,1,17588,MB366
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,19434825,51.872,1,19434825,4,MB366
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,38868008,119.658,1
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,38649854,129.358,1
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,40496556,111.348,1
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,40210931,115.827,1
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,41549495,137.817,1
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,40403062,131.598,1
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,41520978,123.239,1
+eager8000_small/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,40227150,139.137,1
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,45599904,36.327,1
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,45599904,38.552,1
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,45599904,36.697,1
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,45599904,36.398,1
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,45622608,42.672,1
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,45599904,41.151,1
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,45611200,39.441,1
+methylseq8000_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,45599904,39.175,1
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,23582302,19.614,1
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,23582302,18.949,1
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,23582302,18.357,1
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,23582302,19.816,1
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,23582302,19.661,1
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,23582302,20.887,1
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,23582302,19.214,1
+eager4000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,23582302,18.599,1
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,231,347,1992,72,MB92
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,13172525,4.254,1,MB92
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,11835747,39.057,1,MB92
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,11869383,5.067,1,11869383,11869383,1,5,1,5398,MB92
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,9682369,32.009,1,9682369,4,MB92
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,11869383,1.288,1
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,11869383,1.215,1
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,11869383,1.222,1
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,11869383,1.327,1
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,11869383,1.321,1
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,11869383,1.244,1
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,11869383,1.268,1
+methylseq2000_small/california/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,11869383,1.233,1
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,62,124,59,144,MB27
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,205449,0.870,1,MB27
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,45192,6.421,1,MB27
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,0,0.658,1,0,0,1,0,0,216,MB27
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,0,0.323,1,0,0,MB27
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,22207,0.009,1
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,26679,0.008,1
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,27043,0.011,1
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,28981,0.008,1
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,2143,0.011,1
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,0,0.008,1
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,714,0.012,1
+eager_large/germany/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,3570,0.006,1
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,62,75,59,144,MB27
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,0,0.876,1,MB27
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,0,1.371,1,MB27
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,0,0.002,1,0,0,1,0,0,216,MB27
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,0,0.002,1,0,0,MB27
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,31347,0.008,1
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,21947,0.008,1
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,3143,0.008,1
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,26644,0.007,1
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,4706,0.008,1
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,36051,0.006,1
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,1566,0.007,1
+eager_large/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,37611,0.006,1
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,73,88,177,72,MB25
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,718570,0.355,1,MB25
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,723429,2.582,1,MB25
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,708035,0.292,1,708035,708035,1,0,2,666,MB25
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,649994,2.121,1,649994,4,MB25
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,708035,0.03,1
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,708035,0.027,1
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,708035,0.028,1
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,708035,0.03,1
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,708035,0.028,1
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,708035,0.023,1
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,708035,0.025,1
+eager200_small/germany/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,708035,0.022,1
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,73,110,177,72,MB25
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,718570,0.355,1,MB25
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,638916,2.577,1,MB25
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,621347,0.306,1,621347,621347,1,0,2,666,MB25
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,563260,2.467,1,563260,4,MB25
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,621702,0.031,1
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,621347,0.036,1
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,621347,0.029,1
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,622713,0.03,1
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,621347,0.03,1
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,621347,0.027,1
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,621347,0.03,1
+eager200_small/germany/1.5,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,621347,0.026,1
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,441,882,3953,72,MB608
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,25489560,8.195,1,MB608
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,20466218,105.107,1,MB608
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,20868200,60.586,1,20868200,20868074,0,114,1,17588,MB608
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,14362748,57.472,1,14362748,4,MB608
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,instance,231,462,1992,72,MB128
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,13172525,3.952,1,MB128
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,CWM,10541759,38.540,1,MB128
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,10532643,5.123,1,10532643,10532643,1,6,1,5398,MB128
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,7000051,32.667,1,7000051,4,MB128
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,10532643,0.92,1
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,10532643,0.946,1
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,10532643,0.909,1
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,10532643,0.896,1
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,10532643,1.068,1
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,10532643,0.883,1
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,10532643,0.991,1
+methylseq2000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,10532643,0.921,1
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,45727409,109.475,1
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,45727409,110.697,1
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,45727409,103.529,1
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,45727409,112.283,1
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,45727409,116.308,1
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,45727409,118.436,1
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,45727409,64.068,1
+eager8000_small/california/1.2,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,45727409,85.746,1
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,20904035,12.462,1
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,20889489,16.218,1
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,20920466,11.94,1
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,20868940,11.989,1
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,21072403,13.322,1
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,20868226,12.944,1
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,21205996,12.5,1
+eager4000_small/california/2.0,cwms7:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,20877345,12.138,1

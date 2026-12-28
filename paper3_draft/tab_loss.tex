@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4.5pt}
+\caption{Finish Time Lost Through Forecast Errors, Under Caps and Under a Carbon Price}\label{tab:loss}
+\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{2}{c}{Loss (h)} & & & \multicolumn{2}{c}{Slope, caps} & Slope, \\
+Data & caps & price & Ratio & Difference (h) & 0.5 to 2 & 0.25 to 0.5 & price \\
+\midrule
+Germany, Jul--Dec 2024 & 1.04 & 0.15 & 7.0 & 0.89 [0.59, 1.20] & 0.65 [0.43, 0.96] & 1.09 & 2.07 [1.78, 2.50] \\
+United States, Jul--Dec 2024 & 0.63 & 0.09 & 6.9 & 0.54 [0.33, 0.74] & 0.83 [0.57, 1.05] & 0.90 & 1.96 [1.70, 2.36] \\
+Germany, Jan--Jun 2025 & 1.37 & 0.22 & 6.1 & 1.15 [0.74, 1.60] & 0.36 [0.10, 0.53] & 0.94 & 2.37 [2.11, 2.69] \\
+United States, Jan--Jun 2025 & 0.68 & 0.10 & 6.8 & 0.58 [0.40, 0.77] & 0.67 [0.26, 0.90] & 1.00 & 2.07 [1.87, 2.29] \\
+United States, locked test & 0.58 & 0.06 & 9.6 & 0.52 [0.45, 0.61] & 0.80 [0.66, 0.92] & 1.10 & 1.76 [1.61, 1.93] \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{.97\textwidth}{\footnotesize Loss at the real forecast error against a perfect forecast, mean of six cap settings and of all weeks, at equal allowed emissions. Emissions that caps leave unused are not credited. Slope: log loss against log error size from 0.5 to 2 times the real error (1 = proportional, 2 = quadratic). The slope from 0.25 to 0.5 shows small errors. Brackets: 95\% intervals over weeks.}
+\end{table*}

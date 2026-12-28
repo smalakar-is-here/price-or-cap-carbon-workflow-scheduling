@@ -1,0 +1,73 @@
+us 80 of 80 files, 478413 rows, duplicates 0, rows per arm [24534 12267], largest rival score with a cap 6.77e+10, reference rows per arm [24534], weeks 24, latest finish h 50.7
+repeat of open_chance: rows 24534 largest difference {'r': 3.814697265625e-06, 'mk': 0.0, 'co2': 0.0, 'B': 4.689582056016661e-13}
+
+== advance caps
+                 score     met  finish_h       co2  late_start
+arm                                                          
+full           0.2491  0.9028    7.3021  106.5609      0.0000
+open_chance    0.2827  0.9008    8.1464  104.9843      0.0000
+union_chance   0.2890  0.9025    8.2205  104.7215      0.0034
+hybrid_1.0     0.2904  0.8821    7.5421  105.6261      0.0008
+hybrid_chance  0.2966  0.9027    8.3242  104.6015      0.0034
+hybrid_0.9     0.3099  0.9007    8.7846  104.1541      0.0035
+hybrid_0.8     0.3282  0.9019    9.4344  103.5766      0.0064
+hybrid_0.5     0.3343  0.9019    9.6203  103.4836      0.0098
+cwm_1.0        0.5928  0.4916    4.9233  128.9809      0.0004
+cwm_chance     0.5977  0.4946    5.5620  129.0904      0.0015
+cwm_0.9        0.5984  0.4955    5.1342  128.5780      0.0023
+cwm_0.8        0.6012  0.4959    5.2140  128.4022      0.0032
+cwm_0.5        0.6021  0.4958    5.2367  128.3892      0.0029
+cawo_0.8       0.8568  0.2208    6.9842  135.3702      0.0120
+cawo_0.9       0.8568  0.2208    6.9831  135.3744      0.0120
+cawo_0.5       0.8568  0.2208    6.9842  135.3702      0.0120
+cawo_1.0       0.8577  0.2187    6.9325  135.4341      0.0120
+cawo_chance    0.8614  0.2188    8.0795  135.9075      0.0122
+S3 full - cwm_1.0: -0.3459 [-0.3879, -0.3018] weeks 24/0 better/worse   PASS: True | workflows 29/0
+S4 open_chance - cwm_chance: -0.3176 [-0.3583, -0.2731] weeks 24/0 better/worse   PASS: True
+best hybrid: {'hybrid_0.5': 0.3326, 'hybrid_0.8': 0.3265, 'hybrid_0.9': 0.308, 'hybrid_1.0': 0.2882, 'hybrid_chance': 0.2947}
+-- with hybrid in the pool: union_chance - open_chance: +0.0065 [+0.0050, +0.0082] weeks 1/23 better/worse
+by delay {0: {'full': 0.306, 'open_chance': 0.338, 'union_chance': 0.351, 'cwm_1.0': 0.801, 'cwm_chance': 0.807}, 6: {'full': 0.236, 'open_chance': 0.258, 'union_chance': 0.264, 'cwm_1.0': 0.436, 'cwm_chance': 0.437}, 24: {'full': 0.205, 'open_chance': 0.252, 'union_chance': 0.251, 'cwm_1.0': 0.541, 'cwm_chance': 0.549}}
+
+== hindsight caps (information only)
+                 score     met  finish_h       co2  late_start
+arm                                                          
+full           0.2362  0.9414    7.9225  105.3557      0.0000
+open_chance    0.2836  0.9226    8.7947  104.7105      0.0000
+hybrid_1.0     0.2898  0.9139    8.2187  104.7912      0.0024
+union_chance   0.2944  0.9249    8.9354  104.4020      0.0056
+hybrid_chance  0.3011  0.9283    9.0696  104.0118      0.0056
+hybrid_0.9     0.3104  0.9229    8.9664  103.9356      0.0049
+hybrid_0.8     0.3247  0.9215    9.3771  103.6006      0.0072
+hybrid_0.5     0.3348  0.9215    9.6203  103.4836      0.0098
+cwm_1.0        0.6308  0.4506    5.0257  128.8227      0.0010
+cwm_0.9        0.6366  0.4519    5.1468  128.5222      0.0024
+cwm_chance     0.6370  0.4509    5.7436  129.0507      0.0021
+cwm_0.8        0.6390  0.4528    5.2028  128.4062      0.0031
+cwm_0.5        0.6404  0.4524    5.2367  128.3892      0.0029
+cawo_0.9       0.9307  0.1053    6.9595  135.3066      0.0120
+cawo_1.0       0.9308  0.1037    6.8653  135.2847      0.0117
+cawo_0.8       0.9311  0.1049    6.9842  135.3702      0.0120
+cawo_0.5       0.9311  0.1049    6.9842  135.3702      0.0120
+cawo_chance    0.9334  0.1021    8.1980  135.6945      0.0125
+S3 full - cwm_1.0: -0.3966 [-0.4338, -0.3575] weeks 24/0 better/worse   PASS: True | workflows 29/0
+S4 open_chance - cwm_chance: -0.3552 [-0.3952, -0.3130] weeks 24/0 better/worse   PASS: True
+best hybrid: {'hybrid_0.5': 0.3366, 'hybrid_0.8': 0.3266, 'hybrid_0.9': 0.3126, 'hybrid_1.0': 0.2923, 'hybrid_chance': 0.3034}
+-- with hybrid in the pool: union_chance - open_chance: +0.0111 [+0.0076, +0.0145] weeks 1/23 better/worse
+by delay {0: {'full': 0.252, 'open_chance': 0.293, 'union_chance': 0.312, 'cwm_1.0': 0.784, 'cwm_chance': 0.79}, 6: {'full': 0.207, 'open_chance': 0.243, 'union_chance': 0.255, 'cwm_1.0': 0.472, 'cwm_chance': 0.476}, 24: {'full': 0.249, 'open_chance': 0.315, 'union_chance': 0.317, 'cwm_1.0': 0.636, 'cwm_chance': 0.645}}
+
+== own goal of the rivals: least carbon before a deadline, no cap; realised carbon against HEFT (geometric mean)
+arm       cawo_goal  cwm_goal  heft_goal  hybrid_goal  own_goal
+D  gamma                                                       
+0  1.2        0.924     0.876        1.0        1.000     1.000
+   2.0        0.823     0.736        1.0        0.919     0.882
+   4.0        0.562     0.556        1.0        0.818     0.672
+6  1.2        0.527     0.444        1.0        0.470     0.439
+   2.0        0.513     0.433        1.0        0.463     0.423
+   4.0        0.499     0.413        1.0        0.409     0.388
+24 1.2        0.429     0.394        1.0        0.325     0.326
+   2.0        0.429     0.393        1.0        0.325     0.325
+   4.0        0.429     0.392        1.0        0.323     0.324
+all {'cawo_goal': 0.5493, 'cwm_goal': 0.4932, 'heft_goal': 1.0, 'hybrid_goal': 0.5088, 'own_goal': 0.4842} | finish h {'cawo_goal': 6.4, 'cwm_goal': 4.58, 'heft_goal': 0.91, 'hybrid_goal': 6.62, 'own_goal': 6.89}
+S5 log carbon own - cwm_goal: -0.0199 [-0.0359, -0.0026] weeks 16/8 better/worse   PASS: True | workflows 18/11
+-- own - hybrid: -0.0490 [-0.0571, -0.0412] weeks 24/0 better/worse
+seconds per pool, median and max: {'cawo_chance': {'median': 0.29, 'max': 18.32}, 'cwm_chance': {'median': 1.76, 'max': 23.94}, 'hybrid_chance': {'median': 0.06, 'max': 4.01}}

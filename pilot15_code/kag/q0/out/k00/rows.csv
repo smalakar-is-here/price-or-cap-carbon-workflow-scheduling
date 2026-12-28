@@ -1,0 +1,184 @@
+chipseq_small/setting2_chipseq_72_82_9_1_2,cawo,slackR-LS,1108,2,1,82,0.06,25
+chipseq_small/setting2_chipseq_72_82_9_1_2,cawo,slack-LS,1310,1,1,82,0.06,25
+chipseq_small/setting2_chipseq_72_82_9_1_2,cawo,slackWR-LS,4688,1,1,82,0.06,25
+chipseq_small/setting2_chipseq_72_82_9_1_2,cawo,slackW-LS,3465,1,1,82,0.06,25
+chipseq_small/setting2_chipseq_72_82_9_1_2,cawo,pressR-LS,3465,1,1,82,0.06,25
+chipseq_small/setting2_chipseq_72_82_9_1_2,cawo,press-LS,3665,0,1,82,0.06,25
+chipseq_small/setting2_chipseq_72_82_9_1_2,cawo,pressWR-LS,4382,1,1,82,0.06,25
+chipseq_small/setting2_chipseq_72_82_9_1_2,cawo,pressW-LS,4382,0,1,82,0.06,25
+chipseq_large/setting4_chipseq_144_123_13_1_4,cawo,slackR-LS,1632,4,1,123,0.12,25
+chipseq_large/setting4_chipseq_144_123_13_1_4,cawo,slack-LS,1832,3,1,123,0.12,25
+chipseq_large/setting4_chipseq_144_123_13_1_4,cawo,slackWR-LS,3160,4,1,123,0.12,25
+chipseq_large/setting4_chipseq_144_123_13_1_4,cawo,slackW-LS,3158,4,1,123,0.12,25
+chipseq_large/setting4_chipseq_144_123_13_1_4,cawo,pressR-LS,0,4,1,123,0.12,25
+chipseq_large/setting4_chipseq_144_123_13_1_4,cawo,press-LS,0,3,1,123,0.12,25
+chipseq_large/setting4_chipseq_144_123_13_1_4,cawo,pressWR-LS,0,4,1,123,0.12,25
+chipseq_large/setting4_chipseq_144_123_13_1_4,cawo,pressW-LS,0,3,1,123,0.12,25
+chipseq_large/setting2_chipseq_144_123_13_1_2,cawo,slackR-LS,1210,5,1,123,0.12,25
+chipseq_large/setting2_chipseq_144_123_13_1_2,cawo,slack-LS,1212,4,1,123,0.12,25
+chipseq_large/setting2_chipseq_144_123_13_1_2,cawo,slackWR-LS,0,5,1,123,0.12,25
+chipseq_large/setting2_chipseq_144_123_13_1_2,cawo,slackW-LS,0,3,1,123,0.12,25
+chipseq_large/setting2_chipseq_144_123_13_1_2,cawo,pressR-LS,0,4,1,123,0.12,25
+chipseq_large/setting2_chipseq_144_123_13_1_2,cawo,press-LS,0,4,1,123,0.12,25
+chipseq_large/setting2_chipseq_144_123_13_1_2,cawo,pressWR-LS,0,5,1,123,0.12,25
+chipseq_large/setting2_chipseq_144_123_13_1_2,cawo,pressW-LS,0,3,1,123,0.12,25
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,cawo,slackR-LS,400,22,1,147,0.40,25
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,cawo,slack-LS,700,15,1,147,0.40,25
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,cawo,slackWR-LS,1100,21,1,147,0.40,25
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,cawo,slackW-LS,1100,16,1,147,0.40,25
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,cawo,pressR-LS,1400,23,1,147,0.40,25
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,cawo,press-LS,2300,20,1,147,0.40,25
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,cawo,pressWR-LS,1700,16,1,147,0.40,25
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,cawo,pressW-LS,1800,13,1,147,0.40,25
+chipseq_small/setting2_chipseq_72_82_9_1_2,ours@pair,ours,408,1.000,0.13,25,408 valid,ours,50,82,408,2320,7016,0.116,170752,0.460,1,0.0,408,1,0,32,408,search
+chipseq_large/setting4_chipseq_144_123_13_1_4,ours@pair,ours,0,1.000,0.01,25,0 valid,ours,50,123,0,5903,0,0.000,0,0.000,1,1.0,0,1,0,0,-1,search
+chipseq_large/setting2_chipseq_144_123_13_1_2,ours@pair,ours,0,1.000,0.02,25,0 valid,ours,50,123,0,2520,300,0.000,769,0.843,1,1.0,0,1,0,0,-1,search
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,ours@pair,ours,0,1.000,0.05,25,0 valid,ours,402,147,0,27228,29564,0.015,27905,0.853,1,2.0,0,1,0,0,-1,search
+chipseq_large/setting2_chipseq_144_123_13_1_2,ours@one,ours,0,1.000,0.02,25,0 valid,ours,50,123,0,2520,300,0.000,769,0.843,1,1.0,0,1,0,0,-1,search
+chipseq_large/setting4_chipseq_144_123_13_1_4,ours@one,ours,0,1.000,0.02,25,0 valid,ours,50,123,0,5903,0,0.000,0,0.000,1,1.0,0,1,0,0,-1,search
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,ours@one,ours,0,1.000,0.05,25,0 valid,ours,402,147,0,27228,29564,0.014,24833,0.850,1,2.0,0,1,0,0,-1,search
+chipseq_small/setting2_chipseq_72_82_9_1_2,ours@one,ours,408,1.000,0.13,25,408 valid,ours,50,82,408,2320,7016,0.117,169728,0.463,1,0.0,408,1,0,32,408,search
+chipseq_large/setting2_chipseq_144_123_13_1_2,ours@120,ours,0,120.000,0.02,25,0 valid,ours,50,123,0,2520,300,0.000,769,0.843,1,4.0,0,1,0,0,-1,search
+chipseq_large/setting4_chipseq_144_123_13_1_4,ours@120,ours,0,120.000,0.01,25,0 valid,ours,50,123,0,5903,0,0.000,0,0.000,1,4.0,0,1,0,0,-1,search
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,ours@120,ours,0,120.000,0.06,25,0 valid,ours,402,147,0,27228,29564,0.017,28161,0.859,1,5.0,0,1,0,0,-1,search
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,cawo,slackR-LS,22532,17,1,75,0.37,25
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,cawo,slack-LS,20392,11,1,75,0.37,25
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,cawo,slackWR-LS,11332,16,1,75,0.37,25
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,cawo,slackW-LS,13882,11,1,75,0.37,25
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,cawo,pressR-LS,18067,16,1,75,0.37,25
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,cawo,press-LS,20231,11,1,75,0.37,25
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,cawo,pressWR-LS,15209,16,1,75,0.37,25
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,cawo,pressW-LS,17039,11,1,75,0.37,25
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,cawo,slackR-LS,200,23,1,147,0.45,25
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,cawo,slack-LS,0,16,1,147,0.45,25
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,cawo,slackWR-LS,200,22,1,147,0.45,25
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,cawo,slackW-LS,500,17,1,147,0.45,25
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,cawo,pressR-LS,0,23,1,147,0.45,25
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,cawo,press-LS,0,15,1,147,0.45,25
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,cawo,pressWR-LS,0,21,1,147,0.45,25
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,cawo,pressW-LS,0,18,1,147,0.45,25
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,ours@pair,ours,0,1.000,0.04,25,0 valid,ours,402,147,0,41384,0,0.000,0,0.000,1,2.0,0,1,0,0,-1,search
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,ours@pair,ours,7724,1.000,0.22,25,7724 valid,ours,395,75,7724,17877,41512,0.180,154368,0.519,1,0.0,7724,1,0,23,7724,all
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,ours@one,ours,0,1.000,0.04,25,0 valid,ours,402,147,0,41384,0,0.000,0,0.000,1,2.0,0,1,0,0,-1,search
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,ours@one,ours,7724,1.000,0.23,25,7724 valid,ours,395,75,7724,17877,41512,0.194,152832,0.516,1,0.0,7724,1,0,22,7724,all
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,ours@120,ours,0,120.000,0.04,25,0 valid,ours,402,147,0,41384,0,0.000,0,0.000,1,2.0,0,1,0,0,-1,search
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,cawo,slackR-LS,1440,305,1,110,3.50,25
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,cawo,slack-LS,2340,258,1,110,3.50,25
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,cawo,slackWR-LS,5450,303,1,110,3.50,25
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,cawo,slackW-LS,4871,290,1,110,3.50,25
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,cawo,pressR-LS,12893,301,1,110,3.50,25
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,cawo,press-LS,5992,289,1,110,3.50,25
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,cawo,pressWR-LS,15661,281,1,110,3.50,25
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,cawo,pressW-LS,6152,252,1,110,3.50,25
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,ours@pair,ours,0,2.279,0.26,25,0 valid,ours,2621,110,0,77962,5870,0.081,118528,0.802,1,5.0,0,1,0,1,0,all
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,ours@one,ours,0,1.000,0.22,25,0 valid,ours,2621,110,0,77962,5870,0.043,46080,0.769,1,5.0,0,1,0,1,0,all
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,cawo,slackR-LS,10652,280,1,110,3.65,25
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,cawo,slack-LS,6982,275,1,110,3.65,25
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,cawo,slackWR-LS,88628,297,1,110,3.65,25
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,cawo,slackW-LS,83014,274,1,110,3.65,25
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,cawo,pressR-LS,56442,311,1,110,3.65,25
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,cawo,press-LS,58599,294,1,110,3.65,25
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,cawo,pressWR-LS,105217,329,1,110,3.65,25
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,cawo,pressW-LS,83579,351,1,110,3.65,25
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,ours@120,ours,0,120.000,0.70,25,0 valid,ours,2621,110,0,77962,5870,0.526,993537,0.827,1,5.0,0,1,0,0,-1,search
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,ours@pair,ours,1730,2.411,0.27,25,1730 valid,ours,2621,110,1730,168152,4130,0.092,118016,0.648,1,5.0,1730,1,0,1,1730,all
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,ours@one,ours,1730,1.000,0.23,25,1730 valid,ours,2621,110,1730,168152,4130,0.050,44288,0.629,1,5.0,1730,1,0,1,1730,all
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,cawo,slackR-LS,200,573,1,594,4.76,25
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,cawo,slack-LS,1500,384,1,594,4.76,25
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,cawo,slackWR-LS,41717,469,1,594,4.76,25
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,cawo,slackW-LS,37967,326,1,594,4.76,25
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,cawo,pressR-LS,57420,580,1,594,4.76,25
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,cawo,press-LS,63289,451,1,594,4.76,25
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,cawo,pressWR-LS,1500,511,1,594,4.76,25
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,cawo,pressW-LS,10782,381,1,594,4.76,25
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,ours@120,ours,1730,120.000,3.97,25,1730 valid,ours,2621,110,1730,168152,4130,3.799,6665472,0.671,1,5.0,1730,1,0,2,1730,all
+chipseq_small/setting2_chipseq_72_82_9_1_2,ours@120,ours,408,120.000,10.62,25,408 valid,ours,50,82,408,2320,7016,10.610,19787264,0.459,1,0.0,408,1,0,31,408,search
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,ours@pair,ours,0,3.675,0.30,25,0 valid,ours,2590,594,0,428760,168911,0.134,89856,0.822,1,4.0,0,1,2,0,0,win
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,ours@one,ours,0,1.000,0.22,25,0 valid,ours,2590,594,0,428760,168911,0.047,21760,0.754,1,4.0,0,1,2,0,0,win
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,ours@120,ours,7724,120.000,10.03,25,7724 valid,ours,395,75,7724,17877,41512,9.989,17710848,0.542,1,0.0,7724,1,0,28,7724,all
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,ours@120,ours,0,120.000,2.82,25,0 valid,ours,2590,594,0,428760,168911,2.650,1936129,0.851,1,4.0,0,1,0,0,-1,search
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,instance,20,24,175,72,MB25
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,62523,0.332,1,MB25
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,CWM,13101,0.899,1,MB25
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,0,0.007,1,0,0,1,0,0,342,MB25
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,0,0.007,1,0,0,MB25
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,0,0.009,1
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,47010,0.005,1
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,0,0.009,1
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,47010,0.005,1
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,3212,0.009,1
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,47010,0.005,1
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,0,0.009,1
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,47010,0.005,1
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,instance,20,24,175,72,MB25
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,62523,0.354,1,MB25
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,CWM,13101,0.873,1,MB25
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,0,0.007,1,0,0,1,0,0,342,MB25
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,0,0.007,1,0,0,MB25
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,0,0.008,1
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,47010,0.005,1
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,0,0.008,1
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,47010,0.005,1
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,3212,0.009,1
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,47010,0.005,1
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,0,0.008,1
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,47010,0.005,1
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,cawo,slackR-LS,273841,1157,1,132,11.67,25
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,cawo,slack-LS,270078,1186,1,132,11.67,25
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,cawo,slackWR-LS,268225,1238,1,132,11.67,25
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,cawo,slackW-LS,263414,1171,1,132,11.67,25
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,cawo,pressR-LS,251695,1237,1,132,11.67,25
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,cawo,press-LS,251790,1228,1,132,11.67,25
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,cawo,pressWR-LS,256185,1166,1,132,11.67,25
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,cawo,pressW-LS,250177,1132,1,132,11.67,25
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,ours@pair,ours,234939,9.515,0.68,25,234939 valid,ours,5313,132,234939,353683,264203,0.328,444672,0.716,1,10.0,234939,1,0,1,234939,all
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,cawo,slackR-LS,83250,1512,1,132,13.39,25
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,cawo,slack-LS,86016,1417,1,132,13.39,25
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,cawo,slackWR-LS,82664,1568,1,132,13.39,25
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,cawo,slackW-LS,83062,1407,1,132,13.39,25
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,cawo,pressR-LS,78209,1293,1,132,13.39,25
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,cawo,press-LS,79077,1190,1,132,13.39,25
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,cawo,pressWR-LS,84737,1470,1,132,13.39,25
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,cawo,pressW-LS,84672,1230,1,132,13.39,25
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,ours@one,ours,234939,1.166,0.45,25,234939 valid,ours,5313,132,234939,353683,264203,0.080,39680,0.657,1,9.0,234939,1,0,1,234939,all
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,ours@pair,ours,72037,11.087,0.72,25,72037 valid,ours,5313,132,72037,151842,76147,0.385,577792,0.740,1,10.0,72037,1,0,2,72037,all
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,ours@one,ours,72037,1.470,0.71,25,72037 valid,ours,5313,132,72037,151842,76147,0.352,217344,0.641,1,14.0,72037,1,0,14,72037,all
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,instance,20,24,175,144,MB27
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,0,2.557,1,MB27
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,CWM,0,0.989,1,MB27
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,0,0.001,1,0,0,1,0,0,323,MB27
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,0,0.001,1,0,0,MB27
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,0,0.011,1
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,0,0.006,1
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,0,0.01,1
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,0,0.005,1
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,0,0.01,1
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,0,0.006,1
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,0,0.01,1
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,0,0.005,1
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,ours@120,ours,234939,120.000,3.92,25,234939 valid,ours,5313,132,234939,353683,264203,3.574,5897984,0.721,1,10.0,234939,1,0,1,234939,all
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,cawo,slackR-LS,72331,2445,1,756,17.37,55
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,cawo,slack-LS,78162,1760,1,756,17.37,55
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,cawo,slackWR-LS,800,1820,1,756,17.37,55
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,cawo,slackW-LS,200,1453,1,756,17.37,55
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,cawo,pressR-LS,15111,2338,1,756,17.37,55
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,cawo,press-LS,17341,1812,1,756,17.37,55
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,cawo,pressWR-LS,1230,2093,1,756,17.37,55
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,cawo,pressW-LS,16033,1924,1,756,17.37,55
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,ours@pair,ours,0,15.645,0.70,25,0 valid,ours,5432,756,0,534747,51477,0.349,239617,0.816,1,10.0,0,1,0,0,-1,search
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,ours@120,ours,72037,120.000,4.15,25,72037 valid,ours,5313,132,72037,151842,76147,3.799,7770368,0.755,1,9.0,72037,1,0,2,72037,all
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,ours@one,ours,0,2.093,0.35,25,0 valid,ours,5432,756,0,534747,51477,0.130,58881,0.762,1,20.0,0,1,3,0,1076,win
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,ours@120,ours,0,120.000,3.11,25,0 valid,ours,5432,756,0,534747,51477,2.951,3541505,0.835,1,5.0,0,1,0,0,-1,search
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,instance,20,24,175,144,MB27
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,HEFT-SL,273760,1.644,1,MB27
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,CWM,273710,2.011,1,MB27
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,HEFT+PriceCut,273760,0.080,1,273760,273760,1,0,1,323,MB27
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,PriceCut-free,204315,1.270,1,204315,4,MB27
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackR-LS,273760,0.007,1
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slack-LS,273760,0.003,1
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackWR-LS,273760,0.007,1
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS slackW-LS,273760,0.003,1
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressR-LS,273760,0.008,1
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS press-LS,273760,0.004,1
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressWR-LS,273760,0.008,1
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,H-CWS pressW-LS,273760,0.003,1

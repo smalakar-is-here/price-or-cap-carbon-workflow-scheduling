@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4.5pt}
+\caption{One Cap per Workflow: Locked Test, United States, July 2025 to November 2026}\label{tab:caps}
+\begin{tabular}{lcccccc}
+\toprule
+Scheduler & Score & Caps met & Finish (h) & Emissions (g) & full minus scheduler & Weeks better \\
+\midrule
+perfect forecast (reference) & 0.170 & 95.5\% & 6.45 & 96.6 &  &  \\
+\textbf{full} & 0.198 & 94.0\% & 6.64 & 95.2 &  &  \\
+hourly rule, cap $\times$ 0.9 & 0.224 & 93.9\% & 7.25 & 93.4 & -0.026 [-0.032, -0.019] & 62 of 69 \\
+prior & 0.288 & 93.4\% & 8.58 & 92.6 & -0.089 [-0.102, -0.077] & 68 of 69 \\
+CWM, adapted & 0.554 & 54.6\% & 5.31 & 121.3 & -0.357 [-0.384, -0.329] & 69 of 69 \\
+CaWoSched, adapted & 0.654 & 43.3\% & 6.34 & 119.6 &  &  \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{.97\textwidth}{\footnotesize Caps are set at submission as in \texttt{cap-T}. 133 start times in 69 weeks, 29 workflows, three delay allowances, three cap levels. Lower scores are better. Each rival uses the setting that was best on the development data, except CaWoSched, which is shown with its best setting on the test data and was not part of a rule.}
+\end{table*}

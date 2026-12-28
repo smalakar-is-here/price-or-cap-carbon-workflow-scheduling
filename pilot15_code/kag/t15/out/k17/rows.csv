@@ -1,0 +1,528 @@
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,cawo,slackR-LS,0,676250,1,3000,5287.49,2098
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,cawo,slack-LS,0,686002,1,3000,5287.49,2098
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,cawo,slackWR-LS,0,664592,1,3000,5287.49,2098
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,cawo,slackW-LS,0,683848,1,3000,5287.49,2098
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,cawo,pressR-LS,0,657276,1,3000,5287.49,2098
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,cawo,press-LS,0,679003,1,3000,5287.49,2098
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,cawo,pressWR-LS,0,628672,1,3000,5287.49,2098
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,cawo,pressW-LS,0,640694,1,3000,5287.49,2098
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,ours@pair,ours,0,60.000,3.18,41,0 valid,ours,69340,3000,0,0,0,0.005,0,0.000,1,227.0,0,1,0,0,-1,search
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,ours@one,ours,0,60.000,3.27,41,0 valid,ours,69340,3000,0,0,0,0.005,0,0.000,1,225.0,0,1,0,0,-1,search
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,ours@120,ours,0,120.000,3.31,41,0 valid,ours,69340,3000,0,0,0,0.005,0,0.000,1,236.0,0,1,0,0,-1,search
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_1,ours@search,ours,0,60.000,3.32,41,0 valid,ours,69340,3000,0,0,0,0.005,0,0.000,1,223.0,0,1,0,0,-1,search
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,cawo,slackR-LS,0,685607,1,4500,5353.90,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,cawo,slack-LS,0,687148,1,4500,5353.90,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,cawo,slackWR-LS,0,659388,1,4500,5353.90,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,cawo,slackW-LS,0,689501,1,4500,5353.90,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,cawo,pressR-LS,0,663879,1,4500,5353.90,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,cawo,press-LS,0,696065,1,4500,5353.90,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,cawo,pressWR-LS,0,651082,1,4500,5353.90,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,cawo,pressW-LS,0,647971,1,4500,5353.90,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,ours@pair,ours,0,60.000,3.12,41,0 valid,ours,69340,4500,0,0,0,0.006,0,0.000,1,228.0,0,1,0,0,-1,search
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,ours@one,ours,0,60.000,3.12,41,0 valid,ours,69340,4500,0,0,0,0.005,0,0.000,1,220.0,0,1,0,0,-1,search
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,ours@120,ours,0,120.000,3.24,41,0 valid,ours,69340,4500,0,0,0,0.005,0,0.000,1,219.0,0,1,0,0,-1,search
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_1,ours@search,ours,0,60.000,3.14,41,0 valid,ours,69340,4500,0,0,0,0.005,0,0.000,1,227.0,0,1,0,0,-1,search
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,cawo,slackR-LS,0,667076,1,3000,5396.80,2097
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,cawo,slack-LS,630,660786,1,3000,5396.80,2097
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,cawo,slackWR-LS,2733800,674096,1,3000,5396.80,2097
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,cawo,slackW-LS,2643474,702243,1,3000,5396.80,2097
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,cawo,pressR-LS,3505838,690546,1,3000,5396.80,2097
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,cawo,press-LS,3093628,716363,1,3000,5396.80,2097
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,cawo,pressWR-LS,3371382,657313,1,3000,5396.80,2097
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,cawo,pressW-LS,3118113,657324,1,3000,5396.80,2097
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,ours@pair,ours,0,60.000,32.15,117,0 valid,ours,69340,3000,0,4784862,883571,28.945,4749057,0.739,1,231.0,0,1,26,0,2,win
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,ours@one,ours,900,60.000,58.94,119,900 valid,ours,69340,3000,900,4784862,883571,55.746,8062720,0.755,1,224.0,-1,0,47,0,900,win
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,ours@120,ours,0,120.000,24.78,104,0 valid,ours,69340,3000,0,4784862,883571,21.533,5084929,0.741,1,234.0,0,1,2,0,1348,win
+atacseq25000_large/setting2_atacseq25000_144_3000_300_1_2,ours@search,ours,320,60.000,58.93,41,320 valid,ours,69340,3000,320,4784862,883571,55.686,19858688,0.766,1,225.0,-1,0,0,0,-1,search
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,cawo,slackR-LS,210,693992,1,4500,5695.60,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,cawo,slack-LS,0,674607,1,4500,5695.60,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,cawo,slackWR-LS,1707610,736711,1,4500,5695.60,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,cawo,slackW-LS,1664342,772475,1,4500,5695.60,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,cawo,pressR-LS,2966073,700916,1,4500,5695.60,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,cawo,press-LS,2378879,727972,1,4500,5695.60,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,cawo,pressWR-LS,2507114,711076,1,4500,5695.60,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,cawo,pressW-LS,2127530,710888,1,4500,5695.60,4145
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,ours@pair,ours,0,60.000,21.14,118,0 valid,ours,69340,4500,0,7834785,1274017,17.954,3258368,0.719,1,226.0,0,1,22,0,0,win
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,ours@one,ours,0,60.000,25.97,119,0 valid,ours,69340,4500,0,7834785,1274017,22.822,3784192,0.725,1,227.0,0,1,29,0,0,win
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,ours@120,ours,0,120.000,22.40,127,0 valid,ours,69340,4500,0,7834785,1274017,19.219,4551680,0.735,1,227.0,0,1,3,0,0,win
+atacseq25000_large/setting2_atacseq25000_144_4500_450_1_2,ours@search,ours,0,60.000,18.09,41,0 valid,ours,69340,4500,0,7834785,1274017,14.914,4958721,0.738,1,225.0,0,1,0,0,-1,search
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,cawo,slackR-LS,0,640570,1,3000,5076.98,2123
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,cawo,slack-LS,0,643766,1,3000,5076.98,2123
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,cawo,slackWR-LS,0,649277,1,3000,5076.98,2123
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,cawo,slackW-LS,0,655057,1,3000,5076.98,2123
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,cawo,pressR-LS,0,626910,1,3000,5076.98,2123
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,cawo,press-LS,0,649591,1,3000,5076.98,2123
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,cawo,pressWR-LS,0,620795,1,3000,5076.98,2123
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,cawo,pressW-LS,0,619524,1,3000,5076.98,2123
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,ours@pair,ours,0,60.000,3.16,39,0 valid,ours,68333,3000,0,0,0,0.005,0,0.000,1,249.0,0,1,0,0,-1,search
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,ours@one,ours,0,60.000,3.14,39,0 valid,ours,68333,3000,0,0,0,0.006,0,0.000,1,209.0,0,1,0,0,-1,search
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,ours@120,ours,0,120.000,3.17,39,0 valid,ours,68333,3000,0,0,0,0.005,0,0.000,1,211.0,0,1,0,0,-1,search
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_1,ours@search,ours,0,60.000,3.15,39,0 valid,ours,68333,3000,0,0,0,0.005,0,0.000,1,213.0,0,1,0,0,-1,search
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,cawo,slackR-LS,180,638989,1,3000,5224.32,2121
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,cawo,slack-LS,300,632792,1,3000,5224.32,2121
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,cawo,slackWR-LS,2410484,670308,1,3000,5224.32,2121
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,cawo,slackW-LS,2264277,670164,1,3000,5224.32,2121
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,cawo,pressR-LS,2733576,665717,1,3000,5224.32,2121
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,cawo,press-LS,2488436,660510,1,3000,5224.32,2121
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,cawo,pressWR-LS,2522405,660039,1,3000,5224.32,2121
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,cawo,pressW-LS,2001186,654753,1,3000,5224.32,2121
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,ours@pair,ours,0,60.000,16.00,113,0 valid,ours,68333,3000,0,4425884,644711,11.860,2480896,0.726,1,203.0,0,1,4,0,0,win
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,ours@one,ours,0,60.000,15.81,111,0 valid,ours,68333,3000,0,4425884,644711,11.667,2418432,0.726,1,195.0,0,1,3,0,0,win
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,ours@120,ours,0,120.000,20.44,108,0 valid,ours,68333,3000,0,4425884,644711,16.307,4230912,0.750,1,196.0,0,1,2,0,0,win
+methylseq25000_large/setting2_methlyseq25000_144_3000_300_1_2,ours@search,ours,860,60.000,58.94,39,860 valid,ours,68333,3000,860,4425884,644711,54.723,18246400,0.780,1,194.0,-1,0,0,0,-1,search
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,cawo,slackR-LS,0,670136,1,4500,5246.14,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,cawo,slack-LS,0,666862,1,4500,5246.14,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,cawo,slackWR-LS,0,661383,1,4500,5246.14,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,cawo,slackW-LS,0,676130,1,4500,5246.14,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,cawo,pressR-LS,0,644954,1,4500,5246.14,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,cawo,press-LS,0,655870,1,4500,5246.14,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,cawo,pressWR-LS,0,651497,1,4500,5246.14,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,cawo,pressW-LS,0,648046,1,4500,5246.14,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,ours@pair,ours,0,60.000,3.10,39,0 valid,ours,68333,4500,0,0,0,0.005,0,0.000,1,213.0,0,1,0,0,-1,search
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,ours@one,ours,0,60.000,3.07,39,0 valid,ours,68333,4500,0,0,0,0.005,0,0.000,1,206.0,0,1,0,0,-1,search
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,ours@120,ours,0,120.000,3.09,39,0 valid,ours,68333,4500,0,0,0,0.005,0,0.000,1,210.0,0,1,0,0,-1,search
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_1,ours@search,ours,0,60.000,3.09,39,0 valid,ours,68333,4500,0,0,0,0.005,0,0.000,1,219.0,0,1,0,0,-1,search
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,cawo,slackR-LS,0,666017,1,4500,5582.50,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,cawo,slack-LS,0,639941,1,4500,5582.50,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,cawo,slackWR-LS,466357,686637,1,4500,5582.50,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,cawo,slackW-LS,314492,693879,1,4500,5582.50,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,cawo,pressR-LS,2486405,772614,1,4500,5582.50,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,cawo,press-LS,1650089,698831,1,4500,5582.50,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,cawo,pressWR-LS,1777070,720631,1,4500,5582.50,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,cawo,pressW-LS,986385,734080,1,4500,5582.50,4144
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,ours@pair,ours,0,60.000,13.94,93,0 valid,ours,68333,4500,0,7968657,1144801,10.803,1876736,0.711,1,209.0,0,1,3,0,0,win
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,ours@one,ours,0,60.000,15.63,114,0 valid,ours,68333,4500,0,7968657,1144801,12.482,2574336,0.727,1,238.0,0,1,3,0,0,win
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,ours@120,ours,0,120.000,19.66,115,0 valid,ours,68333,4500,0,7968657,1144801,16.509,4295168,0.752,1,208.0,0,1,3,0,0,win
+methylseq25000_large/setting2_methlyseq25000_144_4500_450_1_2,ours@search,ours,320,60.000,58.92,39,320 valid,ours,68333,4500,320,7968657,1144801,55.816,17921536,0.782,1,209.0,-1,0,0,0,-1,search
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,cawo,slackR-LS,0,376727,1,2406,3094.57,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,cawo,slack-LS,0,380789,1,2406,3094.57,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,cawo,slackWR-LS,0,379530,1,2406,3094.57,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,cawo,slackW-LS,0,378128,1,2406,3094.57,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,cawo,pressR-LS,0,396315,1,2406,3094.57,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,cawo,press-LS,0,405187,1,2406,3094.57,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,cawo,pressWR-LS,0,395688,1,2406,3094.57,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,cawo,pressW-LS,0,395383,1,2406,3094.57,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,ours@pair,ours,0,60.000,2.58,32,0 valid,ours,54637,2406,0,0,0,0.004,0,0.000,1,173.0,0,1,0,0,-1,search
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,ours@one,ours,0,60.000,2.56,32,0 valid,ours,54637,2406,0,0,0,0.004,0,0.000,1,155.0,0,1,0,0,-1,search
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,ours@120,ours,0,120.000,2.63,32,0 valid,ours,54637,2406,0,0,0,0.004,0,0.000,1,162.0,0,1,0,0,-1,search
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_1,ours@search,ours,0,60.000,2.59,32,0 valid,ours,54637,2406,0,0,0,0.004,0,0.000,1,161.0,0,1,0,0,-1,search
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,cawo,slackR-LS,60336,392579,1,2406,3313.24,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,cawo,slack-LS,28577,398113,1,2406,3313.24,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,cawo,slackWR-LS,1865467,418644,1,2406,3313.24,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,cawo,slackW-LS,1705479,402519,1,2406,3313.24,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,cawo,pressR-LS,2406785,419573,1,2406,3313.24,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,cawo,press-LS,2130972,443881,1,2406,3313.24,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,cawo,pressWR-LS,2370818,416839,1,2406,3313.24,1061
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,cawo,pressW-LS,1940718,437085,1,2406,3313.24,1061
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,cawo,slackR-LS,0,388861,1,3609,3201.94,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,cawo,slack-LS,0,394559,1,3609,3201.94,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,cawo,slackWR-LS,0,401224,1,3609,3201.94,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,cawo,slackW-LS,0,399494,1,3609,3201.94,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,cawo,pressR-LS,0,406240,1,3609,3201.94,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,cawo,press-LS,0,418522,1,3609,3201.94,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,cawo,pressWR-LS,0,399479,1,3609,3201.94,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,cawo,pressW-LS,0,410099,1,3609,3201.94,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,ours@pair,ours,0,60.000,3.33,32,0 valid,ours,54637,3609,0,0,0,0.005,0,0.000,1,153.0,0,1,0,0,-1,search
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,ours@pair,ours,0,60.000,21.82,103,0 valid,ours,54637,2406,0,3678003,989735,18.489,3480064,0.756,1,151.0,0,1,17,0,0,win
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,ours@one,ours,0,60.000,3.41,31,0 valid,ours,54637,3609,0,0,0,0.005,0,0.000,1,161.0,0,1,0,0,-1,search
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,ours@120,ours,0,120.000,2.55,31,0 valid,ours,54637,3609,0,0,0,0.004,0,0.000,1,163.0,0,1,0,0,-1,search
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_1,ours@search,ours,0,60.000,2.51,32,0 valid,ours,54637,3609,0,0,0,0.004,0,0.000,1,177.0,0,1,0,0,-1,search
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,ours@one,ours,0,60.000,18.94,115,0 valid,ours,54637,2406,0,3678003,989735,16.284,3227136,0.752,1,165.0,0,1,9,0,0,win
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,ours@120,ours,0,120.000,25.16,116,0 valid,ours,54637,2406,0,3678003,989735,22.556,5499392,0.768,1,160.0,0,1,9,0,0,win
+methylseq20000_large/setting2_methylseq20000_144_2406_241_1_2,ours@search,ours,1280,60.000,58.90,32,1280 valid,ours,54637,2406,1280,3678003,989735,56.266,19820544,0.784,1,159.0,-1,0,0,0,-1,search
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,cawo,slackR-LS,220,433893,1,3609,3493.22,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,cawo,slack-LS,30,413614,1,3609,3493.22,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,cawo,slackWR-LS,0,411502,1,3609,3493.22,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,cawo,slackW-LS,0,398600,1,3609,3493.22,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,cawo,pressR-LS,1375154,464919,1,3609,3493.22,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,cawo,press-LS,898749,453795,1,3609,3493.22,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,cawo,pressWR-LS,554922,458406,1,3609,3493.22,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,cawo,pressW-LS,325731,481733,1,3609,3493.22,2113
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,ours@pair,ours,0,60.000,10.70,75,0 valid,ours,54637,3609,0,5873295,757481,8.135,2175232,0.756,1,162.0,0,1,2,0,0,win
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,ours@one,ours,0,60.000,10.50,74,0 valid,ours,54637,3609,0,5873295,757481,8.001,2176256,0.755,1,159.0,0,1,2,0,0,win
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,ours@120,ours,0,120.000,16.19,74,0 valid,ours,54637,3609,0,5873295,757481,13.675,4178688,0.780,1,163.0,0,1,2,0,0,win
+methylseq20000_large/setting2_methylseq20000_144_3609_361_1_2,ours@search,ours,0,60.000,51.10,32,0 valid,ours,54637,3609,0,5873295,757481,48.597,17246465,0.800,1,161.0,0,1,0,0,-1,search
+eager15000_large/setting2_eager15000_144_7137_714_1_1,cawo,slackR-LS,0,683678,1,7137,4901.07,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_1,cawo,slack-LS,0,653194,1,7137,4901.07,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_1,cawo,slackWR-LS,0,603178,1,7137,4901.07,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_1,cawo,slackW-LS,0,606424,1,7137,4901.07,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_1,cawo,pressR-LS,0,602391,1,7137,4901.07,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_1,cawo,press-LS,0,614340,1,7137,4901.07,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_1,cawo,pressWR-LS,0,589710,1,7137,4901.07,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_1,cawo,pressW-LS,0,579907,1,7137,4901.07,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_1,ours@pair,ours,0,60.000,3.12,42,0 valid,ours,67345,7137,0,0,0,0.005,0,0.000,1,203.0,0,1,0,0,-1,search
+eager15000_large/setting2_eager15000_144_7137_714_1_1,ours@one,ours,0,60.000,3.16,42,0 valid,ours,67345,7137,0,0,0,0.006,0,0.000,1,207.0,0,1,0,0,-1,search
+eager15000_large/setting2_eager15000_144_7137_714_1_1,ours@120,ours,0,120.000,3.14,42,0 valid,ours,67345,7137,0,0,0,0.005,0,0.000,1,214.0,0,1,0,0,-1,search
+eager15000_large/setting2_eager15000_144_7137_714_1_1,ours@search,ours,0,60.000,3.14,42,0 valid,ours,67345,7137,0,0,0,0.005,0,0.000,1,207.0,0,1,0,0,-1,search
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,cawo,slackR-LS,0,78113,1,608,604.79,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,cawo,slack-LS,0,76508,1,608,604.79,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,cawo,slackWR-LS,0,70217,1,608,604.79,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,cawo,slackW-LS,0,72551,1,608,604.79,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,cawo,pressR-LS,0,80806,1,608,604.79,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,cawo,press-LS,0,78768,1,608,604.79,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,cawo,pressWR-LS,0,71089,1,608,604.79,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,cawo,pressW-LS,0,72080,1,608,604.79,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,ours@pair,ours,0,60.000,1.25,25,0 valid,ours,27731,608,0,0,0,0.002,0,0.000,1,72.0,0,1,0,0,-1,search
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,ours@one,ours,0,60.000,1.24,25,0 valid,ours,27731,608,0,0,0,0.002,0,0.000,1,71.0,0,1,0,0,-1,search
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,ours@120,ours,0,120.000,1.24,25,0 valid,ours,27731,608,0,0,0,0.002,0,0.000,1,73.0,0,1,0,0,-1,search
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_1,ours@search,ours,0,60.000,1.24,25,0 valid,ours,27731,608,0,0,0,0.002,0,0.000,1,70.0,0,1,0,0,-1,search
+eager15000_large/setting2_eager15000_144_9516_952_1_1,cawo,slackR-LS,0,717630,1,9516,5153.02,4147
+eager15000_large/setting2_eager15000_144_9516_952_1_1,cawo,slack-LS,0,686494,1,9516,5153.02,4147
+eager15000_large/setting2_eager15000_144_9516_952_1_1,cawo,slackWR-LS,0,633340,1,9516,5153.02,4147
+eager15000_large/setting2_eager15000_144_9516_952_1_1,cawo,slackW-LS,0,631513,1,9516,5153.02,4147
+eager15000_large/setting2_eager15000_144_9516_952_1_1,cawo,pressR-LS,0,630539,1,9516,5153.02,4147
+eager15000_large/setting2_eager15000_144_9516_952_1_1,cawo,press-LS,0,619371,1,9516,5153.02,4147
+eager15000_large/setting2_eager15000_144_9516_952_1_1,cawo,pressWR-LS,0,651517,1,9516,5153.02,4147
+eager15000_large/setting2_eager15000_144_9516_952_1_1,cawo,pressW-LS,0,615482,1,9516,5153.02,4147
+eager15000_large/setting2_eager15000_144_9516_952_1_1,ours@pair,ours,0,60.000,3.16,42,0 valid,ours,67345,9516,0,0,0,0.005,0,0.000,1,209.0,0,1,0,0,-1,search
+eager15000_large/setting2_eager15000_144_9516_952_1_1,ours@one,ours,0,60.000,3.18,42,0 valid,ours,67345,9516,0,0,0,0.005,0,0.000,1,209.0,0,1,0,0,-1,search
+eager15000_large/setting2_eager15000_144_9516_952_1_1,ours@120,ours,0,120.000,3.30,42,0 valid,ours,67345,9516,0,0,0,0.006,0,0.000,1,263.0,0,1,0,0,-1,search
+eager15000_large/setting2_eager15000_144_9516_952_1_1,ours@search,ours,0,60.000,3.34,42,0 valid,ours,67345,9516,0,0,0,0.006,0,0.000,1,219.0,0,1,0,0,-1,search
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,cawo,slackR-LS,838796,78372,1,608,610.31,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,cawo,slack-LS,840821,76017,1,608,610.31,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,cawo,slackWR-LS,842051,72032,1,608,610.31,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,cawo,slackW-LS,841795,74888,1,608,610.31,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,cawo,pressR-LS,843442,79021,1,608,610.31,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,cawo,press-LS,841693,77125,1,608,610.31,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,cawo,pressWR-LS,847288,73863,1,608,610.31,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,cawo,pressW-LS,849658,75289,1,608,610.31,149
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,ours@pair,ours,826331,60.000,15.54,348,826331 valid,ours,27731,608,826331,1015817,963889,14.256,6300160,0.776,1,79.0,826331,1,15,1,826331,win
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,ours@one,ours,826333,60.000,58.89,352,826333 valid,ours,27731,608,826333,1015817,963889,57.595,19121408,0.747,1,73.0,826331,0,75,10,826333,win
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,ours@120,ours,826341,120.000,117.69,349,826341 valid,ours,27731,608,826341,1015817,963889,116.409,47244032,0.776,1,72.0,826331,0,133,20,826341,win
+atacseq10000_large/setting2_atacseq10000_144_608_61_1_2,ours@search,ours,826665,60.000,58.86,25,826665 valid,ours,27731,608,826665,1015817,963889,57.177,37292288,0.787,1,73.0,-1,0,0,0,-1,search
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,cawo,slackR-LS,0,77116,1,912,616.40,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,cawo,slack-LS,0,77785,1,912,616.40,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,cawo,slackWR-LS,0,74754,1,912,616.40,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,cawo,slackW-LS,0,74504,1,912,616.40,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,cawo,pressR-LS,0,78457,1,912,616.40,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,cawo,press-LS,0,81769,1,912,616.40,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,cawo,pressWR-LS,0,73247,1,912,616.40,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,cawo,pressW-LS,0,74827,1,912,616.40,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,ours@pair,ours,0,60.000,1.67,25,0 valid,ours,27731,912,0,0,0,0.002,0,0.000,1,83.0,0,1,0,0,-1,search
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,ours@one,ours,0,60.000,1.68,25,0 valid,ours,27731,912,0,0,0,0.002,0,0.000,1,79.0,0,1,0,0,-1,search
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,ours@120,ours,0,120.000,1.68,25,0 valid,ours,27731,912,0,0,0,0.002,0,0.000,1,72.0,0,1,0,0,-1,search
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_1,ours@search,ours,0,60.000,1.67,25,0 valid,ours,27731,912,0,0,0,0.002,0,0.000,1,71.0,0,1,0,0,-1,search
+eager15000_large/setting2_eager15000_144_7137_714_1_2,cawo,slackR-LS,2408982,835896,1,7137,6291.64,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_2,cawo,slack-LS,2368877,856776,1,7137,6291.64,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_2,cawo,slackWR-LS,2362105,752267,1,7137,6291.64,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_2,cawo,slackW-LS,2315265,870898,1,7137,6291.64,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_2,cawo,pressR-LS,2848990,792142,1,7137,6291.64,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_2,cawo,press-LS,2870601,719160,1,7137,6291.64,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_2,cawo,pressWR-LS,2668697,788788,1,7137,6291.64,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_2,cawo,pressW-LS,2604264,725767,1,7137,6291.64,4147
+eager15000_large/setting2_eager15000_144_7137_714_1_2,ours@pair,ours,2203,60.000,58.92,122,2203 valid,ours,67345,7137,2203,11080311,1665812,55.738,6492672,0.806,1,206.0,-1,0,52,0,2203,win
+eager15000_large/setting2_eager15000_144_7137_714_1_2,ours@one,ours,2068,60.000,58.94,121,2068 valid,ours,67345,7137,2068,11080311,1665812,55.513,6041856,0.816,1,222.0,-1,0,39,0,2817,win
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,cawo,slackR-LS,0,81522,1,600,612.50,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,cawo,slack-LS,0,76862,1,600,612.50,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,cawo,slackWR-LS,0,74848,1,600,612.50,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,cawo,slackW-LS,0,77737,1,600,612.50,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,cawo,pressR-LS,0,77047,1,600,612.50,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,cawo,press-LS,0,73705,1,600,612.50,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,cawo,pressWR-LS,0,73947,1,600,612.50,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,cawo,pressW-LS,0,76473,1,600,612.50,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,ours@pair,ours,0,60.000,1.35,25,0 valid,ours,27359,600,0,0,0,0.002,0,0.000,1,70.0,0,1,0,0,-1,search
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,ours@one,ours,0,60.000,1.37,25,0 valid,ours,27359,600,0,0,0,0.002,0,0.000,1,73.0,0,1,0,0,-1,search
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,ours@120,ours,0,120.000,1.38,25,0 valid,ours,27359,600,0,0,0,0.002,0,0.000,1,77.0,0,1,0,0,-1,search
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_1,ours@search,ours,0,60.000,1.38,25,0 valid,ours,27359,600,0,0,0,0.002,0,0.000,1,76.0,0,1,0,0,-1,search
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,cawo,slackR-LS,148245,89008,1,912,674.36,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,cawo,slack-LS,131124,84137,1,912,674.36,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,cawo,slackWR-LS,137749,81410,1,912,674.36,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,cawo,slackW-LS,101522,87452,1,912,674.36,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,cawo,pressR-LS,61472,87476,1,912,674.36,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,cawo,press-LS,62760,83542,1,912,674.36,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,cawo,pressWR-LS,92866,82142,1,912,674.36,277
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,cawo,pressW-LS,81208,80231,1,912,674.36,277
+eager15000_large/setting2_eager15000_144_7137_714_1_2,ours@120,ours,77,120.000,117.70,123,77 valid,ours,67345,7137,77,11080311,1665812,114.549,17360640,0.819,1,201.0,-1,0,109,0,84,win
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,ours@pair,ours,4442,60.000,58.96,797,4442 valid,ours,27731,912,4442,1622722,249438,57.680,13183232,0.727,1,79.0,0,0,31,1,4579,win
+eager15000_large/setting2_eager15000_144_7137_714_1_2,ours@search,ours,44158,60.000,58.93,42,44158 valid,ours,67345,7137,44158,11080311,1665812,55.725,17426176,0.836,1,209.0,-1,0,0,0,-1,search
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,ours@one,ours,4073,60.000,58.93,798,4073 valid,ours,27731,912,4073,1622722,249438,57.525,12788736,0.728,1,82.0,0,0,32,1,4106,win
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,ours@120,ours,3806,120.000,117.86,799,3806 valid,ours,27731,912,3806,1622722,249438,116.518,28363520,0.728,1,76.0,0,0,58,2,3806,win
+atacseq10000_large/setting2_atacseq10000_144_912_92_1_2,ours@search,ours,13944,60.000,58.85,25,13944 valid,ours,27731,912,13944,1622722,249438,57.572,34177536,0.733,1,70.0,-1,0,0,0,-1,search
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,cawo,slackR-LS,1724860,77463,1,600,606.64,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,cawo,slack-LS,1725420,76678,1,600,606.64,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,cawo,slackWR-LS,1725236,73040,1,600,606.64,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,cawo,slackW-LS,1724775,77789,1,600,606.64,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,cawo,pressR-LS,1725991,74872,1,600,606.64,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,cawo,press-LS,1725483,77117,1,600,606.64,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,cawo,pressWR-LS,1725645,73084,1,600,606.64,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,cawo,pressW-LS,1725059,73199,1,600,606.64,148
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,ours@pair,ours,1718498,60.000,12.67,253,1718498 valid,ours,27359,600,1718498,1762878,1735795,11.431,4741376,0.709,1,66.0,1718498,1,18,2,1718498,all
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,ours@one,ours,1718498,60.000,12.78,253,1718498 valid,ours,27359,600,1718498,1762878,1735795,11.534,4808960,0.710,1,67.0,1718498,1,18,2,1718498,all
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,ours@120,ours,1718498,120.000,18.35,253,1718498 valid,ours,27359,600,1718498,1762878,1735795,17.110,8359936,0.727,1,68.0,1718498,1,11,2,1718498,all
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,cawo,slackR-LS,0,77875,1,900,613.60,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,cawo,slack-LS,0,77598,1,900,613.60,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,cawo,slackWR-LS,0,75359,1,900,613.60,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,cawo,slackW-LS,0,74918,1,900,613.60,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,cawo,pressR-LS,0,76652,1,900,613.60,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,cawo,press-LS,0,78459,1,900,613.60,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,cawo,pressWR-LS,0,72339,1,900,613.60,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,cawo,pressW-LS,0,75803,1,900,613.60,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,ours@pair,ours,0,60.000,1.59,25,0 valid,ours,27359,900,0,0,0,0.002,0,0.000,1,68.0,0,1,0,0,-1,search
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,ours@one,ours,0,60.000,1.59,25,0 valid,ours,27359,900,0,0,0,0.002,0,0.000,1,65.0,0,1,0,0,-1,search
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,ours@120,ours,0,120.000,1.60,25,0 valid,ours,27359,900,0,0,0,0.002,0,0.000,1,68.0,0,1,0,0,-1,search
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_1,ours@search,ours,0,60.000,1.60,25,0 valid,ours,27359,900,0,0,0,0.002,0,0.000,1,70.0,0,1,0,0,-1,search
+methylseq10000_large/setting2_methylseq10000_144_600_60_1_2,ours@search,ours,1719479,60.000,58.85,25,1719479 valid,ours,27359,600,1719479,1762878,1735795,57.581,31366656,0.735,1,68.0,-1,0,0,0,-1,search
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,cawo,slackR-LS,240086,81128,1,900,646.95,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,cawo,slack-LS,233151,78231,1,900,646.95,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,cawo,slackWR-LS,427033,79033,1,900,646.95,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,cawo,slackW-LS,387427,76957,1,900,646.95,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,cawo,pressR-LS,1392932,81364,1,900,646.95,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,cawo,press-LS,1410713,80623,1,900,646.95,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,cawo,pressWR-LS,952552,81454,1,900,646.95,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,cawo,pressW-LS,895830,86160,1,900,646.95,276
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,ours@pair,ours,5766,60.000,59.00,690,5766 valid,ours,27359,900,5766,1980578,257713,57.709,10271744,0.617,1,68.0,0,0,27,1,6024,win
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,cawo,slackR-LS,0,41500,1,722,347.24,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,cawo,slack-LS,0,39663,1,722,347.24,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,cawo,slackWR-LS,0,45732,1,722,347.24,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,cawo,slackW-LS,0,42884,1,722,347.24,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,cawo,pressR-LS,0,43388,1,722,347.24,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,cawo,press-LS,0,45021,1,722,347.24,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,cawo,pressWR-LS,0,43279,1,722,347.24,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,cawo,pressW-LS,0,42437,1,722,347.24,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,ours@pair,ours,0,60.000,1.26,25,0 valid,ours,21856,722,0,0,0,0.002,0,0.000,1,53.0,0,1,0,0,-1,search
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,ours@one,ours,0,43.279,1.26,25,0 valid,ours,21856,722,0,0,0,0.002,0,0.000,1,63.0,0,1,0,0,-1,search
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,ours@120,ours,0,120.000,1.26,25,0 valid,ours,21856,722,0,0,0,0.002,0,0.000,1,56.0,0,1,0,0,-1,search
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_1,ours@search,ours,0,60.000,1.22,25,0 valid,ours,21856,722,0,0,0,0.002,0,0.000,1,53.0,0,1,0,0,-1,search
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,cawo,slackR-LS,765970,43725,1,722,358.57,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,cawo,slack-LS,734004,42265,1,722,358.57,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,cawo,slackWR-LS,485116,45966,1,722,358.57,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,cawo,slackW-LS,473672,44100,1,722,358.57,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,cawo,pressR-LS,1169225,42318,1,722,358.57,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,cawo,press-LS,1120442,45233,1,722,358.57,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,cawo,pressWR-LS,1110452,46899,1,722,358.57,146
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,cawo,pressW-LS,1020823,44628,1,722,358.57,146
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,ours@one,ours,6413,60.000,58.93,690,6413 valid,ours,27359,900,6413,1980578,257713,57.266,10300416,0.617,1,77.0,0,0,27,1,6413,win
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,ours@pair,ours,256430,60.000,58.90,484,256430 valid,ours,21856,722,256430,1769392,332196,57.569,11289600,0.611,1,51.0,251280,0,17,1,256430,win
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,ours@one,ours,256525,46.899,46.14,450,256525 valid,ours,21856,722,256525,1769392,332196,44.813,6871552,0.610,1,53.0,-1,0,16,0,256525,win
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,ours@120,ours,4793,120.000,117.60,690,4793 valid,ours,27359,900,4793,1980578,257713,116.307,22208512,0.611,1,71.0,0,0,92,2,4793,win
+methylseq10000_large/setting2_methylseq10000_144_900_90_1_2,ours@search,ours,20990,60.000,58.85,25,20990 valid,ours,27359,900,20990,1980578,257713,57.583,27028224,0.630,1,67.0,-1,0,0,0,-1,search
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,ours@120,ours,256345,120.000,117.74,485,256345 valid,ours,21856,722,256345,1769392,332196,116.401,23622400,0.606,1,53.0,255850,0,38,1,256345,win
+eager15000_large/setting2_eager15000_144_9516_952_1_2,cawo,slackR-LS,2124402,877788,1,9516,6804.26,8243
+eager15000_large/setting2_eager15000_144_9516_952_1_2,cawo,slack-LS,2124306,772633,1,9516,6804.26,8243
+eager15000_large/setting2_eager15000_144_9516_952_1_2,cawo,slackWR-LS,3432725,734023,1,9516,6804.26,8243
+eager15000_large/setting2_eager15000_144_9516_952_1_2,cawo,slackW-LS,3088379,839712,1,9516,6804.26,8243
+eager15000_large/setting2_eager15000_144_9516_952_1_2,cawo,pressR-LS,2494419,949413,1,9516,6804.26,8243
+eager15000_large/setting2_eager15000_144_9516_952_1_2,cawo,press-LS,2094193,829988,1,9516,6804.26,8243
+eager15000_large/setting2_eager15000_144_9516_952_1_2,cawo,pressWR-LS,2602374,995687,1,9516,6804.26,8243
+eager15000_large/setting2_eager15000_144_9516_952_1_2,cawo,pressW-LS,2418756,861853,1,9516,6804.26,8243
+eager15000_large/setting2_eager15000_144_9516_952_1_2,ours@pair,ours,0,60.000,32.30,123,0 valid,ours,67345,9516,0,13639962,2435046,28.282,3691264,0.828,1,213.0,0,1,54,0,0,win
+methylseq8000_large/setting2_methylseq8000_144_722_73_1_2,ours@search,ours,256438,60.000,58.85,25,256438 valid,ours,21856,722,256438,1769392,332196,57.527,30226176,0.603,1,52.0,-1,0,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,cawo,slackR-LS,0,1211,1,258,11.05,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,cawo,slack-LS,0,1175,1,258,11.05,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,cawo,slackWR-LS,0,1129,1,258,11.05,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,cawo,slackW-LS,0,1050,1,258,11.05,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,cawo,pressR-LS,0,1265,1,258,11.05,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,cawo,press-LS,0,1141,1,258,11.05,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,cawo,pressWR-LS,0,1143,1,258,11.05,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,cawo,pressW-LS,0,1051,1,258,11.05,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,ours@pair,ours,0,9.165,0.26,25,0 valid,ours,5438,258,0,0,0,0.000,0,0.000,1,12.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,ours@one,ours,0,1.143,0.26,25,0 valid,ours,5438,258,0,0,0,0.000,0,0.000,1,10.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,ours@120,ours,0,120.000,0.26,25,0 valid,ours,5438,258,0,0,0,0.000,0,0.000,1,10.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_1,ours@search,ours,0,9.165,0.26,25,0 valid,ours,5438,258,0,0,0,0.000,0,0.000,1,11.0,0,1,0,0,-1,search
+eager15000_large/setting2_eager15000_144_9516_952_1_2,ours@one,ours,0,60.000,33.28,122,0 valid,ours,67345,9516,0,13639962,2435046,29.288,3931648,0.829,1,205.0,0,1,52,0,0,win
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,cawo,slackR-LS,2000,1271,1,258,11.35,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,cawo,slack-LS,5460,1158,1,258,11.35,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,cawo,slackWR-LS,9002,1189,1,258,11.35,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,cawo,slackW-LS,10824,1115,1,258,11.35,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,cawo,pressR-LS,33629,1298,1,258,11.35,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,cawo,press-LS,36980,1146,1,258,11.35,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,cawo,pressWR-LS,400,1203,1,258,11.35,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,cawo,pressW-LS,14250,1104,1,258,11.35,25
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,ours@pair,ours,0,9.484,1.22,25,0 valid,ours,5438,258,0,238157,87359,0.948,1412608,0.843,1,11.0,0,1,2,0,0,win
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,ours@one,ours,0,1.203,0.45,25,0 valid,ours,5438,258,0,238157,87359,0.169,160256,0.810,1,11.0,0,1,3,0,0,win
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,ours@120,ours,0,120.000,3.93,25,0 valid,ours,5438,258,0,238157,87359,3.651,5438209,0.848,1,12.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_258_26_1_2,ours@search,ours,0,9.484,1.19,25,0 valid,ours,5438,258,0,238157,87359,0.902,1339137,0.844,1,10.0,0,1,0,0,-1,search
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,cawo,slackR-LS,0,43513,1,962,340.84,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,cawo,slack-LS,0,42860,1,962,340.84,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,cawo,slackWR-LS,0,41432,1,962,340.84,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,cawo,slackW-LS,0,44050,1,962,340.84,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,cawo,pressR-LS,0,40612,1,962,340.84,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,cawo,press-LS,0,42321,1,962,340.84,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,cawo,pressWR-LS,0,41551,1,962,340.84,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,cawo,pressW-LS,0,40941,1,962,340.84,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,ours@pair,ours,0,60.000,1.29,25,0 valid,ours,21856,962,0,0,0,0.002,0,0.000,1,52.0,0,1,0,0,-1,search
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,ours@one,ours,0,41.551,1.29,25,0 valid,ours,21856,962,0,0,0,0.002,0,0.000,1,51.0,0,1,0,0,-1,search
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,ours@120,ours,0,120.000,1.33,25,0 valid,ours,21856,962,0,0,0,0.002,0,0.000,1,53.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,cawo,slackR-LS,0,1365,1,387,12.41,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,cawo,slack-LS,0,1241,1,387,12.41,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,cawo,slackWR-LS,0,1287,1,387,12.41,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,cawo,slackW-LS,0,1303,1,387,12.41,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,cawo,pressR-LS,0,1324,1,387,12.41,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,cawo,press-LS,0,1191,1,387,12.41,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,cawo,pressWR-LS,0,1376,1,387,12.41,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,cawo,pressW-LS,0,1200,1,387,12.41,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,ours@pair,ours,0,10.287,0.34,25,0 valid,ours,5438,387,0,0,0,0.000,0,0.000,1,11.0,0,1,0,0,-1,search
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_1,ours@search,ours,0,60.000,1.30,25,0 valid,ours,21856,962,0,0,0,0.002,0,0.000,1,52.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,ours@one,ours,0,1.376,0.31,25,0 valid,ours,5438,387,0,0,0,0.000,0,0.000,1,16.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,ours@120,ours,0,120.000,0.34,25,0 valid,ours,5438,387,0,0,0,0.000,0,0.000,1,12.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_1,ours@search,ours,0,10.287,0.33,25,0 valid,ours,5438,387,0,0,0,0.000,0,0.000,1,12.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,cawo,slackR-LS,0,317,1,234,3.53,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,cawo,slack-LS,0,261,1,234,3.53,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,cawo,slackWR-LS,0,286,1,234,3.53,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,cawo,slackW-LS,0,271,1,234,3.53,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,cawo,pressR-LS,0,315,1,234,3.53,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,cawo,press-LS,0,265,1,234,3.53,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,cawo,pressWR-LS,0,299,1,234,3.53,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,cawo,pressW-LS,0,263,1,234,3.53,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,ours@pair,ours,0,2.277,0.16,25,0 valid,ours,2574,234,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,ours@one,ours,0,1.000,0.17,25,0 valid,ours,2574,234,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,ours@120,ours,0,120.000,0.17,25,0 valid,ours,2574,234,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_1,ours@search,ours,0,2.277,0.16,25,0 valid,ours,2574,234,0,0,0,0.000,0,0.000,1,6.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,cawo,slackR-LS,27020,336,1,234,3.39,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,cawo,slack-LS,26311,279,1,234,3.39,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,cawo,slackWR-LS,21576,339,1,234,3.39,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,cawo,slackW-LS,24920,282,1,234,3.39,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,cawo,pressR-LS,38487,290,1,234,3.39,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,cawo,press-LS,39078,253,1,234,3.39,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,cawo,pressWR-LS,21366,280,1,234,3.39,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,cawo,pressW-LS,20494,238,1,234,3.39,25
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,ours@pair,ours,0,2.297,0.27,25,0 valid,ours,2574,234,0,167853,71503,0.137,240641,0.848,1,5.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,ours@one,ours,0,1.000,0.22,25,0 valid,ours,2574,234,0,167853,71503,0.083,148225,0.839,1,5.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,cawo,slackR-LS,0,1357,1,387,12.80,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,cawo,slack-LS,0,1334,1,387,12.80,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,cawo,slackWR-LS,0,1424,1,387,12.80,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,cawo,slackW-LS,1340,1141,1,387,12.80,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,cawo,pressR-LS,29564,1561,1,387,12.80,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,cawo,press-LS,39243,1450,1,387,12.80,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,cawo,pressWR-LS,1636,1358,1,387,12.80,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,cawo,pressW-LS,300,1178,1,387,12.80,33
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,ours@pair,ours,0,10.803,0.86,25,0 valid,ours,5438,387,0,445056,93714,0.562,663553,0.855,1,10.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,ours@120,ours,0,120.000,2.15,25,0 valid,ours,2574,234,0,167853,71503,2.012,3336961,0.861,1,5.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,ours@one,ours,0,1.358,0.47,25,0 valid,ours,5438,387,0,445056,93714,0.178,141568,0.818,1,12.0,0,1,3,0,0,win
+atacseq1000_large/setting2_atacseq1000_144_234_24_1_2,ours@search,ours,0,2.297,0.29,25,0 valid,ours,2574,234,0,167853,71503,0.150,243713,0.846,1,12.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,cawo,slackR-LS,0,230,1,78,2.73,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,cawo,slack-LS,0,211,1,78,2.73,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,cawo,slackWR-LS,0,215,1,78,2.73,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,cawo,slackW-LS,0,218,1,78,2.73,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,cawo,pressR-LS,0,223,1,78,2.73,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,cawo,press-LS,0,213,1,78,2.73,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,cawo,pressWR-LS,0,215,1,78,2.73,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,cawo,pressW-LS,0,201,1,78,2.73,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,ours@pair,ours,0,1.726,0.14,25,0 valid,ours,2574,78,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,ours@120,ours,0,120.000,3.52,25,0 valid,ours,5438,387,0,445056,93714,3.205,3546113,0.864,1,11.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,ours@one,ours,0,1.000,0.15,25,0 valid,ours,2574,78,0,0,0,0.000,0,0.000,1,13.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,ours@120,ours,0,120.000,0.14,25,0 valid,ours,2574,78,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+atacseq2000_large/setting2_atacseq2000_144_387_39_1_2,ours@search,ours,0,10.803,0.82,25,0 valid,ours,5438,387,0,445056,93714,0.527,631553,0.856,1,11.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_1,ours@search,ours,0,1.726,0.15,25,0 valid,ours,2574,78,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,cawo,slackR-LS,33797,262,1,78,3.04,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,cawo,slack-LS,33894,244,1,78,3.04,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,cawo,slackWR-LS,33094,244,1,78,3.04,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,cawo,slackW-LS,32854,213,1,78,3.04,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,cawo,pressR-LS,33070,268,1,78,3.04,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,cawo,press-LS,32974,241,1,78,3.04,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,cawo,pressWR-LS,33405,233,1,78,3.04,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,cawo,pressW-LS,33884,245,1,78,3.04,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,cawo,slackR-LS,0,312,1,267,3.39,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,cawo,slack-LS,0,267,1,267,3.39,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,cawo,slackWR-LS,0,303,1,267,3.39,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,cawo,slackW-LS,0,254,1,267,3.39,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,cawo,pressR-LS,0,315,1,267,3.39,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,cawo,press-LS,0,279,1,267,3.39,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,cawo,pressWR-LS,0,299,1,267,3.39,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,cawo,pressW-LS,0,267,1,267,3.39,25
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,ours@pair,ours,31123,1.950,0.34,25,31123 valid,ours,2574,78,31123,63600,44458,0.190,564992,0.732,1,5.0,31123,1,0,2,31817,search
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,ours@pair,ours,0,2.296,0.15,25,0 valid,ours,2647,267,0,0,0,0.000,0,0.000,1,6.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,ours@one,ours,31123,1.000,0.24,25,31123 valid,ours,2574,78,31123,63600,44458,0.102,262144,0.721,1,10.0,31123,1,0,3,31747,search
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,ours@one,ours,0,1.000,0.15,25,0 valid,ours,2647,267,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,ours@120,ours,0,120.000,0.15,25,0 valid,ours,2647,267,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_1,ours@search,ours,0,2.296,0.15,25,0 valid,ours,2647,267,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,cawo,slackR-LS,0,327,1,267,3.59,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,cawo,slack-LS,0,255,1,267,3.59,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,cawo,slackWR-LS,0,299,1,267,3.59,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,cawo,slackW-LS,0,243,1,267,3.59,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,cawo,pressR-LS,0,388,1,267,3.59,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,cawo,press-LS,500,284,1,267,3.59,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,cawo,pressWR-LS,4168,307,1,267,3.59,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,cawo,pressW-LS,13474,313,1,267,3.59,25
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,ours@pair,ours,0,2.416,0.31,25,0 valid,ours,2647,267,0,346060,55898,0.138,173825,0.869,1,5.0,0,1,0,0,-1,search
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,ours@one,ours,0,1.000,0.26,25,0 valid,ours,2647,267,0,346060,55898,0.087,107520,0.858,1,5.0,0,1,1,0,0,win
+eager15000_large/setting2_eager15000_144_9516_952_1_2,ours@120,ours,0,120.000,62.88,140,0 valid,ours,67345,9516,0,13639962,2435046,59.455,9698816,0.840,1,207.0,0,1,86,0,0,win
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,ours@120,ours,0,120.000,2.24,25,0 valid,ours,2647,267,0,346060,55898,2.075,2630657,0.887,1,5.0,0,1,0,0,-1,search
+methylseq1000_large/setting2_methylseq1000_144_267_27_1_2,ours@search,ours,0,2.416,0.34,25,0 valid,ours,2647,267,0,346060,55898,0.160,204289,0.870,1,5.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,ours@120,ours,31123,120.000,12.15,25,31123 valid,ours,2574,78,31123,63600,44458,11.989,36723968,0.739,1,5.0,31123,1,0,2,31817,search
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,cawo,slackR-LS,0,254,1,89,3.29,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,cawo,slack-LS,0,239,1,89,3.29,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,cawo,slackWR-LS,0,238,1,89,3.29,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,cawo,slackW-LS,0,225,1,89,3.29,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,cawo,pressR-LS,0,260,1,89,3.29,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,cawo,press-LS,0,236,1,89,3.29,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,cawo,pressWR-LS,0,254,1,89,3.29,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,cawo,pressW-LS,0,236,1,89,3.29,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,ours@pair,ours,0,1.942,0.16,25,0 valid,ours,2647,89,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,ours@one,ours,0,1.000,0.16,25,0 valid,ours,2647,89,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,ours@120,ours,0,120.000,0.16,25,0 valid,ours,2647,89,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+atacseq1000_large/setting2_atacseq1000_144_78_8_1_2,ours@search,ours,31123,1.950,1.92,25,31123 valid,ours,2574,78,31123,63600,44458,1.786,5871360,0.735,1,5.0,-1,0,0,0,-1,search
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_1,ours@search,ours,0,1.942,0.16,25,0 valid,ours,2647,89,0,0,0,0.000,0,0.000,1,5.0,0,1,0,0,-1,search
+eager200_large/setting2_eager200_144_216_22_1_1,cawo,slackR-LS,0,42,1,216,0.66,25
+eager200_large/setting2_eager200_144_216_22_1_1,cawo,slack-LS,0,26,1,216,0.66,25
+eager200_large/setting2_eager200_144_216_22_1_1,cawo,slackWR-LS,0,42,1,216,0.66,25
+eager200_large/setting2_eager200_144_216_22_1_1,cawo,slackW-LS,0,26,1,216,0.66,25
+eager200_large/setting2_eager200_144_216_22_1_1,cawo,pressR-LS,0,41,1,216,0.66,25
+eager200_large/setting2_eager200_144_216_22_1_1,cawo,press-LS,0,30,1,216,0.66,25
+eager200_large/setting2_eager200_144_216_22_1_1,cawo,pressWR-LS,0,41,1,216,0.66,25
+eager200_large/setting2_eager200_144_216_22_1_1,cawo,pressW-LS,0,27,1,216,0.66,25
+eager200_large/setting2_eager200_144_216_22_1_1,ours@pair,ours,0,1.000,0.05,25,0 valid,ours,675,216,0,0,0,0.000,0,0.000,1,2.0,0,1,0,0,-1,search
+eager200_large/setting2_eager200_144_216_22_1_1,ours@one,ours,0,1.000,0.05,25,0 valid,ours,675,216,0,0,0,0.000,0,0.000,1,2.0,0,1,0,0,-1,search
+eager200_large/setting2_eager200_144_216_22_1_1,ours@120,ours,0,120.000,0.05,25,0 valid,ours,675,216,0,0,0,0.000,0,0.000,1,2.0,0,1,0,0,-1,search
+eager200_large/setting2_eager200_144_216_22_1_1,ours@search,ours,0,1.000,0.05,25,0 valid,ours,675,216,0,0,0,0.000,0,0.000,1,2.0,0,1,0,0,-1,search
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,cawo,slackR-LS,29851,271,1,89,2.97,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,cawo,slack-LS,31691,282,1,89,2.97,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,cawo,slackWR-LS,27250,291,1,89,2.97,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,cawo,slackW-LS,21643,227,1,89,2.97,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,cawo,pressR-LS,33986,265,1,89,2.97,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,cawo,press-LS,29793,289,1,89,2.97,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,cawo,pressWR-LS,37802,266,1,89,2.97,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,cawo,pressW-LS,29335,225,1,89,2.97,25
+eager200_large/setting2_eager200_144_216_22_1_2,cawo,slackR-LS,0,42,1,216,0.68,25
+eager200_large/setting2_eager200_144_216_22_1_2,cawo,slack-LS,500,27,1,216,0.68,25
+eager200_large/setting2_eager200_144_216_22_1_2,cawo,slackWR-LS,0,38,1,216,0.68,25
+eager200_large/setting2_eager200_144_216_22_1_2,cawo,slackW-LS,0,26,1,216,0.68,25
+eager200_large/setting2_eager200_144_216_22_1_2,cawo,pressR-LS,4865,41,1,216,0.68,25
+eager200_large/setting2_eager200_144_216_22_1_2,cawo,press-LS,4870,37,1,216,0.68,25
+eager200_large/setting2_eager200_144_216_22_1_2,cawo,pressWR-LS,6494,46,1,216,0.68,25
+eager200_large/setting2_eager200_144_216_22_1_2,cawo,pressW-LS,4872,36,1,216,0.68,25
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,ours@pair,ours,12502,2.116,0.34,25,12502 valid,ours,2647,89,12502,74594,15691,0.208,567296,0.773,1,5.0,12502,1,0,1,14317,search
+eager200_large/setting2_eager200_144_216_22_1_2,ours@pair,ours,0,1.000,0.09,25,0 valid,ours,675,216,0,38022,2200,0.035,60161,0.848,1,2.0,0,1,0,0,-1,search
+eager200_large/setting2_eager200_144_216_22_1_2,ours@one,ours,0,1.000,0.09,25,0 valid,ours,675,216,0,38022,2200,0.034,60161,0.848,1,2.0,0,1,0,0,-1,search
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,ours@one,ours,12502,1.000,0.98,25,12502 valid,ours,2647,89,12502,74594,15691,0.851,1233408,0.722,1,5.0,12502,1,0,61,14317,search
+eager200_large/setting2_eager200_144_216_22_1_2,ours@120,ours,0,120.000,3.53,25,0 valid,ours,675,216,0,38022,2200,3.473,5858049,0.868,1,2.0,0,1,0,0,-1,search
+eager200_large/setting2_eager200_144_216_22_1_2,ours@search,ours,0,1.000,0.09,25,0 valid,ours,675,216,0,38022,2200,0.035,60161,0.848,1,2.0,0,1,0,0,-1,search
+eager200_large/setting2_eager200_144_72_8_1_1,cawo,slackR-LS,0,27,1,72,0.58,25
+eager200_large/setting2_eager200_144_72_8_1_1,cawo,slack-LS,0,22,1,72,0.58,25
+eager200_large/setting2_eager200_144_72_8_1_1,cawo,slackWR-LS,0,26,1,72,0.58,25
+eager200_large/setting2_eager200_144_72_8_1_1,cawo,slackW-LS,0,21,1,72,0.58,25
+eager200_large/setting2_eager200_144_72_8_1_1,cawo,pressR-LS,0,27,1,72,0.58,25
+eager200_large/setting2_eager200_144_72_8_1_1,cawo,press-LS,0,22,1,72,0.58,25
+eager200_large/setting2_eager200_144_72_8_1_1,cawo,pressWR-LS,0,28,1,72,0.58,25
+eager200_large/setting2_eager200_144_72_8_1_1,cawo,pressW-LS,0,22,1,72,0.58,25
+eager200_large/setting2_eager200_144_72_8_1_1,ours@pair,ours,0,1.000,0.05,25,0 valid,ours,675,72,0,0,0,0.000,0,0.000,1,2.0,0,1,0,0,-1,search
+eager200_large/setting2_eager200_144_72_8_1_1,ours@one,ours,0,1.000,0.05,25,0 valid,ours,675,72,0,0,0,0.000,0,0.000,1,2.0,0,1,0,0,-1,search
+eager200_large/setting2_eager200_144_72_8_1_1,ours@120,ours,0,120.000,0.05,25,0 valid,ours,675,72,0,0,0,0.000,0,0.000,1,2.0,0,1,0,0,-1,search
+eager200_large/setting2_eager200_144_72_8_1_1,ours@search,ours,0,1.000,0.05,25,0 valid,ours,675,72,0,0,0,0.000,0,0.000,1,2.0,0,1,0,0,-1,search
+eager200_large/setting2_eager200_144_72_8_1_2,cawo,slackR-LS,28307,33,1,72,0.61,25
+eager200_large/setting2_eager200_144_72_8_1_2,cawo,slack-LS,26248,25,1,72,0.61,25
+eager200_large/setting2_eager200_144_72_8_1_2,cawo,slackWR-LS,25352,31,1,72,0.61,25
+eager200_large/setting2_eager200_144_72_8_1_2,cawo,slackW-LS,25249,27,1,72,0.61,25
+eager200_large/setting2_eager200_144_72_8_1_2,cawo,pressR-LS,26482,32,1,72,0.61,25
+eager200_large/setting2_eager200_144_72_8_1_2,cawo,press-LS,25971,25,1,72,0.61,25
+eager200_large/setting2_eager200_144_72_8_1_2,cawo,pressWR-LS,25646,31,1,72,0.61,25
+eager200_large/setting2_eager200_144_72_8_1_2,cawo,pressW-LS,25446,22,1,72,0.61,25
+eager200_large/setting2_eager200_144_72_8_1_2,ours@pair,ours,24077,1.000,0.15,25,24077 valid,ours,675,72,24077,37809,40225,0.096,263424,0.630,1,2.0,24077,1,0,1,24077,all
+eager200_large/setting2_eager200_144_72_8_1_2,ours@one,ours,24077,1.000,0.15,25,24077 valid,ours,675,72,24077,37809,40225,0.096,252160,0.629,1,2.0,24077,1,0,1,24077,all
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,ours@120,ours,12502,120.000,11.89,25,12502 valid,ours,2647,89,12502,74594,15691,11.761,33358848,0.777,1,5.0,12502,1,0,1,14317,search
+methylseq1000_large/setting2_methylseq1000_144_89_9_1_2,ours@search,ours,12502,2.116,2.08,25,12502 valid,ours,2647,89,12502,74594,15691,1.947,5431296,0.776,1,5.0,-1,0,0,0,-1,search
+eager200_large/setting2_eager200_144_72_8_1_2,ours@120,ours,24077,120.000,11.81,25,24077 valid,ours,675,72,24077,37809,40225,11.758,32978176,0.627,1,2.0,24077,1,0,1,24077,all
+eager200_large/setting2_eager200_144_72_8_1_2,ours@search,ours,24080,1.000,0.98,26,24080 valid,ours,675,72,24080,37809,40225,0.932,2644480,0.608,1,2.0,-1,0,0,0,-1,search
+eager15000_large/setting2_eager15000_144_9516_952_1_2,ours@search,ours,5906,60.000,58.93,42,5906 valid,ours,67345,9516,5906,13639962,2435046,54.861,19816960,0.850,1,240.0,-1,0,0,0,-1,search
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,cawo,slackR-LS,811003,46512,1,962,290.40,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,cawo,slack-LS,748217,45406,1,962,290.40,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,cawo,slackWR-LS,153340,46166,1,962,290.40,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,cawo,slackW-LS,57054,44304,1,962,290.40,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,cawo,pressR-LS,1100586,24290,1,962,290.40,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,cawo,press-LS,1021446,38971,1,962,290.40,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,cawo,pressWR-LS,1052080,22355,1,962,290.40,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,cawo,pressW-LS,1044183,20753,1,962,290.40,146
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,ours@pair,ours,0,60.000,6.97,50,0 valid,ours,21856,962,0,2448376,269471,6.349,5875968,0.789,1,33.0,0,1,3,0,0,win
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,ours@one,ours,0,22.355,3.53,51,0 valid,ours,21856,962,0,2448376,269471,2.895,2303744,0.786,1,34.0,0,1,6,0,0,win
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,ours@120,ours,0,120.000,13.16,50,0 valid,ours,21856,962,0,2448376,269471,12.534,11910912,0.790,1,32.0,0,1,3,0,0,win
+methylseq8000_large/setting2_methylseq8000_144_962_97_1_2,ours@search,ours,0,60.000,17.09,26,0 valid,ours,21856,962,0,2448376,269471,16.465,15959553,0.791,1,32.0,0,1,0,0,-1,search

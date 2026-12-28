@@ -1,0 +1,12 @@
+chipseq200_small/germany/1.2
+chipseq200_small/germany/1.5
+chipseq200_small/germany/2.0
+chipseq1000_large/california/1.2
+chipseq1000_large/california/1.5
+chipseq1000_large/california/2.0
+chipseq4000_small/california/1.2
+chipseq4000_small/california/1.5
+chipseq4000_small/california/2.0
+chipseq4000_large/germany/1.2
+chipseq4000_large/germany/1.5
+chipseq4000_large/germany/2.0

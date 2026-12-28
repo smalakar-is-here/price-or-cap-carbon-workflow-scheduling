@@ -1,0 +1,20 @@
+[{"stream_name":"stderr","time":1.478058146,"data":"/kaggle/src/script.py:4: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.47810263,"data":"  t0 = time.time(); os.chdir(\"/kaggle/working\"); tarfile.open(fileobj=io.BytesIO(base64.b85decode(CODE)), mode=\"r:xz\").extractall(\"src\")\n"}
+,{"stream_name":"stdout","time":5.313864017,"data":"numba 0.61.2 numpy 2.1.3 pandas 2.3.3 cpus 4\n"}
+,{"stream_name":"stdout","time":1157.621692378,"data":"offset 1 exit codes [0, 0, 0, 0] 1156 s\n"}
+,{"stream_name":"stdout","time":2008.118724158,"data":"offset 0 exit codes [0, 0, 0, 0] 2007 s\n"}
+,{"stream_name":"stdout","time":2008.290638024,"data":"main_12_0_10of40.csv.gz 5508 7d2eb85b8416025c92407f09c5a4676e2b6dcf211fd374f8912e5daa0028237a\n"}
+,{"stream_name":"stdout","time":2008.419424376,"data":"main_12_0_11of40.csv.gz 5508 a0790ad2e481685dd6adf4daa5aba9bde1ba00e2050517eb870fa0cdb11a4c6a\n"}
+,{"stream_name":"stdout","time":2008.546820877,"data":"main_12_0_8of40.csv.gz 5508 a70a5c8f318b80c33e35b8a04a89fa431ad81c31beda912cef2ff358db1c88aa\n"}
+,{"stream_name":"stdout","time":2008.670996567,"data":"main_12_0_9of40.csv.gz 5508 213f11010d6d6c2d046680c82e0788788122031d3967d8fb4eaf02be40c8573e\n"}
+,{"stream_name":"stdout","time":2008.798926017,"data":"main_12_1_10of40.csv.gz 5508 a1e35e63ee451df5bddfda52df6908256ba6f2bc1d1543143f8644f54c9b6eee\n"}
+,{"stream_name":"stdout","time":2008.927493751,"data":"main_12_1_11of40.csv.gz 5508 b7fe331ea9f55f9d4728d3884da95563303f404f902e0f0634428bd745c7e4bf\n"}
+,{"stream_name":"stdout","time":2009.056110786,"data":"main_12_1_8of40.csv.gz 5508 d901ae388ea2899f620c53ef04998b0dda69ce17cb18487158b682171fe067d0\n"}
+,{"stream_name":"stdout","time":2009.180576327,"data":"main_12_1_9of40.csv.gz 5508 74924f03ade1b13e32f02a50c3e63132443586e83ad78de4fefa54547c2fa98f\n"}
+,{"stream_name":"stderr","time":2012.424009867,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2012.424079543,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2012.766984839,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2012.767038999,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2013.782541544,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2015.259259855,"data":"[NbConvertApp] Writing 1442153 bytes to __results__.html\n"}
+]

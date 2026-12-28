@@ -1,0 +1,33 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Rules for Success and Their Outcomes}\label{tab:rules}
+\begin{tabular}{llccc}
+\toprule
+ & & \multicolumn{2}{c}{Development, Jan--Jun 2025} & Locked test \\
+Question & Rule & Germany & United States & United States \\
+\midrule
+\texttt{full} against our earlier scheduler & score lower by at least 0.03, interval below 0 & pass & pass & pass \\
+\texttt{full} against a simple hourly rule & interval below 0 & no rule & pass & pass \\
+\texttt{full} against CWM, adapted & score lower by at least 0.03, interval below 0 & pass & pass & pass \\
+\midrule
+Loss through forecast error, caps / price & ratio at least 3, interval of the difference above 0 & pass & pass & pass \\
+Growth of the loss & slope at least 1.5 for the price, at most 1.35 for caps & pass & pass & pass \\
+Perfectly split caps: construction & finish within 3\% of the price with a perfect forecast & pass & pass & pass \\
+Perfectly split caps: loss, caps / price & ratio at least 3, interval of the difference above 0 & \textbf{fail} & pass & pass \\
+Perfectly split caps: growth & slope at least 1.5 for the price, at most 1.35 for caps & pass & pass & pass \\
+\midrule
+Shared budget against \texttt{cap-H} & 10\% shorter finish, intervals below 0 & pass & pass & pass \\
+Shared budget against \texttt{cap-T} & 10\% shorter finish, intervals below 0 & pass & pass & pass \\
+Shared budget: budget kept & emitted at most 101\% of every target & \textbf{fail} (101.1\%) & \textbf{fail} (102.0\%) & pass (99.2\%) \\
+Shared budget against \texttt{full} & 10\% shorter finish, intervals below 0 & \textbf{fail} & \textbf{fail} & no rule (no gain) \\
+Our price control against three others & better than each & \textbf{fail} & \textbf{fail} & not tested \\
+\midrule
+Better schedules, fixed price, 2024 data & time plus priced emissions 10\% of finish time lower & pass & pass & not tested \\
+Cut better than annealing at equal time & interval below 0 & \multicolumn{2}{c}{counted as \textbf{fail}, not run} & not tested \\
+\texttt{pooled+} against \texttt{cap-H+} & 10\% shorter finish, intervals below 0, within 101\% & pass & pass & not tested \\
+\texttt{pooled+} against the rest of Table~\ref{tab:pool} & as above, each & pass & pass & not tested \\
+\texttt{pooled+} against list schedules & interval below 0 & \textbf{fail} & \textbf{fail} & not tested \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{.97\textwidth}{\footnotesize Each rule was written before the rows it judges were scored. The two tests of forecast errors were also run on July to December 2024, with the same outcomes. The supplement lists all other rules.}
+\end{table*}

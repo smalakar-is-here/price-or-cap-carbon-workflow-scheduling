@@ -1,0 +1,5 @@
+"""Descriptive, no rule: split the finish-time gap between caps and price at equal allowed emissions into the part present with a perfect forecast (allocation) and the part added by forecast error; local slopes. usage: decompose.py REPORT.txt ..."""
+import sys, numpy as np, pandas as pd
+for f in sys.argv[1:]:
+    L = open(f).read().split("\n"); R = [l.split() for l in L if l.split()[:1] in (["cap_H"], ["cap_T"])]; d = pd.DataFrame([[r[0], *map(float, r[1:11])] for r in R], columns="arm level s caps price emitted missed l1 l2 lp lam".split()); m = d.groupby("s")[["caps", "price", "l1", "lp"]].mean(); a = m.caps[0] - m.price[0]; t = m.caps[1] - m.price[1]
+    print(f"{f}: caps {m.caps[1]:.2f} h, price {m.price[1]:.2f} h at the real error; gap {t:.2f} h = {a:.2f} h with a perfect forecast ({100 * a / t:.0f}%) + {t - a:.2f} h from forecast error ({100 * (t - a) / t:.0f}%) | slope from s = 0.25 to 0.5: caps {np.log2(m.l1[.5] / m.l1[.25]):.2f}, price {np.log2(m.lp[.5] / max(m.lp[.25], 1e-6)):.2f}")

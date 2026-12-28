@@ -1,0 +1,99 @@
+[{"stream_name":"stderr","time":1.190262362,"data":"/kaggle/src/script.py:5: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.190321843,"data":"  t0 = time.time(); W = \"/tmp/w\"; os.makedirs(W, exist_ok=True); os.chdir(W); tarfile.open(fileobj=io.BytesIO(base64.b85decode(CODE)), mode=\"r:xz\").extractall(W)\n"}
+,{"stream_name":"stdout","time":5.709650085,"data":"\t: Intel(R) Xeon(R) CPU @ 2.20GHz 4\n"}
+,{"stream_name":"stdout","time":5.730630778,"data":"g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\n"}
+,{"stream_name":"stdout","time":5.7309843879999995,"data":"/tmp/w/CaWoSched/experiments\n"}
+,{"stream_name":"stderr","time":26.311148627,"data":"In file included from pricecut.cpp:24:\n"}
+,{"stream_name":"stderr","time":26.311199181,"data":"pricecut.hpp: In lambda function:\n"}
+,{"stream_name":"stderr","time":26.311205547,"data":"pricecut.hpp:100:153: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 4 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":26.311212352,"data":"  100 |     stopat = min(lim, b0 + guard); ll v = c.K.solve(st); if (c.K.aborted) { used[all] += el() - b0; if (lg) fprintf(stderr, \"%.2f cut stopped, nodes %lld step %d block %.3f reach %d globals %lld relabels %lld\\n\", el(), c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, c.K.globals, c.K.relabels); return false; }\n"}
+,{"stream_name":"stderr","time":26.311221025,"data":"      |                                                                                                                                                      ~~~^                                                                  ~~~~~\n"}
+,{"stream_name":"stderr","time":26.311226772,"data":"      |                                                                                                                                                         |                                                                      |\n"}
+,{"stream_name":"stderr","time":26.311232498,"data":"      |                                                                                                                                                         long long int                                                          StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":26.311238199,"data":"      |                                                                                                                                                      %ld\n"}
+,{"stream_name":"stderr","time":26.311244078,"data":"pricecut.hpp:100:194: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 8 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":26.311248087,"data":"  100 |     stopat = min(lim, b0 + guard); ll v = c.K.solve(st); if (c.K.aborted) { used[all] += el() - b0; if (lg) fprintf(stderr, \"%.2f cut stopped, nodes %lld step %d block %.3f reach %d globals %lld relabels %lld\\n\", el(), c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, c.K.globals, c.K.relabels); return false; }\n"}
+,{"stream_name":"stderr","time":26.311253197,"data":"      |                                                                                                                                                                                               ~~~^                                                                      ~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":26.311257044,"data":"      |                                                                                                                                                                                                  |                                                                          |\n"}
+,{"stream_name":"stderr","time":26.311275767,"data":"      |                                                                                                                                                                                                  long long int                                                              StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":26.31127972,"data":"      |                                                                                                                                                                                               %ld\n"}
+,{"stream_name":"stderr","time":26.311299263,"data":"pricecut.hpp:100:208: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 9 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":26.311305435,"data":"  100 |     stopat = min(lim, b0 + guard); ll v = c.K.solve(st); if (c.K.aborted) { used[all] += el() - b0; if (lg) fprintf(stderr, \"%.2f cut stopped, nodes %lld step %d block %.3f reach %d globals %lld relabels %lld\\n\", el(), c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, c.K.globals, c.K.relabels); return false; }\n"}
+,{"stream_name":"stderr","time":26.311311491,"data":"      |                                                                                                                                                                                                             ~~~^                                                                     ~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":26.311316765,"data":"      |                                                                                                                                                                                                                |                                                                         |\n"}
+,{"stream_name":"stderr","time":26.311322611,"data":"      |                                                                                                                                                                                                                long long int                                                             StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":26.311328583,"data":"      |                                                                                                                                                                                                             %ld\n"}
+,{"stream_name":"stderr","time":26.313009762,"data":"pricecut.hpp:105:58: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 5 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":26.31311729,"data":"  105 |     if (lg) fprintf(stderr, \"%.2f cut took %.3f nodes %lld step %d block %.3f reach %d value %.1f bound %lld schedule %lld polished %lld best %lld globals %lld relabels %lld\\n\", el(), last[all], c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, val, lb, cs, S.cost, bc, c.K.globals, c.K.relabels);\n"}
+,{"stream_name":"stderr","time":26.313127742,"data":"      |                                                       ~~~^                                                                                                                                         ~~~~~\n"}
+,{"stream_name":"stderr","time":26.313133381,"data":"      |                                                          |                                                                                                                                             |\n"}
+,{"stream_name":"stderr","time":26.313138544,"data":"      |                                                          long long int                                                                                                                                 StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":26.313159087,"data":"      |                                                       %ld\n"}
+,{"stream_name":"stderr","time":26.313164444,"data":"pricecut.hpp:105:159: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 14 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":26.313170472,"data":"  105 |     if (lg) fprintf(stderr, \"%.2f cut took %.3f nodes %lld step %d block %.3f reach %d value %.1f bound %lld schedule %lld polished %lld best %lld globals %lld relabels %lld\\n\", el(), last[all], c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, val, lb, cs, S.cost, bc, c.K.globals, c.K.relabels);\n"}
+,{"stream_name":"stderr","time":26.313176832,"data":"      |                                                                                                                                                            ~~~^                                                                                                          ~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":26.313184332,"data":"      |                                                                                                                                                               |                                                                                                              |\n"}
+,{"stream_name":"stderr","time":26.313190254,"data":"      |                                                                                                                                                               long long int                                                                                                  StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":26.313196151,"data":"      |                                                                                                                                                            %ld\n"}
+,{"stream_name":"stderr","time":26.313201406,"data":"pricecut.hpp:105:173: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 15 has type ‘StartCut::ll’ {aka ‘long int’} [-Wformat=]\n"}
+,{"stream_name":"stderr","time":26.313206959,"data":"  105 |     if (lg) fprintf(stderr, \"%.2f cut took %.3f nodes %lld step %d block %.3f reach %d value %.1f bound %lld schedule %lld polished %lld best %lld globals %lld relabels %lld\\n\", el(), last[all], c.K.N, c.B, all ? 1. : frac, all ? 0 : radw, val, lb, cs, S.cost, bc, c.K.globals, c.K.relabels);\n"}
+,{"stream_name":"stderr","time":26.313213972,"data":"      |                                                                                                                                                                          ~~~^                                                                                                         ~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":26.313219717,"data":"      |                                                                                                                                                                             |                                                                                                             |\n"}
+,{"stream_name":"stderr","time":26.313225413,"data":"      |                                                                                                                                                                             long long int                                                                                                 StartCut::ll {aka long int}\n"}
+,{"stream_name":"stderr","time":26.313231926,"data":"      |                                                                                                                                                                          %ld\n"}
+,{"stream_name":"stdout","time":6860.176001301,"data":"6859 atacseq30000_small/setting2_atacseq30000_72_3603_361_1_2 pair: 6795s\n"}
+,{"stream_name":"stdout","time":7452.615235929,"data":"7451 atacseq30000_small/setting2_atacseq30000_72_5405_541_1_2 pair: 7387s\n"}
+,{"stream_name":"stdout","time":8630.181328292,"data":"8629 atacseq30000_small/setting2_atacseq30000_72_7206_721_1_2 pair: 8565s\n"}
+,{"stream_name":"stdout","time":8755.323260365,"data":"8754 atacseq30000_small/setting2_atacseq30000_72_10809_1081_1_2 pair: 8690s\n"}
+,{"stream_name":"stdout","time":10016.490338099,"data":"10015 atacseq20000_small/setting2_atacseq20000_72_2406_241_1_2 pair: 3156s\n"}
+,{"stream_name":"stdout","time":10880.259384802,"data":"10879 atacseq20000_small/setting2_atacseq20000_72_3609_361_1_2 pair: 3428s\n"}
+,{"stream_name":"stdout","time":12236.725035143,"data":"12236 atacseq20000_small/setting2_atacseq20000_72_4812_482_1_2 pair: 3607s\n"}
+,{"stream_name":"stdout","time":12446.873226781,"data":"12446 atacseq18000_small/setting2_atacseq18000_72_2161_217_1_2 pair: 2430s\n"}
+,{"stream_name":"stdout","time":13018.631797957,"data":"13017 atacseq20000_small/setting2_atacseq20000_72_7218_722_1_2 pair: 4263s\n"}
+,{"stream_name":"stdout","time":13561.771550841,"data":"13561 atacseq18000_small/setting2_atacseq18000_72_3242_325_1_2 pair: 2682s\n"}
+,{"stream_name":"stdout","time":15112.097526176,"data":"15111 atacseq18000_small/setting2_atacseq18000_72_4322_433_1_2 pair: 2875s\n"}
+,{"stream_name":"stdout","time":15376.564047955,"data":"15375 methylseq18000_small/setting2_methylseq18000_72_2165_217_1_2 pair: 2358s\n"}
+,{"stream_name":"stdout","time":15609.7124223,"data":"15609 atacseq18000_small/setting2_atacseq18000_72_6483_649_1_2 pair: 3163s\n"}
+,{"stream_name":"stdout","time":16206.268071277,"data":"16205 methylseq18000_small/setting2_methylseq18000_72_3248_325_1_2 pair: 2644s\n"}
+,{"stream_name":"stdout","time":17401.323495288,"data":"17400 eager10000_small/setting2_eager10000_72_1207_121_1_2 pair: 1792s\n"}
+,{"stream_name":"stdout","time":17845.254292127,"data":"17844 methylseq18000_small/setting2_methylseq18000_72_4330_433_1_2 pair: 2733s\n"}
+,{"stream_name":"stdout","time":17956.768544987,"data":"17956 eager10000_small/setting2_eager10000_72_1811_182_1_2 pair: 1751s\n"}
+,{"stream_name":"stdout","time":18133.742855457,"data":"18133 methylseq18000_small/setting2_methylseq18000_72_6495_650_1_2 pair: 2757s\n"}
+,{"stream_name":"stdout","time":18652.533302829,"data":"18651 atacseq8000_small/setting2_atacseq8000_72_2413_242_1_2 pair: 696s\n"}
+,{"stream_name":"stdout","time":18693.631310397,"data":"18692 atacseq8000_small/setting2_atacseq8000_72_3620_362_1_2 pair: 560s\n"}
+,{"stream_name":"stdout","time":19249.680086712,"data":"19249 eager10000_small/setting2_eager10000_72_2414_242_1_2 pair: 1848s\n"}
+,{"stream_name":"stdout","time":19255.953508976,"data":"19255 atacseq8000_small/setting2_atacseq8000_72_4826_483_1_2 pair: 603s\n"}
+,{"stream_name":"stdout","time":19375.764151334,"data":"19375 atacseq8000_small/setting2_atacseq8000_72_7239_724_1_2 pair: 682s\n"}
+,{"stream_name":"stdout","time":19432.5888442,"data":"19431 atacseq4000_small/setting2_atacseq4000_72_2715_272_1_2 pair: 177s\n"}
+,{"stream_name":"stdout","time":19576.599952775,"data":"19575 atacseq4000_small/setting2_atacseq4000_72_3620_362_1_2 pair: 201s\n"}
+,{"stream_name":"stdout","time":19590.760952425,"data":"19590 eager10000_small/setting2_eager10000_72_3621_363_1_2 pair: 1746s\n"}
+,{"stream_name":"stdout","time":19612.324938085,"data":"19611 atacseq4000_small/setting2_atacseq4000_72_5430_543_1_2 pair: 180s\n"}
+,{"stream_name":"stdout","time":19634.536046727,"data":"19633 atacseq4000_small/setting2_atacseq4000_72_1810_181_1_2 pair: 385s\n"}
+,{"stream_name":"stdout","time":19674.047304816,"data":"19673 methylseq4000_small/setting2_methylseq4000_72_1461_147_1_2 pair: 97s\n"}
+,{"stream_name":"stdout","time":19747.865274973,"data":"19747 methylseq2000_small/setting2_methylseq2000_72_1131_114_1_2 pair: 74s\n"}
+,{"stream_name":"stdout","time":19798.186631409,"data":"19797 methylseq4000_small/setting2_methylseq4000_72_974_98_1_2 pair: 164s\n"}
+,{"stream_name":"stdout","time":19829.475374882,"data":"19828 methylseq2000_small/setting2_methylseq2000_72_1508_151_1_2 pair: 82s\n"}
+,{"stream_name":"stdout","time":19863.050005443,"data":"19862 methylseq2000_small/setting2_methylseq2000_72_2262_227_1_2 pair: 65s\n"}
+,{"stream_name":"stdout","time":19865.296959295,"data":"19864 atacseq200_small/setting2_atacseq200_72_110_11_1_2 pair: 2s\n"}
+,{"stream_name":"stdout","time":19867.528100836,"data":"19866 atacseq200_small/setting2_atacseq200_72_165_17_1_2 pair: 2s\n"}
+,{"stream_name":"stdout","time":19874.205787788,"data":"19873 methylseq4000_small/setting2_methylseq4000_72_487_49_1_2 pair: 283s\n"}
+,{"stream_name":"stdout","time":19884.190002207,"data":"19883 atacseq200_small/setting2_atacseq200_72_55_6_1_2 pair: 17s\n"}
+,{"stream_name":"stdout","time":19898.87729343,"data":"19898 bacass_small/setting2_bacass_72_21_3_1_2 pair: 15s\n"}
+,{"stream_name":"stdout","time":19900.561918972,"data":"19899 bacass_small/setting2_bacass_72_32_4_1_2 pair: 2s\n"}
+,{"stream_name":"stdout","time":19916.71769141,"data":"19916 bacass_small/setting2_bacass_72_42_5_1_2 pair: 16s\n"}
+,{"stream_name":"stdout","time":19918.382271051,"data":"19917 bacass_small/setting2_bacass_72_63_7_1_2 pair: 2s\n"}
+,{"stream_name":"stdout","time":19920.713160353,"data":"19920 methylseq200_small/setting2_methylseq200_72_117_12_1_2 pair: 2s\n"}
+,{"stream_name":"stdout","time":19935.896671153,"data":"19935 methylseq200_small/setting2_methylseq200_72_39_4_1_2 pair: 15s\n"}
+,{"stream_name":"stdout","time":19938.254404874,"data":"19937 methylseq200_small/setting2_methylseq200_72_59_6_1_2 pair: 2s\n"}
+,{"stream_name":"stdout","time":19940.931066308,"data":"19940 methylseq4000_small/setting2_methylseq4000_72_731_74_1_2 pair: 329s\n"}
+,{"stream_name":"stdout","time":19960.100039325,"data":"19959 methylseq200_small/setting2_methylseq200_72_78_8_1_2 pair: 22s\n"}
+,{"stream_name":"stdout","time":19997.954673859,"data":"19997 atacseq200_small/setting2_atacseq200_72_83_9_1_2 pair: 124s\n"}
+,{"stream_name":"stdout","time":20028.990759779,"data":"20028 methylseq2000_small/setting2_methylseq2000_72_754_76_1_2 pair: 200s\n"}
+,{"stream_name":"stdout","time":20028.991441587,"data":"left 0 [] sha 95de6eec46da27d9e5cae337060a5ac6dd47bc415580dee3d7a277c1e3e88d07\n"}
+,{"stream_name":"stderr","time":20032.066297606,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20032.066339713,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20032.438794458,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20032.438827126,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20034.306879655,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":20035.675981956,"data":"[NbConvertApp] Writing 393288 bytes to __results__.html\n"}
+]

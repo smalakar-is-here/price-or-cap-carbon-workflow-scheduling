@@ -1,0 +1,8 @@
+de 2024: level 9.0, share mean 0.618, sd 0.195, 10 to 90% 0.36 to 0.77 | variance explained by workflow 7%, start 74%, delay 0% | caps 3.75 h, price 2.11 h, allowed share met by caps in 86%
+    finish time of the price planner if the caps' emissions are kept per: all together 2.18 h (emitted 1.000), workflow 2.30 h (emitted 1.000), delay 2.18 h (emitted 1.000), start 2.67 h (emitted 1.000)
+de 2025: level 10.0, share mean 0.639, sd 0.167, 10 to 90% 0.42 to 0.79 | variance explained by workflow 7%, start 50%, delay 0% | caps 4.57 h, price 2.39 h, allowed share met by caps in 76%
+    finish time of the price planner if the caps' emissions are kept per: all together 2.26 h (emitted 1.000), workflow 2.36 h (emitted 1.000), delay 2.26 h (emitted 1.000), start 3.12 h (emitted 1.000)
+us 2024: level 12.0, share mean 0.581, sd 0.113, 10 to 90% 0.43 to 0.72 | variance explained by workflow 12%, start 64%, delay 0% | caps 4.36 h, price 3.14 h, allowed share met by caps in 85%
+    finish time of the price planner if the caps' emissions are kept per: all together 2.98 h (emitted 1.000), workflow 3.05 h (emitted 1.000), delay 2.98 h (emitted 1.000), start 3.24 h (emitted 1.000)
+us 2025: level 11.0, share mean 0.583, sd 0.120, 10 to 90% 0.42 to 0.73 | variance explained by workflow 26%, start 38%, delay 0% | caps 2.76 h, price 2.20 h, allowed share met by caps in 97%
+    finish time of the price planner if the caps' emissions are kept per: all together 2.20 h (emitted 1.000), workflow 2.27 h (emitted 1.000), delay 2.21 h (emitted 1.000), start 2.36 h (emitted 1.000)

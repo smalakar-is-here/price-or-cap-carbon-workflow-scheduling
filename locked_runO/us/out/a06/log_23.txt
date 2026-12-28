@@ -1,0 +1,11 @@
+starts drawn 146 usable 133 weeks 69
+starts 133 jobs 160
+20 of 160 s 133
+40 of 160 s 273
+60 of 160 s 386
+80 of 160 s 456
+100 of 160 s 485
+120 of 160 s 511
+140 of 160 s 549
+160 of 160 s 558
+done 24960 rows, s 559

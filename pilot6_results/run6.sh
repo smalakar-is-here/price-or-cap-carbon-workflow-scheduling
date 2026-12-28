@@ -1,0 +1,1 @@
+for off in 1 0; do for s in 0 1 2 3 4 5 6 7; do SHARD=$s/8 nice $1 p3_pilot6.py eval $off > log_${off}_$s.txt 2>&1 & done; wait; done; sha256sum rows/* log_* p3_*.py r7_*.py > SHA256SUMS_6.txt; echo done > DONE

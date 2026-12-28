@@ -1,0 +1,2 @@
+us locked test: level 10.0, share mean 0.543, sd 0.207, 10 to 90% 0.18 to 0.75 | variance explained by workflow 7%, start 75%, delay 0% | caps 3.06 h, price 2.00 h, allowed share met by caps in 93%
+    finish time of the price planner if the caps' emissions are kept per: all together 1.92 h (emitted 1.000), workflow 1.97 h (emitted 1.000), delay 1.92 h (emitted 1.000), start 2.35 h (emitted 1.000)

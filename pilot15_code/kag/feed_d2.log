@@ -1,0 +1,18 @@
+12s d2 k00 pushed to a01
+25s d2 k01 pushed to a02
+49s rate limit, waiting 15 minutes
+158s rate limit, waiting 15 minutes
+159s q0 k00 pushed to a04
+299s d2 k02 pushed to a06
+495s d2 k03 pushed to a09
+566s w4 k00 pushed to a10
+720s q0 k0 a4 done
+867s w4 k01 pushed to a03
+933s a04 rate limit on push, all calls wait 15 minutes, this account an hour
+2191s d2 k1 a2 done
+2236s d2 k3 a9 done
+2331s w4 k02 pushed to a02
+2398s a1 k00 pushed to a09
+2564s d2 k2 a6 done
+2594s w4 k0 a10 done
+2773s a1 k01 pushed to a06

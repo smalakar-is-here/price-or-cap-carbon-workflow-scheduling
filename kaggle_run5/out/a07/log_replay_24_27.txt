@@ -1,0 +1,2 @@
+compiled 26 starts 24 jobs 696
+replay 27 40 3060 rows, s 274 of 299

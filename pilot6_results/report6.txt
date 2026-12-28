@@ -1,0 +1,106 @@
+
+######## NEW WEEKS: files [8, 40, 40], rows 175392, duplicates 0, rows per arm [12528]
+
+== advance caps; met by some arm 72.7%
+               score     met  finish_h       co2  score_if_possible
+arm                                                               
+perfect      0.3844  0.7222    7.6053  196.2647             0.1529
+full         0.4306  0.6869    8.8938  195.6978             0.2164
+full_scen    0.4375  0.6689    8.2154  196.8015             0.2259
+loop_chance  0.4419  0.6841    9.0038  196.4381             0.2320
+loop_scen    0.4477  0.6697    8.3898  197.1691             0.2400
+loop_cut0.9  0.4637  0.6767    9.1260  195.2485             0.2619
+open_scen    0.5110  0.6229    8.2434  199.3046             0.3270
+open_chance  0.5178  0.6335    9.1274  198.0237             0.3365
+p2_cut0.8    0.5510  0.6177    9.7549  199.0345             0.3821
+p2_cut0.5    0.5510  0.6199    9.8862  198.4308             0.3821
+p2_cut0.2    0.5511  0.6199    9.8875  198.4307             0.3822
+p2_margin    0.5558  0.6121   10.1427  200.2433             0.3887
+p2_cut0.9    0.5562  0.6097    9.4617  201.1479             0.3893
+p2_raw       0.6660  0.4604    7.7502  211.3693             0.5404
+F1 full - p2_cut0.8: -0.1204 [-0.1602, -0.0876] weeks 12/0 better/worse
+F2 open_chance - p2_cut0.8: -0.0331 [-0.0528, -0.0162] weeks 11/1 better/worse
+F3 loop_chance - open_chance: -0.0759 [-0.1118, -0.0469] weeks 12/0 better/worse
+-- full - loop_chance: -0.0113 [-0.0170, -0.0061] weeks 10/2 better/worse
+-- open_scen - p2_cut0.8: -0.0400 [-0.0702, -0.0141] weeks 10/2 better/worse
+-- full - perfect: +0.0462 [+0.0257, +0.0676] weeks 2/10 better/worse
+share of the gap to perfect information closed: 72% | workflows better/worse than p2_cut0.8 29 0 | by delay {0: {'full': 0.462, 'p2_cut0.8': 0.523, 'perfect': 0.458}, 6: {'full': 0.447, 'p2_cut0.8': 0.571, 'perfect': 0.408}, 24: {'full': 0.383, 'p2_cut0.8': 0.559, 'perfect': 0.287}}
+
+== hindsight caps; met by some arm 99.9%
+               score     met  finish_h       co2  score_if_possible
+arm                                                               
+perfect      0.1542  0.9938    7.5610  195.2655             0.1529
+full_scen    0.2665  0.8905    8.0101  195.9233             0.2654
+full         0.2691  0.9033    8.4884  195.3031             0.2680
+loop_scen    0.2844  0.8870    8.1581  195.8267             0.2834
+loop_chance  0.2865  0.8970    8.6521  195.5271             0.2855
+loop_cut0.9  0.3397  0.8716    9.0617  194.9393             0.3388
+open_scen    0.3735  0.8089    8.5013  199.2055             0.3726
+open_chance  0.3816  0.8201    9.1486  198.8747             0.3807
+p2_cut0.5    0.4319  0.8147    9.8809  198.4343             0.4310
+p2_cut0.2    0.4326  0.8147    9.8875  198.4307             0.4318
+p2_margin    0.4420  0.7982   10.1401  200.3265             0.4412
+p2_cut0.8    0.4520  0.7874    9.5744  200.8635             0.4512
+p2_cut0.9    0.5099  0.6914    8.8615  205.7319             0.5092
+p2_raw       0.6475  0.4917    7.7635  216.7087             0.6470
+F1 full - p2_cut0.5: -0.1628 [-0.2027, -0.1278] weeks 12/0 better/worse
+F2 open_chance - p2_cut0.5: -0.0503 [-0.0821, -0.0216] weeks 10/2 better/worse
+F3 loop_chance - open_chance: -0.0950 [-0.1388, -0.0563] weeks 11/1 better/worse
+-- full - loop_chance: -0.0175 [-0.0242, -0.0109] weeks 11/1 better/worse
+-- open_scen - p2_cut0.5: -0.0584 [-0.0970, -0.0242] weeks 9/3 better/worse
+-- full - perfect: +0.1149 [+0.0692, +0.1638] weeks 1/11 better/worse
+share of the gap to perfect information closed: 59% | workflows better/worse than p2_cut0.5 29 0 | by delay {0: {'full': 0.3, 'p2_cut0.5': 0.4, 'perfect': 0.261}, 6: {'full': 0.235, 'p2_cut0.5': 0.442, 'perfect': 0.12}, 24: {'full': 0.272, 'p2_cut0.5': 0.453, 'perfect': 0.081}}
+
+######## REPEAT WEEKS: files [8, 40, 40], rows 175392, duplicates 0, rows per arm [12528]
+
+== advance caps; met by some arm 87.4%
+               score     met  finish_h       co2  score_if_possible
+arm                                                               
+perfect      0.2624  0.8662    7.4649  169.3731             0.1558
+full_scen    0.3621  0.7752    7.4841  168.6335             0.2699
+full         0.3645  0.7837    7.8356  166.4318             0.2727
+loop_scen    0.3692  0.7746    7.5800  169.1814             0.2780
+loop_chance  0.3709  0.7826    7.9170  166.9889             0.2799
+loop_cut0.9  0.4003  0.7679    8.2372  164.7495             0.3137
+open_scen    0.4410  0.7222    8.2019  175.3945             0.3602
+open_chance  0.4553  0.7336    9.0994  173.6819             0.3766
+p2_margin    0.4786  0.7262    9.6274  175.2487             0.4032
+p2_cut0.2    0.4807  0.7331    9.6884  174.1929             0.4056
+p2_cut0.5    0.4809  0.7331    9.6836  174.2105             0.4059
+p2_cut0.8    0.4877  0.7249    9.5758  174.7987             0.4137
+p2_cut0.9    0.4977  0.7091    9.2857  176.7025             0.4251
+p2_raw       0.5983  0.5520    8.0430  185.4418             0.5402
+F1 full - p2_margin: -0.1140 [-0.1428, -0.0820] weeks 11/1 better/worse
+F2 open_chance - p2_margin: -0.0233 [-0.0408, -0.0057] weeks 9/3 better/worse
+F3 loop_chance - open_chance: -0.0845 [-0.1151, -0.0551] weeks 12/0 better/worse
+-- full - loop_chance: -0.0063 [-0.0114, -0.0018] weeks 10/2 better/worse
+-- open_scen - p2_margin: -0.0375 [-0.0611, -0.0114] weeks 11/1 better/worse
+-- full - perfect: +0.1021 [+0.0453, +0.1677] weeks 2/10 better/worse
+share of the gap to perfect information closed: 53% | workflows better/worse than p2_margin 29 0 | by delay {0: {'full': 0.392, 'p2_margin': 0.501, 'perfect': 0.36}, 6: {'full': 0.371, 'p2_margin': 0.466, 'perfect': 0.217}, 24: {'full': 0.331, 'p2_margin': 0.468, 'perfect': 0.21}}
+
+== hindsight caps; met by some arm 99.9%
+               score     met  finish_h       co2  score_if_possible
+arm                                                               
+perfect      0.1607  0.9944    8.1981  163.4895             0.1595
+full_scen    0.2851  0.8812    8.2338  164.1719             0.2840
+full         0.2877  0.8958    8.6723  162.7347             0.2867
+loop_chance  0.3019  0.8881    8.7678  163.2472             0.3009
+loop_scen    0.3040  0.8707    8.3367  164.7150             0.3030
+loop_cut0.9  0.3609  0.8305    8.2188  162.6951             0.3600
+open_scen    0.4385  0.7406    8.8468  175.1201             0.4377
+open_chance  0.4561  0.7508    9.5254  174.0108             0.4554
+p2_cut0.2    0.4711  0.7510    9.6872  174.1745             0.4704
+p2_margin    0.4733  0.7414    9.6274  175.2487             0.4725
+p2_cut0.5    0.4735  0.7471    9.6199  174.3137             0.4728
+p2_cut0.8    0.4828  0.7419    9.3341  175.0008             0.4820
+p2_cut0.9    0.5050  0.7082    9.0988  177.1005             0.5043
+p2_raw       0.6304  0.5246    8.5063  182.7131             0.6299
+F1 full - p2_cut0.2: -0.1834 [-0.2461, -0.1237] weeks 12/0 better/worse
+F2 open_chance - p2_cut0.2: -0.0150 [-0.0373, +0.0097] weeks 8/4 better/worse
+F3 loop_chance - open_chance: -0.1543 [-0.2076, -0.1022] weeks 12/0 better/worse
+-- full - loop_chance: -0.0141 [-0.0224, -0.0067] weeks 11/1 better/worse
+-- open_scen - p2_cut0.2: -0.0326 [-0.0593, -0.0045] weeks 10/2 better/worse
+-- full - perfect: +0.1271 [+0.0629, +0.2036] weeks 1/11 better/worse
+share of the gap to perfect information closed: 59% | workflows better/worse than p2_cut0.2 29 0 | by delay {0: {'full': 0.32, 'p2_cut0.2': 0.433, 'perfect': 0.264}, 6: {'full': 0.315, 'p2_cut0.2': 0.483, 'perfect': 0.137}, 24: {'full': 0.228, 'p2_cut0.2': 0.497, 'perfect': 0.082}}
+advance F1 True F2 True F3 True 
+hindsight F1 True F2 True F3 True (information only)

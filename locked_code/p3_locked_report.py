@@ -1,0 +1,17 @@
+"""Locked test scoring; rules in LOCKED_TEST_PLAN.md. usage: p3_locked_report.py ROWSDIR EXPECTED_JOBS"""
+import sys, glob, numpy as np, pandas as pd
+rng = np.random.default_rng(20261225); d = pd.concat([pd.read_csv(f) for f in glob.glob(sys.argv[1] + "/**/wf*_s*.csv.gz", recursive=True)]); K = ["wf", "w", "D", "gamma", "cap"]; J = d.groupby(["wf", "w"]).ngroups
+n = d.groupby(["src", "arm", "cap"]).size(); print(f"jobs {J} of {sys.argv[2]}, rows {len(d)}, duplicates {d.duplicated(K + ['arm']).sum()}, weeks {d.week.nunique()}, starts {d.w.nunique()}, workflows {d.wf.nunique()}"); assert J == int(sys.argv[2]) and not d.duplicated(K + ["arm"]).any() and n.nunique() == 1
+def boot(x, b=1):                                    # weeks, or blocks of b neighbouring weeks
+    x = np.asarray(x); k = int(np.ceil(len(x) / b)); i = (rng.integers(0, len(x) - b + 1, (10000, k))[:, :, None] + np.arange(b)).reshape(10000, -1)[:, :len(x)]; return np.quantile(x[i].mean(1), [.025, .975])
+def show(x): lo, hi = boot(x); l4, h4 = boot(x, 4) if len(x) >= 8 else (np.nan, np.nan); return hi, f"{x.mean():+.4f} [{lo:+.4f}, {hi:+.4f}], 4-week blocks [{l4:+.4f}, {h4:+.4f}], weeks {(x < 0).sum()}/{(x > 0).sum()} better/worse"
+a = d[d.cap.isin(["advance", "hindsight"]) & (d.arm != "own_chance")].copy(); a["fix"] = np.where(a.feas.astype(bool), np.minimum(a.r, 1.), 1.); go = True
+for cap in ("advance", "hindsight"):
+    e = a[a.cap == cap]; W = e.groupby(["arm", "week"]).fix.mean().unstack(0); q = e.pivot_table(index="wf", columns="arm", values="fix"); print(f"\n== {cap} caps{'' if cap == 'advance' else ' (information only)'}\n", e.groupby("arm").agg(score=("fix", "mean"), met=("feas", "mean"), finish_h=("mk", "mean"), co2=("co2", "mean")).round(4).sort_values("score").to_string())
+    for t, y, th in (("T1", "p2_cut0.2", -.03), ("T2", "loop_cut0.9", 0.), ("T3", "cwm_1.0", -.03)):
+        hi, s = show(W.full - W[y]); ok = bool((W.full - W[y]).mean() <= th and hi < 0); go = go and ok if cap == "advance" else go; print(f"{t if cap == 'advance' else '--'} full - {y}: {s} | workflows {(q.full < q[y]).sum()}/{(q.full > q[y]).sum()}" + (f" | meets its rule: {ok}, counts as passed: {go}" if cap == "advance" else ""))
+    for x, y in (("open_chance", "cwm_chance"), ("full", "open_chance"), ("full", "loop_scen"), ("full", "perfect")): print(f"-- {x} - {y}: {show(W[x] - W[y])[1]}")
+    print("by delay\n", e.pivot_table(index="D", columns="arm", values="fix")[["full", "p2_cut0.2", "loop_cut0.9", "cwm_1.0", "open_chance"]].round(3).to_string())
+    if cap == "advance": h = e.assign(half=np.where(e.week < 26, "2025 H2", np.where(e.week < 52, "2026 H1", "2026 H2"))); print("by half-year\n", h.pivot_table(index="half", columns="arm", values="fix")[["full", "p2_cut0.2", "loop_cut0.9", "cwm_1.0", "open_chance"]].round(3).to_string())
+g = d[d.cap == "none"].copy(); g["l"] = np.log(g.co2); t = g.pivot_table(index=["week", "wf", "w", "D", "gamma"], columns="arm", values="l"); assert not t.isna().any().any(); r = t.sub(t.heft_goal, axis=0); print("\n== least carbon before a deadline, no cap; realised carbon against HEFT\n", np.exp(r.groupby(["D", "gamma"]).mean()).round(3).to_string()); W = t.groupby("week").mean(); print("own - cwm, log carbon:", show(W.own_goal - W.cwm_goal)[1])
+for D in (0, 6, 24): W = t.xs(D, level="D").groupby("week").mean(); print(f"   delay {D} h:", show(W.own_goal - W.cwm_goal)[1])

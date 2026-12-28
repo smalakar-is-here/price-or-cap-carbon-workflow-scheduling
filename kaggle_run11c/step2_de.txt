@@ -1,0 +1,18 @@
+##### de: 40 of 40 files, 326250 rows, starts 50, weeks 25
+cap_T 0.05: target 0.508 of running at once | finish 5.04 h against 8.37 h, saves 39.8% (hindsight price 4.32 h) | emitted / target 1.0087 | weekly difference -3.101 [-3.950, -2.259] weeks 23/2 | later finish in 25% of cases, median 2.22 against 6.09 h
+cap_T 0.1: target 0.519 of running at once | finish 4.60 h against 7.83 h, saves 41.3% (hindsight price 3.85 h) | emitted / target 1.0106 | weekly difference -3.037 [-3.816, -2.304] weeks 23/2 | later finish in 27% of cases, median 1.72 against 5.51 h
+cap_T 0.15: target 0.534 of running at once | finish 3.81 h against 7.17 h, saves 46.9% (hindsight price 3.85 h) | emitted / target 1.0058 | weekly difference -3.252 [-3.956, -2.550] weeks 25/0 | later finish in 26% of cases, median 1.21 against 5.15 h
+N2 mean saving 42.7% PASS: True
+full 0.05: target 0.479 of running at once | finish 7.38 h against 8.80 h, saves 16.2% (hindsight price 6.00 h) | emitted / target 1.0043 | weekly difference -0.915 [-2.516, +1.220] weeks 19/5 | later finish in 30% of cases, median 5.10 against 6.20 h
+full 0.1: target 0.482 of running at once | finish 7.10 h against 8.38 h, saves 15.3% (hindsight price 5.67 h) | emitted / target 1.0026 | weekly difference -1.068 [-2.213, +0.334] weeks 19/5 | later finish in 35% of cases, median 4.77 against 6.11 h
+full 0.15: target 0.487 of running at once | finish 6.82 h against 7.91 h, saves 13.8% (hindsight price 5.22 h) | emitted / target 1.0014 | weekly difference -1.011 [-1.919, -0.014] weeks 17/7 | later finish in 41% of cases, median 4.13 against 5.65 h
+N3 mean saving 15.1% PASS: False
+cap_H 0.5: target 0.543 of running at once | finish 3.62 h against 7.83 h, saves 53.7% (hindsight price 3.31 h) | emitted / target 1.0064 | weekly difference -4.122 [-5.162, -3.082] weeks 24/1 | later finish in 17% of cases, median 1.19 against 5.53 h
+cap_H 0.6: target 0.587 of running at once | finish 2.76 h against 6.02 h, saves 54.3% (hindsight price 2.83 h) | emitted / target 1.0049 | weekly difference -3.220 [-4.149, -2.347] weeks 24/1 | later finish in 17% of cases, median 0.88 against 3.72 h
+cap_H 0.7: target 0.657 of running at once | finish 2.11 h against 3.67 h, saves 42.6% (hindsight price 2.34 h) | emitted / target 0.9994 | weekly difference -1.566 [-2.089, -1.042] weeks 23/2 | later finish in 17% of cases, median 0.59 against 1.14 h
+N4 mean saving 50.2% PASS: True
+cap_P 10: target 0.566 of running at once | finish 3.04 h against 4.48 h, saves 32.0% (hindsight price 2.83 h) | emitted / target 1.0054 | weekly difference -1.383 [-1.796, -0.979] weeks 23/2 | later finish in 23% of cases, median 1.11 against 1.92 h
+cap_P 12: target 0.524 of running at once | finish 4.27 h against 6.21 h, saves 31.3% (hindsight price 3.85 h) | emitted / target 1.0064 | weekly difference -1.823 [-2.428, -1.219] weeks 21/4 | later finish in 25% of cases, median 1.34 against 3.38 h
+cap_P0 10: target 0.595 of running at once | finish 2.66 h against 2.79 h, saves 4.7% (hindsight price 2.83 h) | emitted / target 1.0042 | weekly difference -0.088 [-0.354, +0.231] weeks 17/8 | later finish in 26% of cases, median 0.83 against 0.69 h
+cap_P0 12: target 0.545 of running at once | finish 3.51 h against 3.60 h, saves 2.4% (hindsight price 3.31 h) | emitted / target 1.0058 | weekly difference -0.008 [-0.407, +0.422] weeks 14/11 | later finish in 30% of cases, median 1.17 against 1.04 h
+N1 worst emitted / target 1.0106 PASS: False | {'N2': True, 'N3': False, 'N4': True}

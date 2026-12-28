@@ -1,0 +1,6 @@
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 50 usable 50 weeks 25
+compiled 15 starts 24
+main 3 8 6264 s 632

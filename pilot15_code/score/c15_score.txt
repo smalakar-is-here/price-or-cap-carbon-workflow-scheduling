@@ -1,0 +1,52 @@
+== s1: 408 of 408 cases complete, errors 0, CWM without a valid schedule 0, CaWoSched 20, ours 0
+C1 PriceCut / CWM                            n=408  geomean 0.327 [0.197, 0.505] median 0.746 worse 0.0% (worst 1.00) sum 0.750 zero 16% / 10%, rival > 0: n=369 median 0.725
+C1 PriceCut / CWM D=1.2                      n=136  geomean 0.382 [0.189, 0.660] median 0.787 worse 0.0% (worst 1.00) sum 0.810 zero 14% / 7%, rival > 0: n=126 median 0.782
+C1 PriceCut / CWM D=1.5                      n=136  geomean 0.346 [0.193, 0.557] median 0.746 worse 0.0% (worst 1.00) sum 0.753 zero 15% / 9%, rival > 0: n=124 median 0.73
+C1 PriceCut / CWM D=2.0                      n=136  geomean 0.265 [0.149, 0.440] median 0.687 worse 0.0% (worst 1.00) sum 0.681 zero 20% / 12%, rival > 0: n=119 median 0.675
+C2 PriceCut / best of both                   n=408  geomean 0.522 [0.367, 0.693] median 0.878 worse 0.0% (worst 1.00) sum 0.879 zero 16% / 12%, rival > 0: n=357 median 0.854
+C2 PriceCut / best of both D=1.2             n=136  geomean 0.578 [0.340, 0.844] median 0.900 worse 0.0% (worst 1.00) sum 0.903 zero 14% / 11%, rival > 0: n=121 median 0.883
+C2 PriceCut / best of both D=1.5             n=136  geomean 0.643 [0.486, 0.802] median 0.879 worse 0.0% (worst 1.00) sum 0.877 zero 15% / 13%, rival > 0: n=118 median 0.858
+C2 PriceCut / best of both D=2.0             n=136  geomean 0.383 [0.226, 0.602] median 0.847 worse 0.0% (worst 1.00) sum 0.852 zero 20% / 13%, rival > 0: n=118 median 0.837
+PriceCut, HEFT machines / CaWoSched          n=388  geomean 0.659 [0.468, 0.874] median 1.000 worse 0.0% (worst 1.00) sum 0.999 zero 15% / 12%, rival > 0: n=341 median 1.0
+PriceCut, HEFT machines / CaWoSched D=1.2    n=116  geomean 0.997 [0.991, 1.000] median 1.000 worse 0.0% (worst 1.00) sum 1.000 zero 11% / 11%, rival > 0: n=103 median 1.0
+PriceCut, HEFT machines / CaWoSched D=1.5    n=136  geomean 0.834 [0.653, 0.986] median 1.000 worse 0.0% (worst 1.00) sum 0.999 zero 14% / 12%, rival > 0: n=119 median 1.0
+PriceCut, HEFT machines / CaWoSched D=2.0    n=136  geomean 0.462 [0.261, 0.751] median 1.000 worse 0.0% (worst 1.00) sum 0.996 zero 20% / 12%, rival > 0: n=119 median 1.0
+CWM / CaWoSched                              n=388  geomean 1.551 [1.198, 2.126] median 1.149 worse 87.4% (worst 301577.00) sum 1.173 zero 10% / 12%, rival > 0: n=341 median 1.158
+CWM / CaWoSched D=1.2                        n=116  geomean 1.626 [1.131, 2.693] median 1.118 worse 89.7% (worst 221874.00) sum 1.117 zero 7% / 11%, rival > 0: n=103 median 1.122
+CWM / CaWoSched D=1.5                        n=136  geomean 1.730 [1.130, 2.928] median 1.144 worse 89.0% (worst 93023.00) sum 1.164 zero 9% / 12%, rival > 0: n=119 median 1.157
+CWM / CaWoSched D=2.0                        n=136  geomean 1.332 [1.093, 1.712] median 1.204 worse 83.8% (worst 301577.00) sum 1.251 zero 12% / 12%, rival > 0: n=119 median 1.238
+CWM / HEFT-SL                                n=408  geomean 0.576 [0.362, 0.831] median 0.995 worse 40.2% (worst 1.35) sum 1.012 zero 10% / 6%, rival > 0: n=384 median 0.99
+CWM / HEFT-SL D=1.2                          n=136  geomean 0.772 [0.577, 0.982] median 1.009 worse 52.9% (worst 1.29) sum 1.060 zero 7% / 6%, rival > 0: n=128 median 1.024
+CWM / HEFT-SL D=1.5                          n=136  geomean 0.647 [0.433, 0.885] median 0.992 worse 39.0% (worst 1.30) sum 1.024 zero 9% / 6%, rival > 0: n=128 median 0.977
+CWM / HEFT-SL D=2.0                          n=136  geomean 0.383 [0.171, 0.697] median 0.938 worse 28.7% (worst 1.35) sum 0.951 zero 12% / 6%, rival > 0: n=128 median 0.921
+PriceCut / HEFT-SL                           n=408  geomean 0.189 [0.079, 0.396] median 0.757 worse 0.0% (worst 1.00) sum 0.759 zero 16% / 6%, rival > 0: n=384 median 0.737
+PriceCut / HEFT-SL D=1.2                     n=136  geomean 0.295 [0.125, 0.584] median 0.847 worse 0.0% (worst 1.00) sum 0.859 zero 14% / 6%, rival > 0: n=128 median 0.838
+PriceCut / HEFT-SL D=1.5                     n=136  geomean 0.224 [0.097, 0.454] median 0.756 worse 0.0% (worst 1.00) sum 0.772 zero 15% / 6%, rival > 0: n=128 median 0.744
+PriceCut / HEFT-SL D=2.0                     n=136  geomean 0.102 [0.038, 0.245] median 0.623 worse 0.0% (worst 1.00) sum 0.648 zero 20% / 6%, rival > 0: n=128 median 0.578
+rules {'C1': True, 'C2': True, 'C3': True} | CWM ahead of CaWoSched at the loose deadline (median): False | seconds {'CWM': 431081.618, 'PriceCut-free': 16366.046, 'CaWoSched': 734515.513}
+== s7: 408 of 408 cases complete, errors 0, CWM without a valid schedule 0, CaWoSched 0, ours 0
+C1 PriceCut / CWM                            n=408  geomean 0.591 [0.469, 0.714] median 0.831 worse 0.2% (worst 1.07) sum 0.824 zero 10% / 8%, rival > 0: n=377 median 0.818
+C1 PriceCut / CWM D=1.2                      n=136  geomean 0.725 [0.532, 0.893] median 0.910 worse 0.0% (worst 1.00) sum 0.913 zero 8% / 6%, rival > 0: n=128 median 0.909
+C1 PriceCut / CWM D=1.5                      n=136  geomean 0.694 [0.587, 0.780] median 0.825 worse 0.0% (worst 1.00) sum 0.824 zero 9% / 8%, rival > 0: n=125 median 0.82
+C1 PriceCut / CWM D=2.0                      n=136  geomean 0.410 [0.272, 0.576] median 0.699 worse 0.7% (worst 1.07) sum 0.708 zero 12% / 9%, rival > 0: n=124 median 0.683
+C2 PriceCut / best of both                   n=408  geomean 0.660 [0.556, 0.754] median 0.839 worse 0.2% (worst 1.07) sum 0.832 zero 10% / 8%, rival > 0: n=374 median 0.828
+C2 PriceCut / best of both D=1.2             n=136  geomean 0.838 [0.723, 0.910] median 0.919 worse 0.0% (worst 1.00) sum 0.920 zero 8% / 7%, rival > 0: n=126 median 0.918
+C2 PriceCut / best of both D=1.5             n=136  geomean 0.732 [0.639, 0.801] median 0.832 worse 0.0% (worst 1.00) sum 0.829 zero 9% / 8%, rival > 0: n=125 median 0.826
+C2 PriceCut / best of both D=2.0             n=136  geomean 0.469 [0.320, 0.630] median 0.709 worse 0.7% (worst 1.07) sum 0.721 zero 12% / 10%, rival > 0: n=123 median 0.701
+PriceCut, HEFT machines / CaWoSched          n=408  geomean 0.782 [0.627, 0.933] median 1.000 worse 0.0% (worst 1.00) sum 0.995 zero 10% / 7%, rival > 0: n=379 median 1.0
+PriceCut, HEFT machines / CaWoSched D=1.2    n=136  geomean 0.877 [0.733, 0.994] median 1.000 worse 0.0% (worst 1.00) sum 1.000 zero 8% / 7%, rival > 0: n=127 median 1.0
+PriceCut, HEFT machines / CaWoSched D=1.5    n=136  geomean 0.817 [0.661, 0.975] median 1.000 worse 0.0% (worst 1.00) sum 0.998 zero 9% / 7%, rival > 0: n=127 median 1.0
+PriceCut, HEFT machines / CaWoSched D=2.0    n=136  geomean 0.666 [0.441, 0.908] median 1.000 worse 0.0% (worst 1.00) sum 0.985 zero 12% / 8%, rival > 0: n=125 median 1.0
+CWM / CaWoSched                              n=408  geomean 0.980 [0.938, 1.024] median 0.994 worse 39.7% (worst 45193.00) sum 0.976 zero 8% / 7%, rival > 0: n=379 median 0.99
+CWM / CaWoSched D=1.2                        n=136  geomean 1.081 [1.000, 1.231] median 1.002 worse 53.7% (worst 7981.00) sum 1.002 zero 6% / 7%, rival > 0: n=127 median 1.003
+CWM / CaWoSched D=1.5                        n=136  geomean 0.910 [0.778, 1.024] median 0.987 worse 31.6% (worst 5.61) sum 0.979 zero 8% / 7%, rival > 0: n=127 median 0.985
+CWM / CaWoSched D=2.0                        n=136  geomean 0.959 [0.811, 1.144] median 0.965 worse 33.8% (worst 45193.00) sum 0.940 zero 9% / 8%, rival > 0: n=125 median 0.952
+CWM / HEFT-SL                                n=408  geomean 0.626 [0.451, 0.799] median 0.887 worse 3.7% (worst 1.03) sum 0.859 zero 8% / 5%, rival > 0: n=387 median 0.872
+CWM / HEFT-SL D=1.2                          n=136  geomean 0.851 [0.743, 0.940] median 0.957 worse 8.8% (worst 1.03) sum 0.960 zero 6% / 5%, rival > 0: n=129 median 0.956
+CWM / HEFT-SL D=1.5                          n=136  geomean 0.625 [0.418, 0.831] median 0.884 worse 1.5% (worst 1.03) sum 0.875 zero 8% / 5%, rival > 0: n=129 median 0.872
+CWM / HEFT-SL D=2.0                          n=136  geomean 0.460 [0.288, 0.657] median 0.749 worse 0.7% (worst 1.02) sum 0.743 zero 9% / 5%, rival > 0: n=129 median 0.733
+PriceCut / HEFT-SL                           n=408  geomean 0.370 [0.218, 0.554] median 0.704 worse 0.0% (worst 1.00) sum 0.708 zero 10% / 5%, rival > 0: n=387 median 0.689
+PriceCut / HEFT-SL D=1.2                     n=136  geomean 0.617 [0.408, 0.827] median 0.878 worse 0.0% (worst 1.00) sum 0.876 zero 8% / 5%, rival > 0: n=129 median 0.876
+PriceCut / HEFT-SL D=1.5                     n=136  geomean 0.434 [0.265, 0.628] median 0.725 worse 0.0% (worst 1.00) sum 0.721 zero 9% / 5%, rival > 0: n=129 median 0.721
+PriceCut / HEFT-SL D=2.0                     n=136  geomean 0.189 [0.091, 0.342] median 0.519 worse 0.0% (worst 1.00) sum 0.526 zero 12% / 5%, rival > 0: n=129 median 0.509
+rules {'C1': True, 'C2': True, 'C3': True} | CWM ahead of CaWoSched at the loose deadline (median): True | seconds {'CWM': 416453.381, 'PriceCut-free': 18222.363, 'CaWoSched': 750451.219}

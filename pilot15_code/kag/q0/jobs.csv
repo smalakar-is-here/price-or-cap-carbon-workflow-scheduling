@@ -1,0 +1,16 @@
+chipseq_large/setting2_chipseq_144_123_13_1_2,pair:,60,60,0
+chipseq_large/setting4_chipseq_144_123_13_1_4,pair:,60,60,0
+chipseq_small/setting2_chipseq_72_82_9_1_2,pair:,60,60,0
+chipseq200_large/setting2_chipseq200_144_147_15_1_2,pair:,60,60,0
+chipseq200_large/setting4_chipseq200_144_147_15_1_4,pair:,60,60,0
+chipseq200_small/setting2_chipseq200_72_75_8_1_2,pair:,60,60,0
+chipseq1000_large/setting2_chipseq1000_144_110_11_1_2,pair:,60,60,0
+chipseq1000_large/setting4_chipseq1000_144_110_11_1_4,pair:,60,60,0
+chipseq1000_small/setting2_chipseq1000_72_594_60_1_2,pair:,60,60,0
+chipseq2000_large/setting2_chipseq2000_144_132_14_1_2,pair:,60,60,0
+chipseq2000_large/setting4_chipseq2000_144_132_14_1_4,pair:,60,60,0
+chipseq2000_small/setting2_chipseq2000_72_756_76_1_2,pair:,60,60,0
+chipseq200_small/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,60,40,0
+chipseq200_small/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,60,40,0
+chipseq200_large/germany/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,60,40,0
+chipseq200_large/california/1.2,cwms1:eq=60/variant=local-search/cws=1/do=heft+free,60,40,0

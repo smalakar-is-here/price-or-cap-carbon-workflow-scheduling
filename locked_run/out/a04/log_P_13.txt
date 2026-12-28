@@ -1,0 +1,3 @@
+starts drawn 146 usable 133 weeks 69
+compiled 2 starts 133 jobs 3857
+test 13 40 21825 rows, s 219 of 221

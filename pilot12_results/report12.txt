@@ -1,0 +1,20 @@
+2024 queue: chosen (300, True), finish 3.077 h, worst emitted/target 1.0737, settings within 101.1%: 0 of 14
+2024 dual: chosen (0.03,), finish 3.176 h, worst emitted/target 1.0534, settings within 101.1%: 0 of 5
+2024 last_year: chosen (0.03,), finish 3.384 h, worst emitted/target 1.0257, settings within 101.1%: 0 of 5
+2024 guided: chosen (14, 12.0, 0.01), finish 3.645 h, worst emitted/target 1.0146, settings within 101.1%: 0 of 1
+
+##### de 2025, targets [np.float64(0.543), np.float64(0.587), np.float64(0.657), np.float64(0.508), np.float64(0.519), np.float64(0.534), np.float64(0.566), np.float64(0.524)]
+hindsight price: finish 3.395 h
+queue: finish 2.895 h, emitted/target mean 1.0250 worst 1.0547, targets above 101%: 7 of 8 | guided minus queue: +0.397 [+0.098, +0.724] weeks 13/12, better: False
+dual: finish 2.515 h, emitted/target mean 1.0827 worst 1.1205, targets above 101%: 8 of 8 | guided minus dual: -0.058 [-0.421, +0.325] weeks 16/9, better: False
+last_year: finish 2.597 h, emitted/target mean 1.0627 worst 1.1134, targets above 101%: 7 of 8 | guided minus last_year: +0.034 [-0.317, +0.415] weeks 15/10, better: False
+guided: finish 3.655 h, emitted/target mean 1.0059 worst 1.0106, targets above 101%: 1 of 8
+error of planned emissions at price 0.0977: one workflow 17.8%, one group 14.8%, whole stream -0.9%; mean correlation of group errors with the next group +0.26
+
+##### us 2025, targets [np.float64(0.494), np.float64(0.569), np.float64(0.651), np.float64(0.455), np.float64(0.476), np.float64(0.5), np.float64(0.574), np.float64(0.484)]
+hindsight price: finish 3.342 h
+queue: finish 4.621 h, emitted/target mean 0.9076 worst 0.9293, targets above 101%: 0 of 8 | guided minus queue: -0.060 [-0.331, +0.271] weeks 18/6, better: False
+dual: finish 4.646 h, emitted/target mean 0.9028 worst 0.9248, targets above 101%: 0 of 8 | guided minus dual: -0.053 [-0.335, +0.292] weeks 18/6, better: False
+last_year: finish 5.711 h, emitted/target mean 0.8753 worst 0.9248, targets above 101%: 0 of 8 | guided minus last_year: -0.828 [-1.095, -0.505] weeks 21/3, better: True
+guided: finish 3.567 h, emitted/target mean 0.9908 worst 1.0031, targets above 101%: 0 of 8
+error of planned emissions at price 0.0977: one workflow 10.9%, one group 8.6%, whole stream +3.1%; mean correlation of group errors with the next group +0.10

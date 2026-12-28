@@ -1,0 +1,4 @@
+pilot14_results/replay2024_de.txt: caps 5.80 h, price 2.84 h at the real error; gap 2.96 h = 2.07 h with a perfect forecast (70%) + 0.89 h from forecast error (30%) | slope from s = 0.25 to 0.5: caps 1.09, price 2.69
+pilot14_results/replay2024_us.txt: caps 6.09 h, price 3.56 h at the real error; gap 2.53 h = 1.99 h with a perfect forecast (79%) + 0.54 h from forecast error (21%) | slope from s = 0.25 to 0.5: caps 0.90, price 1.79
+pilot14_results/eval2025_de.txt: caps 6.82 h, price 2.87 h at the real error; gap 3.94 h = 2.80 h with a perfect forecast (71%) + 1.15 h from forecast error (29%) | slope from s = 0.25 to 0.5: caps 0.94, price 3.25
+pilot14_results/eval2025_us.txt: caps 4.83 h, price 2.97 h at the real error; gap 1.86 h = 1.28 h with a perfect forecast (69%) + 0.58 h from forecast error (31%) | slope from s = 0.25 to 0.5: caps 1.00, price 2.04

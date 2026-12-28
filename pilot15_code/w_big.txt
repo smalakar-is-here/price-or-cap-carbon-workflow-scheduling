@@ -1,0 +1,6 @@
+chipseq15000_small/germany/1.2
+chipseq15000_small/germany/1.5
+chipseq15000_small/germany/2.0
+chipseq30000_large/germany/1.2
+chipseq30000_large/germany/1.5
+chipseq30000_large/germany/2.0

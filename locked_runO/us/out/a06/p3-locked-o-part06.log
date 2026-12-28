@@ -1,0 +1,15 @@
+[{"stream_name":"stderr","time":1.431336658,"data":"/kaggle/src/script.py:4: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.43138045,"data":"  t0 = time.time(); os.chdir(\"/kaggle/working\"); b = glob.glob(\"/kaggle/input/**/bundle.bin\", recursive=True); assert len(b) == 1, b; assert hashlib.sha256(open(b[0], \"rb\").read()).hexdigest() == \"c0a071194e2cd78a390f1b9ab4859f141fea0cc7a471631948d2b5dab142708e\"; tarfile.open(b[0], mode=\"r:xz\").extractall(\"src\"); tarfile.open(fileobj=io.BytesIO(base64.b85decode(CODE)), mode=\"r:xz\").extractall(\"src\")\n"}
+,{"stream_name":"stdout","time":7.366555789,"data":"numba 0.61.2 numpy 2.1.3 pandas 2.3.3 cpus 4\n"}
+,{"stream_name":"stdout","time":609.974332915,"data":"exit codes [0, 0, 0, 0] 609 s\n"}
+,{"stream_name":"stdout","time":609.976687389,"data":"oracle_test_0_20of24.csv.gz c78a12df5800355f3b72a52b35a10139e23b4abf789e018a0a47ea54f844e522\n"}
+,{"stream_name":"stdout","time":609.977772846,"data":"oracle_test_0_21of24.csv.gz 5abf87b335eadecfcb8b42340bd0565b6780dbbdd62984bbbd8bb27bffef1532\n"}
+,{"stream_name":"stdout","time":609.97879395,"data":"oracle_test_0_22of24.csv.gz 6dc1b34486dae626c3e8210f7faef7b8eee010ef7124edaa1d02f70530a0952c\n"}
+,{"stream_name":"stdout","time":609.979777495,"data":"oracle_test_0_23of24.csv.gz 2d2c7d1f36d287e4b3198bf04e246c42366538e348028d737d4e062b870c7a9c\n"}
+,{"stream_name":"stderr","time":612.661300149,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":612.661334861,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":612.990612621,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":612.990636296,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":613.812322152,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":614.960532099,"data":"[NbConvertApp] Writing 312636 bytes to __results__.html\n"}
+]

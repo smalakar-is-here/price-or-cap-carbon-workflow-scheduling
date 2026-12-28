@@ -1,0 +1,118 @@
+jobs 87 of 87, rows 54027, duplicates 0, weeks 3, starts 3, workflows 29
+
+== advance caps
+                 score     met  finish_h       co2
+arm                                              
+perfect        0.1381  0.9923    5.0954  106.3575
+full           0.1594  0.9821    5.0089  105.4878
+loop_scen      0.1631  0.9847    4.7292  105.4950
+loop_chance    0.1714  0.9796    5.1426  105.5248
+loop_raw       0.1749  0.9719    4.6765  106.3014
+open_chance    0.1968  0.9847    5.5147  105.0474
+union_chance   0.1998  0.9847    5.5474  104.9776
+loop_cut0.9    0.2007  0.9796    5.7079  105.0743
+hybrid_1.0     0.2154  0.9821    5.2172  105.5594
+hybrid_chance  0.2256  0.9847    5.7231  105.0674
+loop_cut0.8    0.2299  0.9770    6.0169  105.5345
+loop_cut0.5    0.2357  0.9770    6.1353  105.4185
+hybrid_0.9     0.2418  0.9745    6.0811  105.4049
+p2_cut0.2      0.2442  0.9719    6.2109  105.8730
+p2_cut0.5      0.2442  0.9719    6.2109  105.8730
+p2_cut0.8      0.2444  0.9719    6.1696  105.9994
+p2_cut0.9      0.2495  0.9745    5.7873  107.4336
+hybrid_0.8     0.2567  0.9719    6.3280  105.6059
+hybrid_0.5     0.2574  0.9719    6.3573  105.5711
+p2_margin      0.3268  0.9387    7.3650  108.5286
+p2_raw         0.3320  0.9017    4.6382  114.9742
+cwm_1.0        0.3491  0.7637    3.8606  121.6896
+cwm_chance     0.3581  0.7650    4.0226  121.8814
+cwm_0.9        0.3602  0.7650    4.0597  121.6437
+cwm_0.8        0.3617  0.7650    4.0839  121.6384
+cwm_0.5        0.3619  0.7650    4.0866  121.6313
+cawo_1.0       0.7100  0.3883    3.8491  129.3128
+cawo_0.8       0.7101  0.3883    3.8568  129.2755
+cawo_0.5       0.7101  0.3883    3.8568  129.2755
+cawo_0.9       0.7101  0.3883    3.8568  129.2755
+cawo_chance    0.7176  0.3870    6.2540  130.2925
+T1 full - p2_cut0.2: -0.0848 [-0.1166, -0.0593], 4-week blocks [+nan, +nan], weeks 3/0 better/worse | workflows 28/1 | meets its rule: True, counts as passed: True
+T2 full - loop_cut0.9: -0.0413 [-0.0532, -0.0238], 4-week blocks [+nan, +nan], weeks 3/0 better/worse | workflows 26/3 | meets its rule: True, counts as passed: True
+T3 full - cwm_1.0: -0.1897 [-0.2902, -0.0182], 4-week blocks [+nan, +nan], weeks 3/0 better/worse | workflows 29/0 | meets its rule: True, counts as passed: True
+-- open_chance - cwm_chance: -0.1613 [-0.2654, +0.0161], 4-week blocks [+nan, +nan], weeks 2/1 better/worse
+-- full - open_chance: -0.0374 [-0.0566, -0.0257], 4-week blocks [+nan, +nan], weeks 3/0 better/worse
+-- full - loop_scen: -0.0036 [-0.0079, +0.0048], 4-week blocks [+nan, +nan], weeks 2/1 better/worse
+-- full - perfect: +0.0213 [+0.0023, +0.0425], 4-week blocks [+nan, +nan], weeks 0/3 better/worse
+by delay
+ arm   full  p2_cut0.2  loop_cut0.9  cwm_1.0  open_chance
+D                                                       
+0    0.255      0.370        0.315    0.578        0.317
+6    0.146      0.241        0.191    0.255        0.183
+24   0.077      0.122        0.096    0.214        0.090
+by half-year
+ arm       full  p2_cut0.2  loop_cut0.9  cwm_1.0  open_chance
+half                                                        
+2025 H2  0.159      0.244        0.201    0.349        0.197
+
+== hindsight caps (information only)
+                 score     met  finish_h       co2
+arm                                              
+perfect        0.1478  1.0000    5.1615  105.9788
+full           0.2019  0.9732    5.8575  105.0794
+loop_scen      0.2019  0.9604    5.2495  105.2730
+loop_chance    0.2146  0.9693    5.9657  105.2908
+loop_raw       0.2378  0.9183    5.1744  106.2059
+open_chance    0.2539  0.9579    6.3544  105.2847
+union_chance   0.2615  0.9604    6.5152  105.2489
+loop_cut0.9    0.2687  0.9323    5.9021  105.2769
+loop_cut0.8    0.2864  0.9298    6.0980  105.4734
+hybrid_chance  0.2889  0.9604    6.7342  105.2232
+loop_cut0.5    0.2890  0.9298    6.1386  105.4428
+hybrid_1.0     0.2899  0.9349    5.7763  105.6420
+p2_cut0.9      0.2988  0.9221    5.9509  106.9759
+p2_cut0.8      0.3027  0.9221    6.2103  105.8779
+p2_cut0.2      0.3031  0.9221    6.2109  105.8730
+p2_cut0.5      0.3031  0.9221    6.2109  105.8730
+hybrid_0.9     0.3090  0.9323    6.2444  105.5394
+hybrid_0.8     0.3117  0.9323    6.3548  105.5717
+hybrid_0.5     0.3118  0.9323    6.3573  105.5711
+p2_raw         0.3562  0.8544    5.1667  111.9742
+p2_margin      0.3774  0.8876    7.3739  108.5767
+cwm_chance     0.4612  0.6641    4.2022  122.1010
+cwm_1.0        0.4612  0.6564    4.0257  121.7454
+cwm_0.9        0.4647  0.6577    4.0832  121.6523
+cwm_0.8        0.4647  0.6577    4.0819  121.6526
+cwm_0.5        0.4648  0.6577    4.0866  121.6313
+cawo_0.5       0.8571  0.1801    3.8568  129.2755
+cawo_0.9       0.8571  0.1801    3.8568  129.2755
+cawo_0.8       0.8571  0.1801    3.8568  129.2755
+cawo_1.0       0.8571  0.1801    3.8568  129.2755
+cawo_chance    0.8595  0.1788    6.5878  129.8948
+-- full - p2_cut0.2: -0.1012 [-0.1575, -0.0703], 4-week blocks [+nan, +nan], weeks 3/0 better/worse | workflows 26/3
+-- full - loop_cut0.9: -0.0668 [-0.1294, -0.0098], 4-week blocks [+nan, +nan], weeks 3/0 better/worse | workflows 24/5
+-- full - cwm_1.0: -0.2593 [-0.3951, -0.0990], 4-week blocks [+nan, +nan], weeks 3/0 better/worse | workflows 29/0
+-- open_chance - cwm_chance: -0.2073 [-0.3581, -0.0134], 4-week blocks [+nan, +nan], weeks 3/0 better/worse
+-- full - open_chance: -0.0520 [-0.0704, -0.0367], 4-week blocks [+nan, +nan], weeks 3/0 better/worse
+-- full - loop_scen: +0.0000 [-0.0128, +0.0097], 4-week blocks [+nan, +nan], weeks 1/2 better/worse
+-- full - perfect: +0.0541 [+0.0223, +0.0866], 4-week blocks [+nan, +nan], weeks 0/3 better/worse
+by delay
+ arm   full  p2_cut0.2  loop_cut0.9  cwm_1.0  open_chance
+D                                                       
+0    0.237      0.371        0.325    0.587        0.318
+6    0.183      0.271        0.232    0.368        0.230
+24   0.186      0.268        0.249    0.428        0.214
+
+== least carbon before a deadline, no cap; realised carbon against HEFT
+ arm       cawo_goal  cwm_goal  heft_goal  hybrid_goal  own_goal
+D  gamma                                                       
+0  1.2        0.899     0.826        1.0        1.000     1.000
+   2.0        0.779     0.665        1.0        0.908     0.868
+   4.0        0.490     0.475        1.0        0.764     0.579
+6  1.2        0.475     0.394        1.0        0.411     0.375
+   2.0        0.468     0.391        1.0        0.402     0.372
+   4.0        0.470     0.385        1.0        0.373     0.364
+24 1.2        0.451     0.376        1.0        0.351     0.351
+   2.0        0.451     0.376        1.0        0.349     0.349
+   4.0        0.451     0.376        1.0        0.347     0.348
+own - cwm, log carbon: +0.0312 [-0.0334, +0.0823], 4-week blocks [+nan, +nan], weeks 1/2 better/worse
+   delay 0 h: +0.2187 [+0.1647, +0.2671], 4-week blocks [+nan, +nan], weeks 0/3 better/worse
+   delay 6 h: -0.0524 [-0.1515, +0.0092], 4-week blocks [+nan, +nan], weeks 2/1 better/worse
+   delay 24 h: -0.0726 [-0.1133, -0.0054], 4-week blocks [+nan, +nan], weeks 3/0 better/worse

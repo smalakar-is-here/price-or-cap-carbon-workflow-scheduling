@@ -1,0 +1,3 @@
+starts drawn 50 usable 50 weeks 25
+compiled 33 starts 24
+main 14 40 5508 s 833

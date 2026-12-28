@@ -1,0 +1,42 @@
+main 0 8 7830 s 1382
+main 1 8 7830 s 1438
+main 2 8 7830 s 1354
+main 3 8 7830 s 1428
+main 4 8 7830 s 1498
+main 5 8 7830 s 1396
+main 6 8 7830 s 1433
+main 7 8 7830 s 1581
+8 shards 62640 rows; duplicates 0 arms complete True
+                fix  strict      met  finish_h       co2   start
+arm                                                             
+loop_scen    0.3052  0.4221  87.0690    8.3367  164.7150  4.8372
+loop_option  0.3434  0.4609  82.5351    7.9535  168.7924  4.4203
+loop_cut0.9  0.3656  0.4649  83.1577    8.1951  163.5366  4.5029
+loop_cut0.8  0.3726  0.4672  83.4610    8.4276  161.5924  4.6330
+loop_cut0.5  0.3803  0.4737  83.6367    8.8361  160.2459  4.9686
+loop_cut0.2  0.3816  0.4749  83.6526    8.8655  160.1679  4.9962
+loop_raw     0.4044  0.5364  73.3397    7.6740  167.6046  4.2154
+open_scen    0.4407  0.6312  74.0581    8.8468  175.1201  4.8099
+open_cut0.9  0.4705  0.6539  74.6488    9.1767  175.1074  5.0635
+open_cut0.2  0.4782  0.6582  75.4470    9.6993  173.7573  5.5073
+
+weeks 12 best closed-loop baseline loop_cut0.9 | best new arm loop_scen
+1 new - best closed-loop baseline    -0.0605 [-0.1021, -0.0204] weeks 9/3 better/worse
+2 loop_option - loop_scen            +0.0382 [+0.0188, +0.0648] weeks 0/12 better/worse
+3 loop_scen - open_scen              -0.1355 [-0.1846, -0.0877] weeks 12/0 better/worse
+  loop_scen - best baseline          -0.0605 [-0.1015, -0.0211] weeks 9/3 better/worse
+  best baseline loop - open_cut0.9   -0.1049 [-0.1478, -0.0622] weeks 11/1 better/worse
+
+RULE 1: True | RULE 2 (keep option value): False | RULE 3 (closing the loop helps): True
+
+by allowed delay
+arm  loop_cut0.2  loop_cut0.5  loop_cut0.8  loop_cut0.9  loop_option  loop_raw  loop_scen  open_cut0.2  open_cut0.9  open_scen
+D                                                                                                                             
+0          0.409        0.409        0.406        0.393        0.330     0.517      0.330        0.459        0.451      0.400
+6          0.418        0.418        0.418        0.412        0.398     0.400      0.333        0.482        0.482      0.447
+24         0.318        0.314        0.294        0.292        0.302     0.296      0.252        0.494        0.478      0.475
+
+workflows better/worse than best baseline 29 0
+open-loop baselines, here vs pilot 1: {'0.9': (np.float64(0.4705), np.float64(0.4614)), '0.2': (np.float64(0.4782), np.float64(0.4737))}
+loop_scen - pilot 1 plan_cut0.9: -0.1562 [-0.2167, -0.0960]
+loop_option - pilot 1 plan_cut0.9: -0.1180 [-0.1778, -0.0631]

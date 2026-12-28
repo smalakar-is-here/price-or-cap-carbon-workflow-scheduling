@@ -1,0 +1,7 @@
+
+de: 39 of 40 files, 73278 rows, duplicates 0, rows per arm [12213], starts 48
+Traceback (most recent call last):
+  File "G:\My Drive\CARBONLGMH_CLAUDE_CODE_RESTART_PACK\12_PAPER3_ADAPTIVE_CONSERVATIVE_PLANNING_2026-12-24\pilot10_code\p3_tune10.py", line 5, in <module>
+    F = glob.glob(f"kaggle_run10/{z}/out/a*/rows/replay_48_*of40.csv.gz"); d = pd.concat(map(pd.read_csv, F)); n = d.groupby("arm").size(); print(f"\n{z}: {len(F)} of 40 files, {len(d)} rows, duplicates {d.duplicated(K + ['arm']).sum()}, rows per arm {n.unique()}, starts {d.w.nunique()}"); assert len(F) == 40 and n.nunique() == 1 and not d.duplicated(K + ["arm"]).any()
+                                                                                                                                                                                                                                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

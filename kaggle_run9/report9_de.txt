@@ -1,0 +1,46 @@
+de 80 of 80 files, 300672 rows, duplicates 0, rows per arm [25056], reference rows per arm [25056], weeks 24, latest finish h 50.7
+repeat of open_chance: rows 25056 largest difference {'r': 7.62939453125e-06, 'mk': 0.0, 'co2': 4.547473508864641e-13, 'B': 6.821210263296962e-13}
+
+== advance caps
+                score     met  finish_h       co2  late_start
+arm                                                         
+full          0.3976  0.7353    8.3647  181.0648      0.0000
+union_chance  0.4865  0.6880    9.1083  184.0992      0.0087
+open_chance   0.4866  0.6835    9.1134  185.8528      0.0000
+cwm_1.0       0.7292  0.3457    4.4837  222.1228      0.0008
+cwm_chance    0.7344  0.3495    4.6221  221.4825      0.0049
+cwm_0.9       0.7362  0.3479    4.6069  221.4015      0.0049
+cwm_0.8       0.7378  0.3487    4.6272  221.1153      0.0060
+cwm_0.5       0.7380  0.3487    4.6311  221.0303      0.0060
+cawo_chance   0.9597  0.0769    8.7686  290.4961      0.0745
+cawo_1.0      0.9605  0.0754    8.7907  290.5023      0.0706
+cawo_0.9      0.9606  0.0754    8.7930  290.4868      0.0706
+cawo_0.5      0.9606  0.0754    8.7937  290.4789      0.0706
+cawo_0.8      0.9606  0.0754    8.7926  290.4972      0.0706
+S1 full - cwm_1.0: -0.3316 [-0.3778, -0.2836] weeks 24/0 better/worse   PASS: True | workflows 29/0
+S2 open_chance - cwm_chance: -0.2478 [-0.2939, -0.2010] weeks 24/0 better/worse   PASS: True
+-- union_chance - open_chance: -0.0000 [-0.0042, +0.0040] weeks 11/13 better/worse
+by delay {0: {'full': 0.427, 'open_chance': 0.488, 'union_chance': 0.49, 'cwm_1.0': 0.756, 'cwm_chance': 0.769}, 6: {'full': 0.409, 'open_chance': 0.485, 'union_chance': 0.486, 'cwm_1.0': 0.619, 'cwm_chance': 0.622}, 24: {'full': 0.357, 'open_chance': 0.486, 'union_chance': 0.483, 'cwm_1.0': 0.812, 'cwm_chance': 0.812}}
+
+== hindsight caps (information only)
+                score     met  finish_h       co2  late_start
+arm                                                         
+full          0.2784  0.8995    8.5803  179.0189      0.0000
+union_chance  0.4177  0.7897    9.3288  185.3178      0.0101
+open_chance   0.4188  0.7854    9.3370  186.4428      0.0000
+cwm_1.0       0.7387  0.3303    4.4223  222.1848      0.0021
+cwm_chance    0.7405  0.3354    4.5802  221.7423      0.0044
+cwm_0.9       0.7424  0.3336    4.5715  221.5535      0.0041
+cwm_0.8       0.7456  0.3335    4.6147  221.2805      0.0059
+cwm_0.5       0.7463  0.3340    4.6308  221.0406      0.0060
+cawo_0.5      0.9886  0.0191    8.7937  290.4789      0.0706
+cawo_0.8      0.9886  0.0191    8.7885  290.5029      0.0706
+cawo_0.9      0.9886  0.0191    8.7863  290.5056      0.0706
+cawo_1.0      0.9886  0.0191    8.7786  290.5263      0.0706
+cawo_chance   0.9887  0.0189    8.7906  290.4816      0.0739
+S1 full - cwm_1.0: -0.4603 [-0.5090, -0.4091] weeks 24/0 better/worse   PASS: True | workflows 29/0
+S2 open_chance - cwm_chance: -0.3216 [-0.3749, -0.2670] weeks 24/0 better/worse   PASS: True
+-- union_chance - open_chance: -0.0011 [-0.0100, +0.0061] weeks 8/15 better/worse
+by delay {0: {'full': 0.31, 'open_chance': 0.394, 'union_chance': 0.389, 'cwm_1.0': 0.751, 'cwm_chance': 0.756}, 6: {'full': 0.275, 'open_chance': 0.403, 'union_chance': 0.403, 'cwm_1.0': 0.607, 'cwm_chance': 0.608}, 24: {'full': 0.25, 'open_chance': 0.46, 'union_chance': 0.461, 'cwm_1.0': 0.858, 'cwm_chance': 0.857}}
+
+union picks a rival schedule in 5.5% of cases | seconds per pool, median and max: {'cawo_chance': {'median': 0.02, 'max': 0.41}, 'cwm_chance': {'median': 0.18, 'max': 1.87}}
