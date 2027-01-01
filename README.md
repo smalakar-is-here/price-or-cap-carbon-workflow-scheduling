@@ -1,3 +1,11 @@
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/smalakar-is-here/smalakar-is-here/main/assets/repo-price-or-cap-carbon-workflow-scheduling-dark.svg"><img alt="Price or Cap?: What forecast errors cost in carbon-limited workflow scheduling" src="https://raw.githubusercontent.com/smalakar-is-here/smalakar-is-here/main/assets/repo-price-or-cap-carbon-workflow-scheduling-light.svg" width="100%"></picture>
+
+[Research profile](https://github.com/smalakar-is-here) &emsp; [Website](https://smalakar-is-here.github.io/)
+
+</div>
+
 # Code, plans and results for "Price or Cap? What Forecast Errors Cost in Carbon-Limited Workflow Scheduling"
 
 Swagotam Malakar, Goutom Malakar, Toma Dey, Toukir Ahamed, Md. Mushfiqul Haque Omi.
@@ -6,6 +14,12 @@ Manuscript prepared for IEEE Transactions on Parallel and Distributed Systems, D
 An operator who has promised a limit on carbon emissions can give every workflow its own cap, or keep one budget for all workflows by pricing carbon. The article asks how much finish time forecast errors cost under each form. It also carries prices over to the scheduling of a single workflow under a varying supply of green power (PriceCut).
 
 This repository holds the plan of every experiment with its rules and outcomes, the programs, the result rows, and the scripts that build the tables and figures.
+
+| At a glance | |
+|:--|:--|
+| **Question** | How much finish time do forecast errors cost under a carbon cap and under a carbon price? |
+| **Evidence** | Rules written before scoring, and a final test on United States data scored once, on 25 December 2026 |
+| **Companion** | [Decision-focused scheduling](https://github.com/smalakar-is-here/carbon-aware-decision-focused-scheduling) |
 
 ## Quick start (a few minutes, no GPU)
 
